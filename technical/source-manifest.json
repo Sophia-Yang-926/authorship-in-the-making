@@ -1,0 +1,30 @@
+{
+  "updated": "2026-11-27",
+  "files": [
+    {
+      "file": "train_lora.py",
+      "source_record": "outputs/project3-lora-development-20261112/training/train_lora.py",
+      "sha256": "d376209eb309e077d0e815015c7cf12aafb86c2d36a49030486cf18e0e45527b",
+      "transformation": "Unchanged source file"
+    },
+    {
+      "file": "convert_for_comfy.py",
+      "source_record": "outputs/project3-lora-development-20261112/training/convert_for_comfy.py",
+      "sha256": "13a28f1224cee281a226fc223bdb3700a6c54cb6eafbae15223eae953a0ff686",
+      "transformation": "Unchanged source file"
+    },
+    {
+      "file": "reference-020-workflow.json",
+      "source_record": "outputs/project3-horizontal-options-20261112/workflows/R_material_api.json",
+      "sha256": "374b0b4f7faf30936a42692a7e43005163b4369f49dc40a11572094a1a8cc26b",
+      "transformation": "Unchanged source file"
+    },
+    {
+      "file": "reference-035-workflow.json",
+      "source_record": "outputs/project3-horizontal-options-20261112/workflows/R_material_style_api.json",
+      "sha256": "cc253d0af922876ea9877d6e465784edeabfa6b38ca7be72b460d43251de5934",
+      "transformation": "Unchanged source file"
+    }
+  ],
+  "record_policy": "Public records remove local absolute paths. Code and workflow files listed above are copied unchanged."
+}

@@ -1,0 +1,65 @@
+{
+  "description": "Public extract of matched checkpoint evaluation. Four fruit images are independent generations, not consecutive image edits.",
+  "purpose": "Matched inference comparison of learned LoRA checkpoints on two held-out validation topics; not a claim of vertical or horizontal artistic success.",
+  "constants": {
+    "base_model": "v1-5-pruned-emaonly-fp16.safetensors",
+    "negative_prompt": "photograph, photorealism, 3d render, text, watermark, frame",
+    "seed": 806412,
+    "size": [
+      512,
+      512
+    ],
+    "steps": 24,
+    "sampler": "euler",
+    "scheduler": "normal",
+    "cfg": 6.0,
+    "denoise": 1.0,
+    "lora_model_strength": 0.8,
+    "text_encoder_lora": false,
+    "ipadapter": false,
+    "controlnet": false,
+    "image_reference": false
+  },
+  "items": [
+    {
+      "id": "fruit_base",
+      "prompt": "A sphmkr painting of rounded fruit forms and curling leaves, an asymmetrical still life with open space between forms.",
+      "seed": 806412,
+      "checkpoint": null,
+      "optimizer_updates": 0,
+      "status": "succeeded",
+      "workflow_sha256": "b92ea16891c838c201d38352410f6a5f3624d208da9e02f308c76beaa1f7d17e",
+      "image_sha256": "3c51a5f2b383e88224dbea23ce2d78fbf442e116379abf9a826621d8f27c4c10"
+    },
+    {
+      "id": "fruit_step040",
+      "prompt": "A sphmkr painting of rounded fruit forms and curling leaves, an asymmetrical still life with open space between forms.",
+      "seed": 806412,
+      "checkpoint": "p3_style_step040_comfy.safetensors",
+      "optimizer_updates": 40,
+      "status": "succeeded",
+      "workflow_sha256": "b0732149c0804628cd8d57a9d55bc48a26c7c2a11e34d3d544e0c166f51b7229",
+      "image_sha256": "227051ffd26fce87b4f9bc024c3b4c374648ebdf2e5ed42bb02e92b690e30468"
+    },
+    {
+      "id": "fruit_step080",
+      "prompt": "A sphmkr painting of rounded fruit forms and curling leaves, an asymmetrical still life with open space between forms.",
+      "seed": 806412,
+      "checkpoint": "p3_style_step080_comfy.safetensors",
+      "optimizer_updates": 80,
+      "status": "succeeded",
+      "workflow_sha256": "7bf164730e988f22dde592904306f9179d65850ef13059d71bff2b94c4a99294",
+      "image_sha256": "0b2c13a378e92b3556ee24afa80f86afe4a1d4c5b5aecc1ce7cf6905e736fbe1"
+    },
+    {
+      "id": "fruit_step120",
+      "prompt": "A sphmkr painting of rounded fruit forms and curling leaves, an asymmetrical still life with open space between forms.",
+      "seed": 806412,
+      "checkpoint": "p3_style_step120_comfy.safetensors",
+      "optimizer_updates": 120,
+      "status": "succeeded",
+      "workflow_sha256": "7b14cbdc9ffa4381dd6de6831eadeda326efeb90cf2a7fa42ee404bff115fb1b",
+      "image_sha256": "aaade83b553449bb3d2738c92f5e6d0355004d079a207e865efe89835ee85458"
+    }
+  ]
+}

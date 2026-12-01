@@ -1,0 +1,33 @@
+{
+  "status": "training_completed_artistic_evaluation_pending",
+  "actual_weight_training": true,
+  "optimizer_updates": 120,
+  "trainable_parameter_count": 797184,
+  "frozen_parameter_count": 859520964,
+  "base_parameters_unchanged": true,
+  "base_parameters_sha256_before": "9f8c03c2cc1c34ab5fc6caec26e4a6e8c036382bcd337d220987b626b0ecd099",
+  "base_parameters_sha256_after": "9f8c03c2cc1c34ab5fc6caec26e4a6e8c036382bcd337d220987b626b0ecd099",
+  "train_artwork_ids": [
+    "P3-ORIG-01",
+    "P3-ORIG-02",
+    "P3-ORIG-04",
+    "P3-ORIG-05",
+    "P3-ORIG-06",
+    "P3-ORIG-08",
+    "P3-ORIG-09"
+  ],
+  "excluded_artwork_ids": [
+    "P3-ORIG-03",
+    "P3-ORIG-07",
+    "P3-ORIG-10"
+  ],
+  "delta_l2_from_initial": 1.2089174335378925,
+  "delta_max_abs_from_initial": 0.004946500062942505,
+  "changed_parameter_tensors": 256,
+  "dataset_split": {
+    "training": 7,
+    "development": 2,
+    "held_out": 1
+  },
+  "description": "Public extract of the saved training run. Workstation paths and execution-only fields omitted; measurements unchanged."
+}
