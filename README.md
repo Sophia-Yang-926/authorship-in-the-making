@@ -2,7 +2,11 @@
 
 **Sophia Yang** · Painting, custom software and ceramics · 2026–present
 
-I built a workbench to study how my decisions change when I work with generative images. I can keep the water in one proposal, reject the fish, and give the next revision a precise boundary. On a ceramic tile, I have to make those decisions again with a brush.
+When I create with AI, which of my decisions shape the work? I built a workbench to compare what I asked for with what changed in an image. In the studio, I followed selected proposals through hand painting and firing.
+
+## How I work with AI
+
+I begin with a relationship in one of my paintings. I can ask the model to develop it within the same subject or let it take on another role. A petal’s edge, for example, can become the ridge of a hill. I record the proposal, my response and the effect of my next action. The [flower studies](https://jimengyang.com/#project/authorship/directions) show both a revision I kept and a change the model never made.
 
 [Read the illustrated case study](https://jimengyang.com/#project/authorship)
 
@@ -33,6 +37,6 @@ Compare the ComfyUI workflows at [reference weight 0.20](technical/reference-020
 
 ## Scope of the release
 
-This repository contains selected source files, recorded experiments and a static web prototype. In the later feedback studies, I transferred proposals from Gemini’s web interface by hand and rendered them locally with ComfyUI. The [Little Fish case](https://jimengyang.com/#project/authorship/fish) shows what the mask protected and why I asked for another revision.
+This repository contains selected source files, recorded experiments and a static web prototype. In the later feedback studies, I transferred proposals from Gemini’s web interface by hand and rendered them locally with ComfyUI. The [local revision study for *Fish*](https://jimengyang.com/#project/authorship/fish) shows what the mask protected and why I asked for another revision.
 
 The local generation service, trained weights and complete training dataset are outside this release. The scripts and workflow files require those local inputs to reproduce the runs. The observations here come from my own studio practice.

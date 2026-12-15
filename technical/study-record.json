@@ -6,7 +6,7 @@
     "base": "Stable Diffusion 1.5, frozen",
     "trained": "rank-4 LoRA in attention layers",
     "originalSplit": {
-      "Little Fish": "Training",
+      "Fish": "Training",
       "Pear Blossoms": "Training",
       "Cranes": "Held out",
       "Lotus Leaves": "Training",
@@ -147,7 +147,7 @@
         ]
       },
       {
-        "work": "Little Fish",
+        "work": "Fish",
         "seed": 112916,
         "onF1": [
           0.3183,
@@ -175,7 +175,7 @@
         ]
       },
       {
-        "work": "Little Fish",
+        "work": "Fish",
         "seed": 112916,
         "onF1": [
           0.45759,
@@ -374,7 +374,7 @@
         "close12": 88.1184
       },
       {
-        "study": "Little Fish",
+        "study": "Fish",
         "seed": 112916,
         "edited": 6709,
         "outside": 452043,
@@ -383,7 +383,7 @@
         "close12": 44.09
       },
       {
-        "study": "Little Fish",
+        "study": "Fish",
         "seed": 112917,
         "edited": 6709,
         "outside": 452043,
