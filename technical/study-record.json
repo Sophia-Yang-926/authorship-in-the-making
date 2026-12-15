@@ -1,0 +1,396 @@
+{
+  "project": "Authorship in the Making",
+  "artist": "Sophia Yang",
+  "note": "Selected technical comparisons from one artist’s studio. These measurements do not score preference. Seeds repeat a proposal, not an artist judgment.",
+  "training": {
+    "base": "Stable Diffusion 1.5, frozen",
+    "trained": "rank-4 LoRA in attention layers",
+    "originalSplit": {
+      "Little Fish": "Training",
+      "Pear Blossoms": "Training",
+      "Cranes": "Held out",
+      "Lotus Leaves": "Training",
+      "White Blossoms": "Training",
+      "Lines, Planes & Curved Bands": "Training",
+      "Colored Stones": "Development",
+      "Red-Orange Lilies": "Training",
+      "Peonies & Teal Leaves": "Training",
+      "Fruit & Curved Forms": "Development"
+    },
+    "runs": {
+      "pilot": {
+        "optimizer_updates": 120,
+        "trainable_parameter_count": 797184,
+        "frozen_parameter_count": 859520964,
+        "base_parameters_unchanged": true,
+        "works": 7
+      },
+      "duration": {
+        "optimizer_updates": 480,
+        "trainable_parameter_count": 797184,
+        "frozen_parameter_count": 859520964,
+        "base_parameters_unchanged": true,
+        "works": 7
+      },
+      "relation captions 120": {
+        "optimizer_updates": 120,
+        "trainable_parameter_count": 797184,
+        "frozen_parameter_count": 859520964,
+        "base_parameters_unchanged": true,
+        "works": 7
+      },
+      "relation captions 360": {
+        "optimizer_updates": 360,
+        "trainable_parameter_count": 797184,
+        "frozen_parameter_count": 859520964,
+        "base_parameters_unchanged": true,
+        "works": 7
+      },
+      "continue from 1300, uniform": {
+        "optimizer_updates": 48,
+        "trainable_parameter_count": 797184,
+        "frozen_parameter_count": 859520964,
+        "base_parameters_unchanged": true,
+        "works": 5
+      },
+      "continue from 1300, weighted": {
+        "optimizer_updates": 48,
+        "trainable_parameter_count": 797184,
+        "frozen_parameter_count": 859520964,
+        "base_parameters_unchanged": true,
+        "works": 5
+      },
+      "fresh, noise": {
+        "optimizer_updates": 112,
+        "trainable_parameter_count": 797184,
+        "frozen_parameter_count": 859520964,
+        "base_parameters_unchanged": true,
+        "works": 7
+      },
+      "fresh, added patch loss": {
+        "optimizer_updates": 112,
+        "trainable_parameter_count": 797184,
+        "frozen_parameter_count": 859520964,
+        "base_parameters_unchanged": true,
+        "works": 7
+      }
+    },
+    "separateContinuousRun": {
+      "uniquePaintings": 17,
+      "uniqueSourceAndCropPairs": 44,
+      "stages": [
+        {
+          "updates": 360,
+          "total": 360,
+          "distinct_training_ids": 7,
+          "training_rows": 7,
+          "maximum_edge": 512,
+          "rank": 4,
+          "learning_rate": 5e-05
+        },
+        {
+          "updates": 300,
+          "total": 660,
+          "distinct_training_ids": 7,
+          "training_rows": 17,
+          "maximum_edge": 448,
+          "rank": 4,
+          "learning_rate": 5.5e-05
+        },
+        {
+          "updates": 200,
+          "total": 860,
+          "distinct_training_ids": 7,
+          "training_rows": 15,
+          "maximum_edge": 448,
+          "rank": 4,
+          "learning_rate": 4.5e-05
+        },
+        {
+          "updates": 200,
+          "total": 1060,
+          "distinct_training_ids": 15,
+          "training_rows": 23,
+          "maximum_edge": 448,
+          "rank": 4,
+          "learning_rate": 4e-05
+        },
+        {
+          "updates": 240,
+          "total": 1300,
+          "distinct_training_ids": 8,
+          "training_rows": 17,
+          "maximum_edge": 448,
+          "rank": 4,
+          "learning_rate": 7.5e-05
+        }
+      ]
+    },
+    "pairedTests": "The 48-update arms continue from the same 1,300-step snapshot. The two 112-update arms restart independently. Their numbers are not cumulative."
+  },
+  "composition": {
+    "method": "Sobel 0.15, distances 2/4/8 px, bidirectional F1",
+    "measure": "Same seed with and without a layout guide. Each row is one proposal.",
+    "cases": [
+      {
+        "work": "Colored Stones",
+        "seed": 806423,
+        "onF1": [
+          0.64704,
+          0.71115,
+          0.75777
+        ],
+        "offF1": [
+          0.17123,
+          0.26345,
+          0.40047
+        ]
+      },
+      {
+        "work": "Little Fish",
+        "seed": 112916,
+        "onF1": [
+          0.3183,
+          0.41963,
+          0.53634
+        ],
+        "offF1": [
+          0.11758,
+          0.18932,
+          0.32115
+        ]
+      },
+      {
+        "work": "Colored Stones",
+        "seed": 806423,
+        "onF1": [
+          0.49872,
+          0.56331,
+          0.63587
+        ],
+        "offF1": [
+          0.23177,
+          0.32485,
+          0.46209
+        ]
+      },
+      {
+        "work": "Little Fish",
+        "seed": 112916,
+        "onF1": [
+          0.45759,
+          0.54857,
+          0.63379
+        ],
+        "offF1": [
+          0.06803,
+          0.11979,
+          0.22469
+        ]
+      }
+    ]
+  },
+  "lotusLeaves": {
+    "method": "Pixel positions with a different RGB value relative to a shared reference. The edits have different direct parents.",
+    "pixels": 458752,
+    "topMiddleBottom": {
+      "A": [
+        0,
+        0,
+        11646
+      ],
+      "B": [
+        1308,
+        527,
+        6651
+      ]
+    },
+    "choice": "B"
+  },
+  "littleFish": {
+    "colorSpread": "Root mean square distance from the regional mean in CIELAB a* and b*. Values follow proposal identities A, B regardless of display order. Only the first pair was reviewed.",
+    "exampleBoundary": "The outer band extends inward 15% from every side. These samples differ from the editing mask.",
+    "seeds": [
+      {
+        "seed": 112916,
+        "whole": [
+          19.9822,
+          19.7189
+        ],
+        "outer": [
+          20.2992,
+          17.1587
+        ],
+        "inner": [
+          18.7052,
+          21.3775
+        ]
+      },
+      {
+        "seed": 112917,
+        "whole": [
+          14.5322,
+          25.7949
+        ],
+        "outer": [
+          13.0338,
+          24.3149
+        ],
+        "inner": [
+          15.5965,
+          26.9513
+        ]
+      },
+      {
+        "seed": 112918,
+        "whole": [
+          16.5872,
+          17.8522
+        ],
+        "outer": [
+          13.4314,
+          14.1467
+        ],
+        "inner": [
+          18.2796,
+          20.9548
+        ]
+      }
+    ],
+    "shapeTests": [
+      {
+        "proposal": 41,
+        "seed": 112916,
+        "masked": true,
+        "denoise": 0.86,
+        "testedOutsidePixels": 347182,
+        "changedOutsidePixels": 0
+      },
+      {
+        "proposal": 41,
+        "seed": 112916,
+        "masked": false,
+        "denoise": 1,
+        "testedOutsidePixels": 347182,
+        "changedOutsidePixels": 347182
+      },
+      {
+        "proposal": 41,
+        "seed": 112916,
+        "masked": true,
+        "denoise": 0.64,
+        "testedOutsidePixels": 347182,
+        "changedOutsidePixels": 0
+      },
+      {
+        "proposal": 41,
+        "seed": 112916,
+        "masked": true,
+        "denoise": 1,
+        "testedOutsidePixels": 347182,
+        "changedOutsidePixels": 0
+      },
+      {
+        "proposal": 41,
+        "seed": 112917,
+        "masked": true,
+        "denoise": 0.86,
+        "testedOutsidePixels": 347182,
+        "changedOutsidePixels": 0
+      },
+      {
+        "proposal": 41,
+        "seed": 112917,
+        "masked": false,
+        "denoise": 1,
+        "testedOutsidePixels": 347182,
+        "changedOutsidePixels": 347182
+      },
+      {
+        "proposal": 42,
+        "seed": 112916,
+        "masked": true,
+        "denoise": 0.86,
+        "testedOutsidePixels": 347182,
+        "changedOutsidePixels": 0
+      },
+      {
+        "proposal": 42,
+        "seed": 112916,
+        "masked": true,
+        "denoise": 1,
+        "testedOutsidePixels": 347182,
+        "changedOutsidePixels": 0
+      },
+      {
+        "proposal": 42,
+        "seed": 112917,
+        "masked": true,
+        "denoise": 0.86,
+        "testedOutsidePixels": 347182,
+        "changedOutsidePixels": 0
+      }
+    ],
+    "revisedRun": {
+      "sampler": {
+        "steps": 16,
+        "cfg": 6,
+        "sampler_name": "euler",
+        "seed": 112916,
+        "scheduler": "normal",
+        "denoise": 0.86
+      },
+      "referenceWeight": 0.6,
+      "controlWeight": 0.5,
+      "personalLoRA": false
+    }
+  },
+  "coloredStones": {
+    "measurement": "Percent of horizontal and vertical neighbor pairs with absolute L* difference >= 12.",
+    "A": 3.94,
+    "B": 5.82,
+    "testRevisionOfB": 3.79,
+    "choice": "A"
+  },
+  "colorTests": {
+    "method": "Each selected region has its own target swatch. Closer and close12 report percentages closer than before and at CIE76 distance <= 12 respectively.",
+    "rows": [
+      {
+        "study": "Colored Stones",
+        "seed": 806423,
+        "edited": 38505,
+        "outside": 223639,
+        "outsideChanged": 0,
+        "closer": 96.8186,
+        "close12": 65.35
+      },
+      {
+        "study": "Colored Stones",
+        "seed": 806424,
+        "edited": 38505,
+        "outside": 223639,
+        "outsideChanged": 0,
+        "closer": 98.7093,
+        "close12": 88.1184
+      },
+      {
+        "study": "Little Fish",
+        "seed": 112916,
+        "edited": 6709,
+        "outside": 452043,
+        "outsideChanged": 0,
+        "closer": 98.3306,
+        "close12": 44.09
+      },
+      {
+        "study": "Little Fish",
+        "seed": 112917,
+        "edited": 6709,
+        "outside": 452043,
+        "outsideChanged": 0,
+        "closer": 95.2452,
+        "close12": 48.2784
+      }
+    ]
+  }
+}

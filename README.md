@@ -1,0 +1,38 @@
+# Authorship in the Making
+
+**Sophia Yang** · Painting, custom software and ceramics · 2026–present
+
+I built a workbench to study how my decisions change when I work with generative images. I can keep the water in one proposal, reject the fish, and give the next revision a precise boundary. On a ceramic tile, I have to make those decisions again with a brush.
+
+[Read the illustrated case study](https://jimengyang.com/#project/authorship)
+
+## What you can inspect
+
+| Study | Files | What to look for |
+| --- | --- | --- |
+| Reading a painting | [Studio protocol](technical/collaboration-skill.en.md) | How I describe visual relationships, develop two directions and record my response. |
+| Training on my paintings | [Python training script](technical/train_lora.py) · [Run record](technical/training-record.json) | Seven training paintings, two development works and one held-out painting. The base model stayed frozen. |
+| Using the adapter in ComfyUI | [Weight conversion script](technical/convert_for_comfy.py) · [Source checksums](technical/source-manifest.json) | How I mapped attention weights and preserved their scaling when moving between tools. |
+| Testing local revisions | [Selected study data](technical/study-record.json) | The five-stage training run, layout tests, local color measurements and protected pixels. |
+
+## What changed with training?
+
+| Base model | 40 updates | 80 updates | 120 updates |
+| --- | --- | --- | --- |
+| ![Rounded yellow fruit on a table](technical/fruit_base.png) | ![Fruit after 40 updates](technical/fruit_step040.png) | ![Fruit after 80 updates](technical/fruit_step080.png) | ![Fruit after 120 updates](technical/fruit_step120.png) |
+
+I rendered the same still-life prompt independently at each checkpoint with seed 806412. The fruits lengthen and touch while the edge of the table stays level. I used no image reference or edge guide in this test. The [comparison record](technical/checkpoint-comparison.json) lists the prompt and sampling settings.
+
+## From a painting to a tile
+
+| Pink and Violet Flowers | Selected bowl study | Underglaze | Glaze firing |
+| --- | --- | --- | --- |
+| <img src="results/artworks/new_right-o.jpg" alt="The original flower painting" height="155"> | <img src="results/artworks/new_right-s1.jpg" alt="A shallow green bowl on a pink ground" height="155"> | <img src="results/ceramics/painted-05.webp" alt="Tile 05 before clear glaze" height="155"> | <img src="results/ceramics/fired-05.webp" alt="Tile 05 after firing" height="155"> |
+
+Compare the ComfyUI workflows at [reference weight 0.20](technical/reference-020-workflow.json) and [reference weight 0.35](technical/reference-035-workflow.json). In node 9, the image reference changes strength. The prompt, layout guide, LoRA strength and seed stay fixed. I chose 0.35 and redrew the composition for a round tile.
+
+## Scope of the release
+
+This repository contains selected source files, recorded experiments and a static web prototype. In the later feedback studies, I transferred proposals from Gemini’s web interface by hand and rendered them locally with ComfyUI. The [Little Fish case](https://jimengyang.com/#project/authorship/fish) shows what the mask protected and why I asked for another revision.
+
+The local generation service, trained weights and complete training dataset are outside this release. The scripts and workflow files require those local inputs to reproduce the runs. The observations here come from my own studio practice.
