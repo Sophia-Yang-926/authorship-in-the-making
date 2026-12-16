@@ -1,0 +1,27 @@
+{
+  "prompt": "Keep the muted sage-green and brown flat-color background, vertical wavy bands, and lower organic cluster unchanged, while recoloring a few small scattered shapes strictly within the bottom cluster into bright pale yellow and vibrant warm orange accents so they pop like the original painting.",
+  "zones": [
+    {
+      "color": "#C26619",
+      "role": "暖橙点缀（嵌于底部深棕弧线转折处，占0.441%，贴合原画0.4%~0.6%比例）",
+      "ids": [
+        30,
+        45,
+        48,
+        58,
+        61,
+        68
+      ]
+    },
+    {
+      "color": "#E5DF94",
+      "role": "淡黄点缀（附着于底部亮色块与轮廓边缘，占2.016%，贴合原画1.4%~2.3%比例）",
+      "ids": [
+        26,
+        37,
+        41,
+        63
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "prompt": "Keep the vertical wavy bands and muted sage-green, taupe, and off-white composition intact, while recoloring the small accent shapes at the bottom-right (ids 37, 26, 63) to luminous pale yellow (#E8DC86) and the focal curved node at the bottom-left and lower accents (ids 57, 49, 61) to vibrant burnt orange (#D66622) so warm highlights pop against the cool neutral ground.",
+  "zones": [
+    {
+      "color": "#E8DC86",
+      "role": "原画中跳跃的明黄圆点与局部高光细节",
+      "ids": [
+        37,
+        26,
+        63
+      ]
+    },
+    {
+      "color": "#D66622",
+      "role": "原画中嵌于暗色曲线转折处的高饱和暖橙视觉焦",
+      "ids": [
+        57,
+        49,
+        61
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "prompt": "Restore the large bottom-left orange shape to its original dark brown, apply vibrant warm orange accents exclusively to six small scattered shapes across the lower dark zone, and distribute luminous pale yellow dots from the upper-middle wave curves down to the lower clusters for lively rhythm.",
+  "zones": [
+    {
+      "color": "RESTORE",
+      "role": "退回左下过大橙块57为原始暗棕，消除喧宾夺主",
+      "ids": [
+        57
+      ]
+    },
+    {
+      "color": "#E66C1A",
+      "role": "高明度暖橙微点，分散于中下部及底部暗区边缘（总占比约0.56%）",
+      "ids": [
+        30,
+        45,
+        48,
+        49,
+        58,
+        61
+      ]
+    },
+    {
+      "color": "#F3EA86",
+      "role": "明快淡黄散点，贯穿中上部波浪转折与底部色块（总占比约1.31%）",
+      "ids": [
+        8,
+        10,
+        21,
+        26,
+        37,
+        63
+      ]
+    }
+  ]
+}

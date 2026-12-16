@@ -1,0 +1,59 @@
+{
+  "prompt": "A vertical deep-sea macro illustration retaining the serene cyan-blue aquatic background, surrounding coral silhouettes, and delicate rising bottom filaments, while reshaping the central dark brown spine into a slender tilted form covered with interlocking, sharp-edged pale pink, coral, and ivory overlapping scales like a graceful darting fish.",
+  "bg": 150,
+  "paths": [
+    [
+      55,
+      0,
+      "M 205 32 Q 260 60 288 125 Q 368 255 352 445 Q 332 565 282 622 Q 248 560 228 455 Q 192 295 198 120 Z"
+    ],
+    [
+      225,
+      0,
+      "M 212 38 Q 252 35 268 78 Q 255 118 220 112 Q 198 78 212 38 Z"
+    ],
+    [
+      185,
+      0,
+      "M 248 68 Q 292 62 308 102 Q 285 135 252 122 Q 238 95 248 68 Z"
+    ],
+    [
+      235,
+      0,
+      "M 242 155 Q 305 142 332 198 Q 318 252 272 242 Q 235 205 242 155 Z"
+    ],
+    [
+      210,
+      0,
+      "M 178 215 Q 238 195 268 252 Q 252 308 205 298 Q 168 265 178 215 Z"
+    ],
+    [
+      195,
+      0,
+      "M 255 275 Q 315 268 338 325 Q 315 378 272 365 Q 242 325 255 275 Z"
+    ],
+    [
+      230,
+      0,
+      "M 202 355 Q 265 342 292 405 Q 275 462 228 452 Q 192 412 202 355 Z"
+    ],
+    [
+      175,
+      0,
+      "M 252 455 Q 298 448 312 505 Q 292 558 262 548 Q 240 502 252 455 Z"
+    ],
+    [
+      40,
+      3,
+      "M 235 125 Q 265 245 255 385 Q 248 485 278 605"
+    ],
+    [
+      95,
+      2,
+      "M 295 140 Q 345 270 328 435 Q 315 525 285 605"
+    ]
+  ],
+  "edit": [
+    "M 175 18 Q 275 15 315 110 Q 395 250 385 450 Q 370 590 295 645 Q 230 630 190 520 Q 140 340 155 150 Q 160 60 175 18 Z"
+  ]
+}

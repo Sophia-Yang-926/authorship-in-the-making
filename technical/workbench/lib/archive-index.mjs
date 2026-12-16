@@ -1,0 +1,82 @@
+// Digests of the 10 local study pairs. No artwork descriptions or directions.
+export const pairs=[
+ {
+  "id": "01",
+  "a": [
+   "c773c41d7df9808290dbd79bd3a311f7508581cba93e77bbac2ed7acd295fb86",
+   "a99b6302289a51ac7130fc1366521026dea905a5dfb4476fefc897f3ee29c457"
+  ],
+  "b": "015ee553ef47146e30b988724ca7e43d6ce0a233ec42e04de213db45791c75f8"
+ },
+ {
+  "id": "02",
+  "a": [
+   "e58cf388134b6b0c68db317d4ebdbf263ef1ec325a851c461f9014b4902e8709"
+  ],
+  "b": "631bea9ff67424ac7182f34ba631401f64dbe4a38ac4bb2c34ef564b338fa5ea"
+ },
+ {
+  "id": "03",
+  "a": [
+   "daf94b38238f03b0020a67fd70569f6ec057bc361d1e26f4a48a3ca03decfb9b"
+  ],
+  "b": "a24b6f896f51a1d3e09c10c07ea4a1e0be72c808573c78527f5d56aa50773929"
+ },
+ {
+  "id": "04",
+  "a": [
+   "d62fd44a091027a12f2c8ca4d3b901b5aae27f9e20f1e6898dd3b4eaadecdb8b",
+   "61c72572d47915f6d2cfbb810e9e86a5b6495e259b67d3d6a5b5cf77d2360fab"
+  ],
+  "b": "82f48ad7eae89f9231c3cb48b5149770e0e31e656bbfaa1bb9e7f91c58a73552"
+ },
+ {
+  "id": "05",
+  "a": [
+   "34998f0d478073b309069121939c26a40cc3ba54505a30e16f05eca014f1e13e",
+   "073c56ba6abbb5c5022d3ca74c80c19ea55546604b6637a3360c15abaf38ab82"
+  ],
+  "b": "a3b8ebc0fccd14d1dfa630f2709b369db85488c439584253e735468d420e76fd"
+ },
+ {
+  "id": "06",
+  "a": [
+   "25c8fe1aa312d3ef37475ee13564abc6e8cd2a76aed604f63646860e4567d506",
+   "28960c5dedf4dcc6aa26fa15f265ad0cd50c154e14917e6764c4b6af35d9ba0b"
+  ],
+  "b": "4aa0371141704b4222b007304a3ef722303aad356854dc5d31a875e70a2e95fc"
+ },
+ {
+  "id": "07",
+  "a": [
+   "6c4b6f8987275cfe542b405be0bb3461fce048506af91ef132a0ef7fb5bc2415",
+   "9bb70c977e719dcf8e070a4c0e80b82646b202862937c26661b1e0b540020888"
+  ],
+  "b": "08f3dce8722140d7124b9379d2a72fdbe78d196771703bc39435838115b895c3"
+ },
+ {
+  "id": "08",
+  "a": [
+   "aabd8949022fcb497f59cbaf18156dcafce24a6a2c61776a7dece81a3cf5d2a7",
+   "4da41564f59b5d0cecb5c5a3566515de8b0c132354c67c750101eab18b13f5d8"
+  ],
+  "b": "a1e8d60c15b8ebf9acafda0d0e9db61dbfa3917461c32fea00fcbf27419b95ab"
+ },
+ {
+  "id": "09",
+  "a": [
+   "429b053b643740a94dbbec9cfab9fd798cce7329cd30469f579837445b15e946",
+   "fefa51263bdfedda573b354b1f522b90df8a6e6a17e72312c8e277c83e4f3d8a"
+  ],
+  "b": "e63e0f04e10cf55d44a39d606dbed06400ccf4b3ad09fe4d418c2ccfb10f8e8f"
+ },
+ {
+  "id": "10",
+  "a": [
+   "818a3b2d5e8566693a8e47e4e7d4393dc103cc5f0022dcbedf2aabbae3b10c55",
+   "ef076f4beb7adce998d3050340c69578d7f31783db20b997c12bc5f39aa2ea8c"
+  ],
+  "b": "64c28216975381d9eadcc72cc421169226d38485504ffbaf8cbfee635ef3559a"
+ }
+];
+export const excluded=["0f4a7cc312c9f4ca28d27c19b67c1d9088bbf562c7df2bc7cd90c03019780fa3"];

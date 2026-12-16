@@ -1,0 +1,107 @@
+{
+  "swan": {
+    "source_sha256": "28960c5dedf4dcc6aa26fa15f265ad0cd50c154e14917e6764c4b6af35d9ba0b",
+    "size": [
+      3881,
+      3853
+    ],
+    "grid": [
+      1200,
+      1191
+    ],
+    "window": [
+      40,
+      40
+    ],
+    "native_boxes": {
+      "neck": {
+        "center": [
+          374,
+          665
+        ],
+        "box": [
+          1145,
+          2087,
+          1274,
+          2216
+        ],
+        "sample": "evidence/measurements/neck-rgb.npy",
+        "dark_percent": 5.03
+      },
+      "eye": {
+        "center": [
+          484,
+          396
+        ],
+        "box": [
+          1501,
+          1216,
+          1630,
+          1346
+        ],
+        "sample": "evidence/measurements/eye-rgb.npy",
+        "dark_percent": 45.79
+      }
+    }
+  },
+  "fish": {
+    "source_sha256": "a99b6302289a51ac7130fc1366521026dea905a5dfb4476fefc897f3ee29c457",
+    "size": [
+      2770,
+      5301
+    ],
+    "histogram": "evidence/measurements/fish-source-histogram.tsv",
+    "rectangles": [
+      [
+        174,
+        194,
+        302,
+        242
+      ],
+      [
+        273,
+        252,
+        332,
+        509
+      ]
+    ],
+    "darkWholeOriginal": 15.4156,
+    "V3": {
+      "darkWhole": 4.6914,
+      "darkSample": 23.0347,
+      "pinkOrangeSample": 67.5412
+    },
+    "V4": {
+      "darkWhole": 10.0124,
+      "darkSample": 52.3912,
+      "pinkOrangeSample": 26.5453
+    },
+    "tests": [
+      "fish-v3",
+      "fish-v4"
+    ]
+  },
+  "lotus": {
+    "source_sha256": "61c72572d47915f6d2cfbb810e9e86a5b6495e259b67d3d6a5b5cf77d2360fab",
+    "size": [
+      2951,
+      5527
+    ],
+    "histogram": "evidence/measurements/lotus-source-histogram.tsv",
+    "midtones": {
+      "LO": 63.2246,
+      "LA": 15.3941,
+      "LB": 65.0679
+    },
+    "teal": {
+      "LVA": 4.3495,
+      "LVB": 0.3052
+    },
+    "files": {
+      "LA": "results/artworks/lotus-c.jpg",
+      "LB": "evidence/plates/reading/lotus-corrected.png",
+      "LVA": "evidence/plates/reading/lotus-before.png",
+      "LVB": "evidence/plates/reading/lotus-after.png"
+    }
+  }
+}

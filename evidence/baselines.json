@@ -1,0 +1,172 @@
+{
+  "07V1S": {
+    "collection": "reference",
+    "work": "Colored Stones",
+    "seed": 806423,
+    "denoise": 1.0,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0,
+    "graph": "evidence/graphs/07V1S.json",
+    "inputs": {
+      "p3/ab6813508e1de3b4.png": "evidence/inputs/ab6813508e1de3b4.png"
+    },
+    "output": "evidence/outputs/07V1S.png",
+    "original_png_sha256": "1ddb373436b85834ad2dd1c0424797faa6fc5103a10cfbd72d3b3cedb5605374",
+    "public_png_sha256": "24e8764926c388b257aae465407ad994b920df971fad5411a7be51a8bfc6977e",
+    "requested_mode": "V"
+  },
+  "07V2S": {
+    "collection": "reference",
+    "work": "Colored Stones",
+    "seed": 806423,
+    "denoise": 1.0,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0,
+    "graph": "evidence/graphs/07V2S.json",
+    "inputs": {
+      "p3/ab6813508e1de3b4.png": "evidence/inputs/ab6813508e1de3b4.png"
+    },
+    "output": "evidence/outputs/07V2S.png",
+    "original_png_sha256": "8d31d80d151b45119d76232fb0e4f739220fbd7976895706d6e3160b0a0ea20a",
+    "public_png_sha256": "8f683b7ea2b8991721ac931345a76f9bef8cb504793658b016b2b5411eeaaaf2",
+    "requested_mode": "V"
+  },
+  "07H1S": {
+    "collection": "reference",
+    "work": "Colored Stones",
+    "seed": 806423,
+    "denoise": 1.0,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0,
+    "graph": "evidence/graphs/07H1S.json",
+    "inputs": {
+      "p3/ab6813508e1de3b4.png": "evidence/inputs/ab6813508e1de3b4.png"
+    },
+    "output": "evidence/outputs/07H1S.png",
+    "original_png_sha256": "610dd32b376348cf2bb00feaa5c2a22e2148a8570e7dcf00abf8f93a3a41c264",
+    "public_png_sha256": "ed08ad8f6e9dff9b263f514e2312d9742f0d2054299090cef784d63235e11bdb",
+    "requested_mode": "H"
+  },
+  "07H2S": {
+    "collection": "reference",
+    "work": "Colored Stones",
+    "seed": 806423,
+    "denoise": 1.0,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0,
+    "graph": "evidence/graphs/07H2S.json",
+    "inputs": {
+      "p3/ab6813508e1de3b4.png": "evidence/inputs/ab6813508e1de3b4.png"
+    },
+    "output": "evidence/outputs/07H2S.png",
+    "original_png_sha256": "35f57ff433174a793f59c535d7666b5ec8ea7224494000c05e22d4d1948c3ce9",
+    "public_png_sha256": "9519a541c702950fe8b119a91b76b9d10b234bd467bbbcfaa8453ee7f8b7b67d",
+    "requested_mode": "H"
+  },
+  "04V1S": {
+    "collection": "reference",
+    "work": "Lotus Leaves",
+    "seed": 461204,
+    "denoise": 1.0,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0,
+    "graph": "evidence/graphs/04V1S.json",
+    "inputs": {
+      "p3/5adb33056d2eccd8.png": "evidence/inputs/5adb33056d2eccd8.png"
+    },
+    "output": "evidence/outputs/04V1S.png",
+    "original_png_sha256": "4c28c2834c9958aec4d72b02363e8211981cda1a60604241960aa6c12420ff06",
+    "public_png_sha256": "f70b561d4fe9289d87b5c51da9dcd118af426fd4585378dccea81155ae3ffe5b",
+    "requested_mode": "V"
+  },
+  "04V2S": {
+    "collection": "reference",
+    "work": "Lotus Leaves",
+    "seed": 461204,
+    "denoise": 1.0,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0,
+    "graph": "evidence/graphs/04V2S.json",
+    "inputs": {
+      "p3/5adb33056d2eccd8.png": "evidence/inputs/5adb33056d2eccd8.png"
+    },
+    "output": "evidence/outputs/04V2S.png",
+    "original_png_sha256": "a34dd3e10dbdeba843ae0832ae23e914549cc9c13965bc3c2b732d191254f862",
+    "public_png_sha256": "d3b5bbea555529057fe259c629059103a6c49ac6773f2c5dcd929d845da8e4cd",
+    "requested_mode": "V"
+  },
+  "04H1S": {
+    "collection": "reference",
+    "work": "Lotus Leaves",
+    "seed": 461204,
+    "denoise": 1.0,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0,
+    "graph": "evidence/graphs/04H1S.json",
+    "inputs": {
+      "p3/5adb33056d2eccd8.png": "evidence/inputs/5adb33056d2eccd8.png"
+    },
+    "output": "evidence/outputs/04H1S.png",
+    "original_png_sha256": "f480dec52005362aa2f744fb37259ea4be7baf3bb1571ceb7cbc4e5e35387e7c",
+    "public_png_sha256": "0bdcfd79e83e45b4828cd041950d11b0d1f9c04ebb60eb64172d34135393bd68",
+    "requested_mode": "H"
+  },
+  "04H2S": {
+    "collection": "reference",
+    "work": "Lotus Leaves",
+    "seed": 461204,
+    "denoise": 1.0,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0,
+    "graph": "evidence/graphs/04H2S.json",
+    "inputs": {
+      "p3/5adb33056d2eccd8.png": "evidence/inputs/5adb33056d2eccd8.png"
+    },
+    "output": "evidence/outputs/04H2S.png",
+    "original_png_sha256": "57f7b40d9bc6bcafc6b51e9b8ad65f4c81e1a174ec96d08c82c75ab0e009dca2",
+    "public_png_sha256": "99da6f9a546ae910de289ed9ad54d355b94e3f55f2660b0e61f2afe1d2fa0b76",
+    "requested_mode": "H"
+  },
+  "01H1A": {
+    "collection": "reference",
+    "work": "Fish",
+    "seed": 112916,
+    "denoise": 1.0,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0,
+    "graph": "evidence/graphs/01H1A.json",
+    "inputs": {
+      "p3/99bd2df858fadb8e.png": "evidence/inputs/99bd2df858fadb8e.png"
+    },
+    "output": "evidence/outputs/01H1A.png",
+    "original_png_sha256": "2ed939249885fb44a36388841c437e679fb72f0ebb1628ee51e60d0e3c2527e8",
+    "public_png_sha256": "28043a1204d5f5c9a8fd87ad7936a3ae0fbfc5f8a4a9ce4dea0a11b9c225d19d",
+    "requested_mode": "H"
+  },
+  "01H2A": {
+    "collection": "reference",
+    "work": "Fish",
+    "seed": 112916,
+    "denoise": 1.0,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0,
+    "graph": "evidence/graphs/01H2A.json",
+    "inputs": {
+      "p3/99bd2df858fadb8e.png": "evidence/inputs/99bd2df858fadb8e.png"
+    },
+    "output": "evidence/outputs/01H2A.png",
+    "original_png_sha256": "61d443a2cac933718e98ce6a3a59ae0c04c8c50e08f866d8c23c705c078752a5",
+    "public_png_sha256": "463d5d23518cc65c0bdc520e28e8e5f1c3eecc2f3ea56564719cf94cc4924493",
+    "requested_mode": "H"
+  }
+}

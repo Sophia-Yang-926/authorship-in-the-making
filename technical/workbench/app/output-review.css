@@ -1,0 +1,12 @@
+.rr .or-notes{margin:16px 0;padding:14px 16px;background:#f0f3eb;color:#213932;border:1px solid #d1dbcf;border-radius:5px}
+.rr .or-notes summary{cursor:pointer;font-size:15px;font-weight:600}
+.rr .or-notes p,.rr .or-label p{font-size:14px;line-height:1.65;margin:6px 0 0}
+.rr .or-group{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,350px),1fr));gap:16px 24px;margin:14px 0;align-items:start}
+.rr .or-item{border-top:1px solid #c5d2c6;padding:12px 0 0}
+.rr .or-item>span{display:block;font-size:12px;color:#4d6457;margin-bottom:4px;font-variant-numeric:tabular-nums}
+.rr .or-item strong,.rr .or-label strong{font-size:15px;font-weight:600}
+.rr .or-item p.or-carry{color:#415d4e;font-size:13px;padding-left:9px;border-left:2px solid #8fa899;margin:10px 0}
+.rr .or-item button.rr-link{font-size:14px;padding:4px 0}
+.rr .or-notes a{color:#214c40;font-size:14px;text-underline-offset:3px}
+.rr .or-label{text-align:left;font-size:14px;line-height:1.65;padding:8px 12px;margin:9px 0;background:#eef2e8;color:#20392f;overflow-wrap:anywhere}
+.rr .or-label p{margin:3px 0 0}

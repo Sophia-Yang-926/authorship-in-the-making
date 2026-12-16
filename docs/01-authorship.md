@@ -1,0 +1,28 @@
+# 01 · Authorship in human–AI collaboration
+
+[Project overview](../README.md) · [Portfolio chapter](https://jimengyang.com/#project/authorship/language)
+
+My unit of analysis is a **revision**. A model can introduce an idea I did not anticipate. I may reject it, develop one part, or adopt the relationship it suggests while changing the subject. I document both the source of the proposal and the consequences of my response.
+
+I distinguish three claims. **Authorship** concerns a contribution to the expression of the work. **Creative agency** concerns my ability to challenge a suggestion and act on that challenge. **Copyright** is a separate legal determination. The U.S. Copyright Office’s [report on copyrightability](https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf) (2025) discusses the degree of human control over expressive elements. A workbench log cannot settle the legal status of an image.
+
+## Theoretical framework
+
+| Source | Principle | Consequence for the study |
+| --- | --- | --- |
+| Henri Matisse, *Notes of a Painter*, La Grande Revue, 1908. [English text](https://assets.moma.org/documents/moma_catalogue_1903_300086892.pdf#page=33) | The positions, relative sizes and intervals of forms contribute to expression. | I record relationships between marks even when the object changes. |
+| Margaret A. Boden, [Creativity and Artificial Intelligence](https://www.sciencedirect.com/science/article/pii/S0004370298000551), Artificial Intelligence 103, 1998 | Exploring possibilities within constraints differs from transforming the constraints. | I distinguish rearrangement from a change in the role of a form. Vertical and horizontal are my studio terms. |
+| Lucy A. Suchman, [Plans and Situated Actions](https://assets.cambridge.org/97805213/37397/frontmatter/9780521337397_frontmatter.pdf), Cambridge University Press, 1987 | People revise their actions in response to situated events. | I preserve the original brief and later response, including changes of mind. |
+| Nono Martínez Alonso, [Suggestive Drawing](https://nono.ma/suggestive-drawing), Harvard GSD, 2017 | A computational tool can respond to an artist’s mark with a suggestion. | I trace the artist’s next intervention and compare its intended and observed effects. |
+
+## An example of shared initiative
+
+| Painting | Generated abstraction | Landscape proposal |
+| --- | --- | --- |
+| ![Painted flowers on blue-gray](../evidence/plates/decisions/painting.jpg) | ![Petals separated into arcs](../evidence/plates/decisions/abstract.png) | ![The arcs organize overlapping ridges](../evidence/plates/decisions/landscape.png) |
+
+I asked to retain the curves and pink against blue-gray. The fragmented petals suggested another scale to me. **I proposed the landscape.** The model supplied a particular arrangement of ridges. Recording the order of these events prevents a later reading of the landscape from being mistaken for my starting intention.
+
+The [decision index](../evidence/decisions.tsv) contains editorial summaries of artist judgments and engineering tests. A technical pass does not imply that I selected the image. A translation accepted for further study does not become a finished work by default.
+
+[Next section · Co-creation workflow](02-workflow.md)

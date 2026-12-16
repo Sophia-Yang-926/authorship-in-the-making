@@ -1,0 +1,61 @@
+run	collection	work	seed	denoise	lora	ip_adapter	controlnet	graph	output
+01H1-112916	paired	Fish	112916	1	False	0.6	0	evidence/graphs/01H1-112916.json	evidence/outputs/01H1-112916.png
+01H1-112917	paired	Fish	112917	1	False	0.6	0	evidence/graphs/01H1-112917.json	evidence/outputs/01H1-112917.png
+01H1-112918	paired	Fish	112918	1	False	0.6	0	evidence/graphs/01H1-112918.json	evidence/outputs/01H1-112918.png
+01H2-112916	paired	Fish	112916	1	False	0.6	0	evidence/graphs/01H2-112916.json	evidence/outputs/01H2-112916.png
+01H2-112917	paired	Fish	112917	1	False	0.6	0	evidence/graphs/01H2-112917.json	evidence/outputs/01H2-112917.png
+01H2-112918	paired	Fish	112918	1	False	0.6	0	evidence/graphs/01H2-112918.json	evidence/outputs/01H2-112918.png
+07H1-806423	paired	Colored Stones	806423	1	False	0.6	0	evidence/graphs/07H1-806423.json	evidence/outputs/07H1-806423.png
+07H1-806424	paired	Colored Stones	806424	1	False	0.6	0	evidence/graphs/07H1-806424.json	evidence/outputs/07H1-806424.png
+07H1-806425	paired	Colored Stones	806425	1	False	0.6	0	evidence/graphs/07H1-806425.json	evidence/outputs/07H1-806425.png
+07H2-806423	paired	Colored Stones	806423	1	False	0.6	0	evidence/graphs/07H2-806423.json	evidence/outputs/07H2-806423.png
+07H2-806424	paired	Colored Stones	806424	1	False	0.6	0	evidence/graphs/07H2-806424.json	evidence/outputs/07H2-806424.png
+07H2-806425	paired	Colored Stones	806425	1	False	0.6	0	evidence/graphs/07H2-806425.json	evidence/outputs/07H2-806425.png
+r32-layout-806423	retest	Colored Stones	806423	1	False	0.6	0.5	evidence/graphs/r32-layout-806423.json	evidence/plates/trials/stones-a.png
+r32-layout-806424	retest	Colored Stones	806424	1	False	0.6	0.5	evidence/graphs/r32-layout-806424.json	evidence/outputs/r32-layout-806424.png
+r32-layout-806425	retest	Colored Stones	806425	1	False	0.6	0.5	evidence/graphs/r32-layout-806425.json	evidence/outputs/r32-layout-806425.png
+r32-plain-806423	retest	Colored Stones	806423	1	False	0.6	0	evidence/graphs/r32-plain-806423.json	evidence/outputs/r32-plain-806423.png
+r33-layout-112916	retest	Fish	112916	1	False	0.6	0.5	evidence/graphs/r33-layout-112916.json	evidence/plates/trials/fish-b.png
+r33-layout-112917	retest	Fish	112917	1	False	0.6	0.5	evidence/graphs/r33-layout-112917.json	evidence/outputs/r33-layout-112917.png
+r33-layout-112918	retest	Fish	112918	1	False	0.6	0.5	evidence/graphs/r33-layout-112918.json	evidence/outputs/r33-layout-112918.png
+r33-plain-112916	retest	Fish	112916	1	False	0.6	0	evidence/graphs/r33-plain-112916.json	evidence/outputs/r33-plain-112916.png
+r34-layout-806423	retest	Colored Stones	806423	1	False	0.6	0.5	evidence/graphs/r34-layout-806423.json	evidence/plates/trials/stones-b.png
+r34-layout-806424	retest	Colored Stones	806424	1	False	0.6	0.5	evidence/graphs/r34-layout-806424.json	evidence/outputs/r34-layout-806424.png
+r34-layout-806425	retest	Colored Stones	806425	1	False	0.6	0.5	evidence/graphs/r34-layout-806425.json	evidence/outputs/r34-layout-806425.png
+r34-plain-806423	retest	Colored Stones	806423	1	False	0.6	0	evidence/graphs/r34-plain-806423.json	evidence/outputs/r34-plain-806423.png
+r35-layout-112916	retest	Fish	112916	1	False	0.6	0.5	evidence/graphs/r35-layout-112916.json	evidence/plates/trials/fish-a.png
+r35-layout-112917	retest	Fish	112917	1	False	0.6	0.5	evidence/graphs/r35-layout-112917.json	evidence/outputs/r35-layout-112917.png
+r35-layout-112918	retest	Fish	112918	1	False	0.6	0.5	evidence/graphs/r35-layout-112918.json	evidence/outputs/r35-layout-112918.png
+r35-plain-112916	retest	Fish	112916	1	False	0.6	0	evidence/graphs/r35-plain-112916.json	evidence/outputs/r35-plain-112916.png
+r36-anchor-806423	retest	Colored Stones	806423	0.36	False	0.6	0	evidence/graphs/r36-anchor-806423.json	evidence/outputs/r36-anchor-806423.png
+r36-text-806423	retest	Colored Stones	806423	0.36	False	0.6	0	evidence/graphs/r36-text-806423.json	evidence/outputs/r36-text-806423.png
+r36-anchor-806424	retest	Colored Stones	806424	0.36	False	0.6	0	evidence/graphs/r36-anchor-806424.json	evidence/outputs/r36-anchor-806424.png
+r36-text-806424	retest	Colored Stones	806424	0.36	False	0.6	0	evidence/graphs/r36-text-806424.json	evidence/outputs/r36-text-806424.png
+r36-feather-806423	retest	Colored Stones	806423	0.36	False	0.6	0	evidence/graphs/r36-feather-806423.json	evidence/outputs/r36-feather-806423.png
+r38-anchor-112916	retest	Fish	112916	0.36	False	0.6	0	evidence/graphs/r38-anchor-112916.json	evidence/plates/trials/fish-color-target.png
+r38-text-112916	retest	Fish	112916	0.36	False	0.6	0	evidence/graphs/r38-text-112916.json	evidence/plates/trials/fish-color-text.png
+r38-anchor-112917	retest	Fish	112917	0.36	False	0.6	0	evidence/graphs/r38-anchor-112917.json	evidence/outputs/r38-anchor-112917.png
+r38-text-112917	retest	Fish	112917	0.36	False	0.6	0	evidence/graphs/r38-text-112917.json	evidence/outputs/r38-text-112917.png
+r38-feather-112916	retest	Fish	112916	0.36	False	0.6	0	evidence/graphs/r38-feather-112916.json	evidence/outputs/r38-feather-112916.png
+r37-anchor-112916	retest	Fish	112916	0.36	False	0.6	0	evidence/graphs/r37-anchor-112916.json	evidence/outputs/r37-anchor-112916.png
+r39-layout-806423	retest	Colored Stones	806423	1	False	0.6	0.5	evidence/graphs/r39-layout-806423.json	evidence/plates/trials/stones-test.png
+r39-layout-806424	retest	Colored Stones	806424	1	False	0.6	0.5	evidence/graphs/r39-layout-806424.json	evidence/outputs/r39-layout-806424.png
+r40-layout-112916	retest	Fish	112916	1	False	0.6	0.5	evidence/graphs/r40-layout-112916.json	evidence/outputs/r40-layout-112916.png
+r40-layout-112917	retest	Fish	112917	1	False	0.6	0.5	evidence/graphs/r40-layout-112917.json	evidence/outputs/r40-layout-112917.png
+r41-bounded-112916	shape	Fish	112916	0.86	False	0.6	0.5	evidence/graphs/r41-bounded-112916.json	evidence/plates/trials/fish-first-pass.png
+r41-bounded-112917	shape	Fish	112917	0.86	False	0.6	0.5	evidence/graphs/r41-bounded-112917.json	evidence/outputs/r41-bounded-112917.png
+r41-fullnoise-112916	shape	Fish	112916	1	False	0.6	0.5	evidence/graphs/r41-fullnoise-112916.json	evidence/outputs/r41-fullnoise-112916.png
+r41-layout-112916	shape	Fish	112916	1	False	0.6	0.5	evidence/graphs/r41-layout-112916.json	evidence/plates/trials/fish-full.png
+r41-layout-112917	shape	Fish	112917	1	False	0.6	0.5	evidence/graphs/r41-layout-112917.json	evidence/outputs/r41-layout-112917.png
+r41-subtle-112916	shape	Fish	112916	0.64	False	0.6	0.5	evidence/graphs/r41-subtle-112916.json	evidence/outputs/r41-subtle-112916.png
+r42-bounded-112916	shape	Fish	112916	0.86	False	0.6	0.5	evidence/graphs/r42-bounded-112916.json	evidence/plates/trials/fish-revised.png
+r42-bounded-112917	shape	Fish	112917	0.86	False	0.6	0.5	evidence/graphs/r42-bounded-112917.json	evidence/plates/trials/fish-alternate.png
+r42-fullnoise-112916	shape	Fish	112916	1	False	0.6	0.5	evidence/graphs/r42-fullnoise-112916.json	evidence/outputs/r42-fullnoise-112916.png
+04V1layout	lotus	Lotus Leaves	461204	1	False	0.6	0.5	evidence/graphs/04V1layout.json	evidence/outputs/04V1layout.png
+04V2layout	lotus	Lotus Leaves	461204	1	False	0.6	0.5	evidence/graphs/04V2layout.json	evidence/plates/trials/lotus-reference.png
+r11-anchor-461204	lotus	Lotus Leaves	461204	0.36	False	0.6	0	evidence/graphs/r11-anchor-461204.json	evidence/outputs/r11-anchor-461204.png
+r16-layout-461205	lotus	Lotus Leaves	461205	1	False	0.6	0.5	evidence/graphs/r16-layout-461205.json	evidence/outputs/r16-layout-461205.png
+r17-layout-461204	lotus	Lotus Leaves	461204	1	False	0.6	0.5	evidence/graphs/r17-layout-461204.json	evidence/plates/trials/lotus-vertical.png
+r22-feather-461204	lotus	Lotus Leaves	461204	0.36	False	0.6	0	evidence/graphs/r22-feather-461204.json	evidence/plates/trials/lotus-a.png
+r23-feather-461204	lotus	Lotus Leaves	461204	0.36	False	0.6	0	evidence/graphs/r23-feather-461204.json	evidence/plates/trials/lotus-b.png
+r31-layout-461204	lotus	Lotus Leaves	461204	1	False	0.6	0.5	evidence/graphs/r31-layout-461204.json	evidence/plates/trials/lotus-horizontal.png

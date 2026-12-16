@@ -1,50 +1,57 @@
 # Authorship in the Making
 
-**Sophia Yang** · Painting, custom software and ceramics · 2026–present
+**Sophia Yang** · Painting, human–AI interaction and ceramics · 2026–present
 
-When I create with AI, which of my decisions shape the work? I built a workbench to compare what I asked for with what changed in an image. In the studio, I followed selected proposals through hand painting and firing.
+[Illustrated portfolio](https://jimengyang.com/#project/authorship) · [Workflow](https://jimengyang.com/#project/authorship/directions) · [Evidence index](evidence/README.md) · [Reproduce the checks](docs/verification.md)
 
-## How I work with AI
+An AI proposal can change the direction of a painting. A record of the final selection alone loses the distinction between a form the model introduced, a change I requested and a change I actually made.
 
-I begin with a relationship in one of my paintings. I can ask the model to develop it within the same subject or let it take on another role. A petal’s edge, for example, can become the ridge of a hill. I record the proposal, my response and the effect of my next action. The [flower studies](https://jimengyang.com/#project/authorship/tools) show both a revision I kept and a change the model never made.
+I built a workbench that links a proposal to **a particular version, a region of the image, my judgment and the resulting revision**. I use those records to study how my decisions enter the work. I also follow selected compositions onto clay, where the shape of the support and the firing introduce further changes.
 
-[Follow the illustrated workflow](https://jimengyang.com/#project/authorship/directions)
+## One decision from proposal to fired tile
 
-## From a photograph to a proposal
+| Source painting | Proposed layout | Selected render | Underglaze | Fired surface |
+| :---: | :---: | :---: | :---: | :---: |
+| <img src="results/artworks/new_right-o.jpg" height="145" alt="Pink and violet flowers in a narrow field"> | <img src="evidence/inputs/b2c1680643242568.png" height="145" alt="Line drawing of flowers inside a bowl"> | <img src="evidence/outputs/bowl-035.png" height="145" alt="The bowl on an open pink ground"> | <img src="results/ceramics/painted-05.webp" height="145" alt="Painted round tile before clear glaze"> | <img src="results/ceramics/fired-05.webp" height="145" alt="Darkened leaves and yellow-green center after firing"> |
 
-1. **Translate the painting.** I tested the [full painting Skill, version 0.33, in Chinese](technical/skills/painting-cocreation-0.33.md) in the Gemini web interface. Its last section documents a decision specific to one painting.
-2. **Check line and color separately.** An [independent test of line and texture, in Chinese](technical/skills/line-and-texture-test.md) helped me see why smoothing a surface could also erase hatching. The [studio comparisons](https://jimengyang.com/#project/authorship/reading) show the trade-off.
-3. **Propose compositions.** In a later version of the workbench, my [English reading brief](technical/skills/visual-reading.txt) asked for observations tied to visible evidence and two directions for developing them. Bracketed fields stand in for measurements, a session reference and optional feedback. I later separated observation and revision into two exchanges.
+In this early study, a coding assistant proposed the bowl. I held the prompt, drawing and seed fixed and raised the image reference weight from [0.20](evidence/graphs/bowl-020.json) to [0.35](evidence/graphs/bowl-035.json). I chose the second version for the space around its flowers, then shifted the stems to fit the rim. The darkening of the leaves became apparent only after firing. [Read the studio record](docs/07-ceramics.md).
 
-These documents show how I revised instructions for Gemini. I trained a separate LoRA with Stable Diffusion 1.5. For an English overview of the original collaboration rules, see the [studio protocol](technical/collaboration-skill.en.md).
+## Research and implementation
 
-## What you can inspect
+The eight sections below follow the portfolio. The work developed through multiple iterations. The ceramic studies and the later software tests belong to different stages of that development.
 
-| Study | Files | What to look for |
+| Section | Research focus | Inspect the evidence |
 | --- | --- | --- |
-| Reading a painting | [Studio protocol](technical/collaboration-skill.en.md) | How I describe visual relationships, develop two directions and record my response. |
-| Training on my paintings | [Python training script](technical/train_lora.py) · [Run record](technical/training-record.json) | Seven training paintings, two development works and one held-out painting. The base model stayed frozen. |
-| Using the adapter in ComfyUI | [Weight conversion script](technical/convert_for_comfy.py) · [Source checksums](technical/source-manifest.json) | How I mapped attention weights and preserved their scaling when moving between tools. |
-| Testing local revisions | [Selected study data](technical/study-record.json) | The five-stage training run, layout tests, local color measurements and protected pixels. |
+| [01 · Authorship](docs/01-authorship.md) | Attribute the proposal, the artist’s response and its visible consequences separately. | [Decision records](evidence/decisions.tsv) |
+| [02 · Co-creation workflow](docs/02-workflow.md) | Move between a painting, a model proposal, a local render and a studio decision. | [Workbench source](technical/workbench/) |
+| [03 · Visual language](docs/03-translation.md) | Distinguish hatching from texture and test color across overlapping washes. | [Four instruction sets](technical/skills/) and [ten adopted translations](evidence/translation/adopted.tsv) |
+| [04 · Composition](docs/04-composition.md) | Rearrange a subject or give a familiar relationship a new function. | [Proposals](evidence/proposals/) and [layout records](evidence/guides.json) |
+| [05 · Rendering and training](docs/05-models.md) | Separate reference guidance, geometry and learned weights in paired tests. | [Training history](technical/training/history.json) and [twelve-image review](evidence/stones-screen.tsv) |
+| [06 · Feedback and revision](docs/06-feedback.md) | Bind feedback to its source image and verify the scope of a local edit. | [Review logic](technical/workbench/ledger.mjs) and [masked revision](technical/workbench/structure.py) |
+| [07 · Ceramic transfer](docs/07-ceramics.md) | Trace decisions made at the rim and changes observed after firing. | [Eight before-and-after pairs](results/ceramics/) |
+| [08 · Reflection](docs/08-limits.md) | Identify failed transfers, confounds and the next experiments. | [Recorded measurements](technical/study-record.json) |
 
-## What changed with training?
+## Findings from my studio
 
-| Base model | 40 updates | 80 updates | 120 updates |
-| --- | --- | --- | --- |
-| ![Rounded yellow fruit on a table](technical/fruit_base.png) | ![Fruit after 40 updates](technical/fruit_step040.png) | ![Fruit after 80 updates](technical/fruit_step080.png) | ![Fruit after 120 updates](technical/fruit_step120.png) |
+- **A closer global match can lose a local relationship.** In *Lotus Leaves*, adjusting the midtones brought the reference closer to the painting. The resulting render lost much of the teal that had carried the eye across the composition. [Color analysis](docs/03-translation.md#checking-the-correction-in-a-render)
+- **A guide improved spatial agreement in four paired comparisons.** I measured both coverage of the proposed drawing and agreement of rendered edges with it. The scores describe placement. I reviewed the images separately for artistic value. [Layout test](docs/05-models.md#the-effect-of-a-guide)
+- **An edit can respect a boundary and still miss its target.** Seven masked *Fish* renders preserved every exterior pixel. In a separate color experiment, 98.33% of selected pixels moved closer to their targets and 44.09% reached my tolerance. [Local tests](docs/06-feedback.md)
+- **Personal LoRA remains experimental.** In a review with settings hidden, the study I singled out used both guidance inputs with the personal adapter disabled. Repeated training has yet to establish transfer of my decisions to a new painting. [Adapter experiments](docs/05-models.md#personal-lora)
 
-I rendered the same still-life prompt independently at each checkpoint with seed 806412. The fruits lengthen and touch while the edge of the table stays level. I used no image reference or edge guide in this test. The [comparison record](technical/checkpoint-comparison.json) lists the prompt and sampling settings.
+## Running the audit
 
-## From a painting to a tile
+Use Python 3.13 with the [recorded dependencies](requirements-audit.txt) and Node.js 24. Run from a local copy of this repository.
 
-| Pink and Violet Flowers | Selected bowl study | Underglaze | Glaze firing |
-| --- | --- | --- | --- |
-| <img src="results/artworks/new_right-o.jpg" alt="The original flower painting" height="155"> | <img src="results/artworks/new_right-s1.jpg" alt="A shallow green bowl on a pink ground" height="155"> | <img src="results/ceramics/painted-05.webp" alt="Tile 05 before clear glaze" height="155"> | <img src="results/ceramics/fired-05.webp" alt="Tile 05 after firing" height="155"> |
+```sh
+python3 -m pip install -r requirements-audit.txt
+python3 -B verify.py
+node --test technical/workbench/tests/*.test.mjs
+```
 
-Compare the ComfyUI workflows at [reference weight 0.20](technical/reference-020-workflow.json) and [reference weight 0.35](technical/reference-035-workflow.json). In node 9, the image reference changes strength. The prompt, layout guide, LoRA strength and seed stay fixed. I chose 0.35 and redrew the composition for a round tile.
+The checks run offline after installation. They rebuild graph definitions, verify file relationships and recompute image measurements. They make no model calls. The [blank review tool](technical/workbench/review.html) is a self-contained, Chinese-language file for comparing images locally.
 
-## Scope of the release
+## Scope
 
-This repository contains selected source files, recorded experiments and a static web prototype. In the later feedback studies, I transferred proposals from Gemini’s web interface by hand and rendered them locally with ComfyUI. The [local revision study for *Fish*](https://jimengyang.com/#project/authorship/fish) shows what the mask protected and why I asked for another revision.
+This is a **single-artist practice study**. Gemini was used through a web browser. I transferred its text and layout data manually. Stable Diffusion 1.5 ran locally through ComfyUI. I trained the personal adapter separately. Feedback records do not automatically update model weights.
 
-The local generation service, trained weights and complete training dataset are outside this release. The scripts and workflow files require those local inputs to reproduce the runs. The observations here come from my own studio practice.
+The [archive](evidence/README.md) includes the public artwork and process files used by the portfolio, selected workbench components, training scripts, inference graphs and measurements. The running service, model weights, full-resolution training corpus and private conversations are excluded. The earlier static prototype remains in the repository for historical context. The [personal portfolio](https://jimengyang.com/#project/authorship) presents the current project.

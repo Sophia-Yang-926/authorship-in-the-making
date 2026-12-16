@@ -1,0 +1,30 @@
+{
+  "prompt": "Enhance the central fish motif of L-ddEuIzX4.jpg, replacing muddy dark brownish and dull grey tones inside the fish body with vibrant warm yellow, vermilion, and bright rose-pink, echoing the rich light-and-dark interlocking texture and glowing hues of ivCN8zQBzfoHkhM-.jpg.",
+  "zones": [
+    {
+      "color": "#F3B212",
+      "role": "提升鱼身浅色亮部，注入原画生动明黄，打破沉闷",
+      "ids": [
+        44,
+        47
+      ]
+    },
+    {
+      "color": "#E55026",
+      "role": "还原原画中浅色与深色交界处鲜活的朱红/橘红色组织",
+      "ids": [
+        38,
+        48,
+        49
+      ]
+    },
+    {
+      "color": "#ECA0B2",
+      "role": "提亮鱼身内部灰闷块面为亮粉、浅玫瑰红，强化浅色交错感",
+      "ids": [
+        46,
+        56
+      ]
+    }
+  ]
+}

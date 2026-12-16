@@ -1,0 +1,30 @@
+{
+  "prompt": "Refine the upper-middle central fish body by replacing dull brownish and muted grey-purple patches with luminous warm yellow, vibrant vermilion-orange, and bright rose-pink, restoring the lively interlocking light-and-dark structure of the original painting while keeping the dark outline intact.",
+  "zones": [
+    {
+      "color": "#F3B212",
+      "role": "提亮鱼身中上部暗褐块为明黄，注入亮部层次",
+      "ids": [
+        44,
+        47
+      ]
+    },
+    {
+      "color": "#E55026",
+      "role": "将鱼身左侧及中上部暗红褐转为鲜明朱红橘，丰富浅深交接",
+      "ids": [
+        38,
+        48,
+        49
+      ]
+    },
+    {
+      "color": "#ECA0B2",
+      "role": "提亮鱼身内部灰暗块面为亮浅粉，减轻沉闷感",
+      "ids": [
+        46,
+        56
+      ]
+    }
+  ]
+}

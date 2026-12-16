@@ -1,0 +1,2463 @@
+{
+  "r32-layout-806423": {
+    "centerByScale": [
+      12.197,
+      13.334,
+      12.18
+    ],
+    "centerPct": 12.571,
+    "gridPct": [
+      10.717,
+      10.147,
+      9.518,
+      12.972,
+      12.571,
+      11.293,
+      9.754,
+      12.669,
+      10.36
+    ],
+    "strongestCell": 3,
+    "largestPct": 12.972,
+    "effectiveCells": 8.944,
+    "circle": {
+      "peak": {
+        "radius": 0.4,
+        "sectors": 10,
+        "portion": 41.6667
+      },
+      "threshold": 4.416,
+      "all": [
+        {
+          "radius": 0.12,
+          "sectors": 9,
+          "portion": 37.5
+        },
+        {
+          "radius": 0.14,
+          "sectors": 9,
+          "portion": 37.5
+        },
+        {
+          "radius": 0.16,
+          "sectors": 8,
+          "portion": 33.3333
+        },
+        {
+          "radius": 0.18,
+          "sectors": 6,
+          "portion": 25.0
+        },
+        {
+          "radius": 0.2,
+          "sectors": 5,
+          "portion": 20.8333
+        },
+        {
+          "radius": 0.22,
+          "sectors": 6,
+          "portion": 25.0
+        },
+        {
+          "radius": 0.24,
+          "sectors": 5,
+          "portion": 20.8333
+        },
+        {
+          "radius": 0.26,
+          "sectors": 3,
+          "portion": 12.5
+        },
+        {
+          "radius": 0.28,
+          "sectors": 1,
+          "portion": 4.1667
+        },
+        {
+          "radius": 0.3,
+          "sectors": 2,
+          "portion": 8.3333
+        },
+        {
+          "radius": 0.32,
+          "sectors": 2,
+          "portion": 8.3333
+        },
+        {
+          "radius": 0.34,
+          "sectors": 5,
+          "portion": 20.8333
+        },
+        {
+          "radius": 0.36,
+          "sectors": 8,
+          "portion": 33.3333
+        },
+        {
+          "radius": 0.38,
+          "sectors": 9,
+          "portion": 37.5
+        },
+        {
+          "radius": 0.4,
+          "sectors": 10,
+          "portion": 41.6667
+        }
+      ]
+    }
+  },
+  "r32-layout-806424": {
+    "centerByScale": [
+      10.13,
+      10.09,
+      10.415
+    ],
+    "centerPct": 10.212,
+    "gridPct": [
+      8.768,
+      8.541,
+      14.784,
+      10.607,
+      10.212,
+      10.081,
+      14.789,
+      14.222,
+      7.995
+    ],
+    "strongestCell": 6,
+    "largestPct": 14.789,
+    "effectiveCells": 8.763,
+    "circle": {
+      "peak": {
+        "radius": 0.36,
+        "sectors": 9,
+        "portion": 37.5
+      },
+      "threshold": 3.241,
+      "all": [
+        {
+          "radius": 0.12,
+          "sectors": 4,
+          "portion": 16.6667
+        },
+        {
+          "radius": 0.14,
+          "sectors": 4,
+          "portion": 16.6667
+        },
+        {
+          "radius": 0.16,
+          "sectors": 3,
+          "portion": 12.5
+        },
+        {
+          "radius": 0.18,
+          "sectors": 3,
+          "portion": 12.5
+        },
+        {
+          "radius": 0.2,
+          "sectors": 2,
+          "portion": 8.3333
+        },
+        {
+          "radius": 0.22,
+          "sectors": 2,
+          "portion": 8.3333
+        },
+        {
+          "radius": 0.24,
+          "sectors": 1,
+          "portion": 4.1667
+        },
+        {
+          "radius": 0.26,
+          "sectors": 1,
+          "portion": 4.1667
+        },
+        {
+          "radius": 0.28,
+          "sectors": 2,
+          "portion": 8.3333
+        },
+        {
+          "radius": 0.3,
+          "sectors": 5,
+          "portion": 20.8333
+        },
+        {
+          "radius": 0.32,
+          "sectors": 5,
+          "portion": 20.8333
+        },
+        {
+          "radius": 0.34,
+          "sectors": 8,
+          "portion": 33.3333
+        },
+        {
+          "radius": 0.36,
+          "sectors": 9,
+          "portion": 37.5
+        },
+        {
+          "radius": 0.38,
+          "sectors": 9,
+          "portion": 37.5
+        },
+        {
+          "radius": 0.4,
+          "sectors": 8,
+          "portion": 33.3333
+        }
+      ]
+    }
+  },
+  "r32-layout-806425": {
+    "centerByScale": [
+      9.596,
+      10.374,
+      11.503
+    ],
+    "centerPct": 10.491,
+    "gridPct": [
+      10.425,
+      7.708,
+      11.44,
+      10.77,
+      10.491,
+      13.136,
+      8.928,
+      15.033,
+      12.07
+    ],
+    "strongestCell": 7,
+    "largestPct": 15.033,
+    "effectiveCells": 8.848,
+    "circle": {
+      "peak": {
+        "radius": 0.38,
+        "sectors": 11,
+        "portion": 45.8333
+      },
+      "threshold": 3.431,
+      "all": [
+        {
+          "radius": 0.12,
+          "sectors": 8,
+          "portion": 33.3333
+        },
+        {
+          "radius": 0.14,
+          "sectors": 6,
+          "portion": 25.0
+        },
+        {
+          "radius": 0.16,
+          "sectors": 3,
+          "portion": 12.5
+        },
+        {
+          "radius": 0.18,
+          "sectors": 2,
+          "portion": 8.3333
+        },
+        {
+          "radius": 0.2,
+          "sectors": 4,
+          "portion": 16.6667
+        },
+        {
+          "radius": 0.22,
+          "sectors": 4,
+          "portion": 16.6667
+        },
+        {
+          "radius": 0.24,
+          "sectors": 3,
+          "portion": 12.5
+        },
+        {
+          "radius": 0.26,
+          "sectors": 2,
+          "portion": 8.3333
+        },
+        {
+          "radius": 0.28,
+          "sectors": 1,
+          "portion": 4.1667
+        },
+        {
+          "radius": 0.3,
+          "sectors": 2,
+          "portion": 8.3333
+        },
+        {
+          "radius": 0.32,
+          "sectors": 3,
+          "portion": 12.5
+        },
+        {
+          "radius": 0.34,
+          "sectors": 5,
+          "portion": 20.8333
+        },
+        {
+          "radius": 0.36,
+          "sectors": 8,
+          "portion": 33.3333
+        },
+        {
+          "radius": 0.38,
+          "sectors": 11,
+          "portion": 45.8333
+        },
+        {
+          "radius": 0.4,
+          "sectors": 11,
+          "portion": 45.8333
+        }
+      ]
+    }
+  },
+  "r33-layout-112916": {
+    "centerByScale": [
+      20.622,
+      20.375,
+      17.988
+    ],
+    "centerPct": 19.661,
+    "gridPct": [
+      7.041,
+      15.619,
+      9.449,
+      6.924,
+      19.661,
+      8.615,
+      10.865,
+      13.263,
+      8.564
+    ],
+    "strongestCell": 4,
+    "largestPct": 19.661,
+    "effectiveCells": 8.459,
+    "circle": {
+      "peak": {
+        "radius": 0.16,
+        "sectors": 14,
+        "portion": 58.3333
+      },
+      "threshold": 2.083,
+      "all": [
+        {
+          "radius": 0.12,
+          "sectors": 8,
+          "portion": 33.3333
+        },
+        {
+          "radius": 0.14,
+          "sectors": 12,
+          "portion": 50.0
+        },
+        {
+          "radius": 0.16,
+          "sectors": 14,
+          "portion": 58.3333
+        },
+        {
+          "radius": 0.18,
+          "sectors": 12,
+          "portion": 50.0
+        },
+        {
+          "radius": 0.2,
+          "sectors": 13,
+          "portion": 54.1667
+        },
+        {
+          "radius": 0.22,
+          "sectors": 12,
+          "portion": 50.0
+        },
+        {
+          "radius": 0.24,
+          "sectors": 12,
+          "portion": 50.0
+        },
+        {
+          "radius": 0.26,
+          "sectors": 12,
+          "portion": 50.0
+        },
+        {
+          "radius": 0.28,
+          "sectors": 10,
+          "portion": 41.6667
+        },
+        {
+          "radius": 0.3,
+          "sectors": 8,
+          "portion": 33.3333
+        },
+        {
+          "radius": 0.32,
+          "sectors": 5,
+          "portion": 20.8333
+        },
+        {
+          "radius": 0.34,
+          "sectors": 6,
+          "portion": 25.0
+        },
+        {
+          "radius": 0.36,
+          "sectors": 5,
+          "portion": 20.8333
+        },
+        {
+          "radius": 0.38,
+          "sectors": 7,
+          "portion": 29.1667
+        },
+        {
+          "radius": 0.4,
+          "sectors": 8,
+          "portion": 33.3333
+        }
+      ]
+    }
+  },
+  "r33-layout-112917": {
+    "centerByScale": [
+      15.366,
+      13.666,
+      11.013
+    ],
+    "centerPct": 13.348,
+    "gridPct": [
+      10.235,
+      12.564,
+      13.166,
+      8.768,
+      13.348,
+      11.896,
+      9.54,
+      10.462,
+      10.02
+    ],
+    "strongestCell": 4,
+    "largestPct": 13.348,
+    "effectiveCells": 8.91,
+    "circle": {
+      "peak": {
+        "radius": 0.18,
+        "sectors": 14,
+        "portion": 58.3333
+      },
+      "threshold": 2.106,
+      "all": [
+        {
+          "radius": 0.12,
+          "sectors": 9,
+          "portion": 37.5
+        },
+        {
+          "radius": 0.14,
+          "sectors": 11,
+          "portion": 45.8333
+        },
+        {
+          "radius": 0.16,
+          "sectors": 13,
+          "portion": 54.1667
+        },
+        {
+          "radius": 0.18,
+          "sectors": 14,
+          "portion": 58.3333
+        },
+        {
+          "radius": 0.2,
+          "sectors": 11,
+          "portion": 45.8333
+        },
+        {
+          "radius": 0.22,
+          "sectors": 10,
+          "portion": 41.6667
+        },
+        {
+          "radius": 0.24,
+          "sectors": 10,
+          "portion": 41.6667
+        },
+        {
+          "radius": 0.26,
+          "sectors": 12,
+          "portion": 50.0
+        },
+        {
+          "radius": 0.28,
+          "sectors": 13,
+          "portion": 54.1667
+        },
+        {
+          "radius": 0.3,
+          "sectors": 13,
+          "portion": 54.1667
+        },
+        {
+          "radius": 0.32,
+          "sectors": 11,
+          "portion": 45.8333
+        },
+        {
+          "radius": 0.34,
+          "sectors": 6,
+          "portion": 25.0
+        },
+        {
+          "radius": 0.36,
+          "sectors": 3,
+          "portion": 12.5
+        },
+        {
+          "radius": 0.38,
+          "sectors": 4,
+          "portion": 16.6667
+        },
+        {
+          "radius": 0.4,
+          "sectors": 3,
+          "portion": 12.5
+        }
+      ]
+    }
+  },
+  "r33-layout-112918": {
+    "centerByScale": [
+      20.613,
+      17.966,
+      15.443
+    ],
+    "centerPct": 18.008,
+    "gridPct": [
+      10.175,
+      14.884,
+      11.033,
+      7.645,
+      18.008,
+      9.29,
+      8.865,
+      11.817,
+      8.284
+    ],
+    "strongestCell": 4,
+    "largestPct": 18.008,
+    "effectiveCells": 8.661,
+    "circle": {
+      "peak": {
+        "radius": 0.12,
+        "sectors": 15,
+        "portion": 62.5
+      },
+      "threshold": 2.196,
+      "all": [
+        {
+          "radius": 0.12,
+          "sectors": 15,
+          "portion": 62.5
+        },
+        {
+          "radius": 0.14,
+          "sectors": 13,
+          "portion": 54.1667
+        },
+        {
+          "radius": 0.16,
+          "sectors": 10,
+          "portion": 41.6667
+        },
+        {
+          "radius": 0.18,
+          "sectors": 7,
+          "portion": 29.1667
+        },
+        {
+          "radius": 0.2,
+          "sectors": 6,
+          "portion": 25.0
+        },
+        {
+          "radius": 0.22,
+          "sectors": 4,
+          "portion": 16.6667
+        },
+        {
+          "radius": 0.24,
+          "sectors": 4,
+          "portion": 16.6667
+        },
+        {
+          "radius": 0.26,
+          "sectors": 5,
+          "portion": 20.8333
+        },
+        {
+          "radius": 0.28,
+          "sectors": 6,
+          "portion": 25.0
+        },
+        {
+          "radius": 0.3,
+          "sectors": 6,
+          "portion": 25.0
+        },
+        {
+          "radius": 0.32,
+          "sectors": 6,
+          "portion": 25.0
+        },
+        {
+          "radius": 0.34,
+          "sectors": 7,
+          "portion": 29.1667
+        },
+        {
+          "radius": 0.36,
+          "sectors": 6,
+          "portion": 25.0
+        },
+        {
+          "radius": 0.38,
+          "sectors": 6,
+          "portion": 25.0
+        },
+        {
+          "radius": 0.4,
+          "sectors": 7,
+          "portion": 29.1667
+        }
+      ]
+    }
+  },
+  "r34-layout-806423": {
+    "centerByScale": [
+      7.029,
+      8.299,
+      7.927
+    ],
+    "centerPct": 7.751,
+    "gridPct": [
+      14.265,
+      11.191,
+      10.974,
+      11.51,
+      7.751,
+      7.433,
+      12.104,
+      13.052,
+      11.718
+    ],
+    "strongestCell": 0,
+    "largestPct": 14.265,
+    "effectiveCells": 8.831,
+    "circle": {
+      "peak": {
+        "radius": 0.26,
+        "sectors": 8,
+        "portion": 33.3333
+      },
+      "threshold": 2.649,
+      "all": [
+        {
+          "radius": 0.12,
+          "sectors": 0,
+          "portion": 0.0
+        },
+        {
+          "radius": 0.14,
+          "sectors": 1,
+          "portion": 4.1667
+        },
+        {
+          "radius": 0.16,
+          "sectors": 4,
+          "portion": 16.6667
+        },
+        {
+          "radius": 0.18,
+          "sectors": 7,
+          "portion": 29.1667
+        },
+        {
+          "radius": 0.2,
+          "sectors": 7,
+          "portion": 29.1667
+        },
+        {
+          "radius": 0.22,
+          "sectors": 6,
+          "portion": 25.0
+        },
+        {
+          "radius": 0.24,
+          "sectors": 6,
+          "portion": 25.0
+        },
+        {
+          "radius": 0.26,
+          "sectors": 8,
+          "portion": 33.3333
+        },
+        {
+          "radius": 0.28,
+          "sectors": 8,
+          "portion": 33.3333
+        },
+        {
+          "radius": 0.3,
+          "sectors": 8,
+          "portion": 33.3333
+        },
+        {
+          "radius": 0.32,
+          "sectors": 7,
+          "portion": 29.1667
+        },
+        {
+          "radius": 0.34,
+          "sectors": 6,
+          "portion": 25.0
+        },
+        {
+          "radius": 0.36,
+          "sectors": 5,
+          "portion": 20.8333
+        },
+        {
+          "radius": 0.38,
+          "sectors": 5,
+          "portion": 20.8333
+        },
+        {
+          "radius": 0.4,
+          "sectors": 5,
+          "portion": 20.8333
+        }
+      ]
+    }
+  },
+  "r34-layout-806424": {
+    "centerByScale": [
+      12.105,
+      11.456,
+      12.384
+    ],
+    "centerPct": 11.982,
+    "gridPct": [
+      11.843,
+      10.194,
+      11.826,
+      10.672,
+      11.982,
+      9.901,
+      10.1,
+      13.181,
+      10.3
+    ],
+    "strongestCell": 7,
+    "largestPct": 13.181,
+    "effectiveCells": 8.959,
+    "circle": {
+      "peak": {
+        "radius": 0.22,
+        "sectors": 8,
+        "portion": 33.3333
+      },
+      "threshold": 4.297,
+      "all": [
+        {
+          "radius": 0.12,
+          "sectors": 6,
+          "portion": 25.0
+        },
+        {
+          "radius": 0.14,
+          "sectors": 3,
+          "portion": 12.5
+        },
+        {
+          "radius": 0.16,
+          "sectors": 3,
+          "portion": 12.5
+        },
+        {
+          "radius": 0.18,
+          "sectors": 4,
+          "portion": 16.6667
+        },
+        {
+          "radius": 0.2,
+          "sectors": 7,
+          "portion": 29.1667
+        },
+        {
+          "radius": 0.22,
+          "sectors": 8,
+          "portion": 33.3333
+        },
+        {
+          "radius": 0.24,
+          "sectors": 5,
+          "portion": 20.8333
+        },
+        {
+          "radius": 0.26,
+          "sectors": 2,
+          "portion": 8.3333
+        },
+        {
+          "radius": 0.28,
+          "sectors": 0,
+          "portion": 0.0
+        },
+        {
+          "radius": 0.3,
+          "sectors": 0,
+          "portion": 0.0
+        },
+        {
+          "radius": 0.32,
+          "sectors": 1,
+          "portion": 4.1667
+        },
+        {
+          "radius": 0.34,
+          "sectors": 0,
+          "portion": 0.0
+        },
+        {
+          "radius": 0.36,
+          "sectors": 0,
+          "portion": 0.0
+        },
+        {
+          "radius": 0.38,
+          "sectors": 3,
+          "portion": 12.5
+        },
+        {
+          "radius": 0.4,
+          "sectors": 4,
+          "portion": 16.6667
+        }
+      ]
+    }
+  },
+  "r34-layout-806425": {
+    "centerByScale": [
+      8.385,
+      8.186,
+      8.514
+    ],
+    "centerPct": 8.362,
+    "gridPct": [
+      14.969,
+      7.529,
+      14.737,
+      12.801,
+      8.362,
+      13.495,
+      8.91,
+      11.468,
+      7.729
+    ],
+    "strongestCell": 0,
+    "largestPct": 14.969,
+    "effectiveCells": 8.704,
+    "circle": {
+      "peak": {
+        "radius": 0.26,
+        "sectors": 11,
+        "portion": 45.8333
+      },
+      "threshold": 2.889,
+      "all": [
+        {
+          "radius": 0.12,
+          "sectors": 0,
+          "portion": 0.0
+        },
+        {
+          "radius": 0.14,
+          "sectors": 0,
+          "portion": 0.0
+        },
+        {
+          "radius": 0.16,
+          "sectors": 0,
+          "portion": 0.0
+        },
+        {
+          "radius": 0.18,
+          "sectors": 1,
+          "portion": 4.1667
+        },
+        {
+          "radius": 0.2,
+          "sectors": 4,
+          "portion": 16.6667
+        },
+        {
+          "radius": 0.22,
+          "sectors": 7,
+          "portion": 29.1667
+        },
+        {
+          "radius": 0.24,
+          "sectors": 8,
+          "portion": 33.3333
+        },
+        {
+          "radius": 0.26,
+          "sectors": 11,
+          "portion": 45.8333
+        },
+        {
+          "radius": 0.28,
+          "sectors": 10,
+          "portion": 41.6667
+        },
+        {
+          "radius": 0.3,
+          "sectors": 9,
+          "portion": 37.5
+        },
+        {
+          "radius": 0.32,
+          "sectors": 8,
+          "portion": 33.3333
+        },
+        {
+          "radius": 0.34,
+          "sectors": 10,
+          "portion": 41.6667
+        },
+        {
+          "radius": 0.36,
+          "sectors": 8,
+          "portion": 33.3333
+        },
+        {
+          "radius": 0.38,
+          "sectors": 8,
+          "portion": 33.3333
+        },
+        {
+          "radius": 0.4,
+          "sectors": 6,
+          "portion": 25.0
+        }
+      ]
+    }
+  },
+  "r35-layout-112916": {
+    "centerByScale": [
+      14.673,
+      14.891,
+      16.147
+    ],
+    "centerPct": 15.237,
+    "gridPct": [
+      10.791,
+      14.493,
+      9.618,
+      9.775,
+      15.237,
+      10.151,
+      10.776,
+      9.534,
+      9.624
+    ],
+    "strongestCell": 4,
+    "largestPct": 15.237,
+    "effectiveCells": 8.856,
+    "circle": {
+      "peak": {
+        "radius": 0.16,
+        "sectors": 17,
+        "portion": 70.8333
+      },
+      "threshold": 2.501,
+      "all": [
+        {
+          "radius": 0.12,
+          "sectors": 16,
+          "portion": 66.6667
+        },
+        {
+          "radius": 0.14,
+          "sectors": 16,
+          "portion": 66.6667
+        },
+        {
+          "radius": 0.16,
+          "sectors": 17,
+          "portion": 70.8333
+        },
+        {
+          "radius": 0.18,
+          "sectors": 15,
+          "portion": 62.5
+        },
+        {
+          "radius": 0.2,
+          "sectors": 12,
+          "portion": 50.0
+        },
+        {
+          "radius": 0.22,
+          "sectors": 11,
+          "portion": 45.8333
+        },
+        {
+          "radius": 0.24,
+          "sectors": 9,
+          "portion": 37.5
+        },
+        {
+          "radius": 0.26,
+          "sectors": 9,
+          "portion": 37.5
+        },
+        {
+          "radius": 0.28,
+          "sectors": 5,
+          "portion": 20.8333
+        },
+        {
+          "radius": 0.3,
+          "sectors": 4,
+          "portion": 16.6667
+        },
+        {
+          "radius": 0.32,
+          "sectors": 4,
+          "portion": 16.6667
+        },
+        {
+          "radius": 0.34,
+          "sectors": 5,
+          "portion": 20.8333
+        },
+        {
+          "radius": 0.36,
+          "sectors": 4,
+          "portion": 16.6667
+        },
+        {
+          "radius": 0.38,
+          "sectors": 4,
+          "portion": 16.6667
+        },
+        {
+          "radius": 0.4,
+          "sectors": 6,
+          "portion": 25.0
+        }
+      ]
+    }
+  },
+  "r35-layout-112917": {
+    "centerByScale": [
+      18.772,
+      16.335,
+      14.556
+    ],
+    "centerPct": 16.555,
+    "gridPct": [
+      12.37,
+      18.557,
+      9.287,
+      6.693,
+      16.555,
+      10.644,
+      7.423,
+      8.516,
+      9.955
+    ],
+    "strongestCell": 1,
+    "largestPct": 18.557,
+    "effectiveCells": 8.512,
+    "circle": {
+      "peak": {
+        "radius": 0.14,
+        "sectors": 12,
+        "portion": 50.0
+      },
+      "threshold": 1.557,
+      "all": [
+        {
+          "radius": 0.12,
+          "sectors": 10,
+          "portion": 41.6667
+        },
+        {
+          "radius": 0.14,
+          "sectors": 12,
+          "portion": 50.0
+        },
+        {
+          "radius": 0.16,
+          "sectors": 10,
+          "portion": 41.6667
+        },
+        {
+          "radius": 0.18,
+          "sectors": 11,
+          "portion": 45.8333
+        },
+        {
+          "radius": 0.2,
+          "sectors": 8,
+          "portion": 33.3333
+        },
+        {
+          "radius": 0.22,
+          "sectors": 9,
+          "portion": 37.5
+        },
+        {
+          "radius": 0.24,
+          "sectors": 10,
+          "portion": 41.6667
+        },
+        {
+          "radius": 0.26,
+          "sectors": 12,
+          "portion": 50.0
+        },
+        {
+          "radius": 0.28,
+          "sectors": 9,
+          "portion": 37.5
+        },
+        {
+          "radius": 0.3,
+          "sectors": 7,
+          "portion": 29.1667
+        },
+        {
+          "radius": 0.32,
+          "sectors": 6,
+          "portion": 25.0
+        },
+        {
+          "radius": 0.34,
+          "sectors": 7,
+          "portion": 29.1667
+        },
+        {
+          "radius": 0.36,
+          "sectors": 5,
+          "portion": 20.8333
+        },
+        {
+          "radius": 0.38,
+          "sectors": 8,
+          "portion": 33.3333
+        },
+        {
+          "radius": 0.4,
+          "sectors": 8,
+          "portion": 33.3333
+        }
+      ]
+    }
+  },
+  "r35-layout-112918": {
+    "centerByScale": [
+      13.394,
+      11.016,
+      11.982
+    ],
+    "centerPct": 12.131,
+    "gridPct": [
+      11.17,
+      13.375,
+      11.967,
+      8.063,
+      12.131,
+      11.503,
+      9.472,
+      12.782,
+      9.537
+    ],
+    "strongestCell": 1,
+    "largestPct": 13.375,
+    "effectiveCells": 8.899,
+    "circle": {
+      "peak": {
+        "radius": 0.12,
+        "sectors": 12,
+        "portion": 50.0
+      },
+      "threshold": 2.511,
+      "all": [
+        {
+          "radius": 0.12,
+          "sectors": 12,
+          "portion": 50.0
+        },
+        {
+          "radius": 0.14,
+          "sectors": 12,
+          "portion": 50.0
+        },
+        {
+          "radius": 0.16,
+          "sectors": 12,
+          "portion": 50.0
+        },
+        {
+          "radius": 0.18,
+          "sectors": 12,
+          "portion": 50.0
+        },
+        {
+          "radius": 0.2,
+          "sectors": 10,
+          "portion": 41.6667
+        },
+        {
+          "radius": 0.22,
+          "sectors": 9,
+          "portion": 37.5
+        },
+        {
+          "radius": 0.24,
+          "sectors": 6,
+          "portion": 25.0
+        },
+        {
+          "radius": 0.26,
+          "sectors": 6,
+          "portion": 25.0
+        },
+        {
+          "radius": 0.28,
+          "sectors": 5,
+          "portion": 20.8333
+        },
+        {
+          "radius": 0.3,
+          "sectors": 3,
+          "portion": 12.5
+        },
+        {
+          "radius": 0.32,
+          "sectors": 5,
+          "portion": 20.8333
+        },
+        {
+          "radius": 0.34,
+          "sectors": 4,
+          "portion": 16.6667
+        },
+        {
+          "radius": 0.36,
+          "sectors": 3,
+          "portion": 12.5
+        },
+        {
+          "radius": 0.38,
+          "sectors": 3,
+          "portion": 12.5
+        },
+        {
+          "radius": 0.4,
+          "sectors": 3,
+          "portion": 12.5
+        }
+      ]
+    }
+  },
+  "r39-layout-806423": {
+    "centerByScale": [
+      14.83,
+      15.723,
+      15.714
+    ],
+    "centerPct": 15.422,
+    "gridPct": [
+      10.284,
+      8.632,
+      8.595,
+      15.133,
+      15.422,
+      10.862,
+      6.92,
+      13.497,
+      10.655
+    ],
+    "strongestCell": 4,
+    "largestPct": 15.422,
+    "effectiveCells": 8.716,
+    "circle": {
+      "peak": {
+        "radius": 0.22,
+        "sectors": 12,
+        "portion": 50.0
+      },
+      "threshold": 2.843,
+      "all": [
+        {
+          "radius": 0.12,
+          "sectors": 5,
+          "portion": 20.8333
+        },
+        {
+          "radius": 0.14,
+          "sectors": 6,
+          "portion": 25.0
+        },
+        {
+          "radius": 0.16,
+          "sectors": 8,
+          "portion": 33.3333
+        },
+        {
+          "radius": 0.18,
+          "sectors": 10,
+          "portion": 41.6667
+        },
+        {
+          "radius": 0.2,
+          "sectors": 11,
+          "portion": 45.8333
+        },
+        {
+          "radius": 0.22,
+          "sectors": 12,
+          "portion": 50.0
+        },
+        {
+          "radius": 0.24,
+          "sectors": 8,
+          "portion": 33.3333
+        },
+        {
+          "radius": 0.26,
+          "sectors": 9,
+          "portion": 37.5
+        },
+        {
+          "radius": 0.28,
+          "sectors": 10,
+          "portion": 41.6667
+        },
+        {
+          "radius": 0.3,
+          "sectors": 8,
+          "portion": 33.3333
+        },
+        {
+          "radius": 0.32,
+          "sectors": 8,
+          "portion": 33.3333
+        },
+        {
+          "radius": 0.34,
+          "sectors": 10,
+          "portion": 41.6667
+        },
+        {
+          "radius": 0.36,
+          "sectors": 9,
+          "portion": 37.5
+        },
+        {
+          "radius": 0.38,
+          "sectors": 12,
+          "portion": 50.0
+        },
+        {
+          "radius": 0.4,
+          "sectors": 12,
+          "portion": 50.0
+        }
+      ]
+    }
+  },
+  "r39-layout-806424": {
+    "centerByScale": [
+      14.339,
+      14.685,
+      13.592
+    ],
+    "centerPct": 14.205,
+    "gridPct": [
+      13.926,
+      8.859,
+      8.025,
+      11.044,
+      14.205,
+      8.473,
+      8.329,
+      15.716,
+      11.424
+    ],
+    "strongestCell": 7,
+    "largestPct": 15.716,
+    "effectiveCells": 8.732,
+    "circle": {
+      "peak": {
+        "radius": 0.16,
+        "sectors": 11,
+        "portion": 45.8333
+      },
+      "threshold": 3.627,
+      "all": [
+        {
+          "radius": 0.12,
+          "sectors": 8,
+          "portion": 33.3333
+        },
+        {
+          "radius": 0.14,
+          "sectors": 9,
+          "portion": 37.5
+        },
+        {
+          "radius": 0.16,
+          "sectors": 11,
+          "portion": 45.8333
+        },
+        {
+          "radius": 0.18,
+          "sectors": 8,
+          "portion": 33.3333
+        },
+        {
+          "radius": 0.2,
+          "sectors": 11,
+          "portion": 45.8333
+        },
+        {
+          "radius": 0.22,
+          "sectors": 9,
+          "portion": 37.5
+        },
+        {
+          "radius": 0.24,
+          "sectors": 7,
+          "portion": 29.1667
+        },
+        {
+          "radius": 0.26,
+          "sectors": 8,
+          "portion": 33.3333
+        },
+        {
+          "radius": 0.28,
+          "sectors": 6,
+          "portion": 25.0
+        },
+        {
+          "radius": 0.3,
+          "sectors": 6,
+          "portion": 25.0
+        },
+        {
+          "radius": 0.32,
+          "sectors": 7,
+          "portion": 29.1667
+        },
+        {
+          "radius": 0.34,
+          "sectors": 8,
+          "portion": 33.3333
+        },
+        {
+          "radius": 0.36,
+          "sectors": 9,
+          "portion": 37.5
+        },
+        {
+          "radius": 0.38,
+          "sectors": 10,
+          "portion": 41.6667
+        },
+        {
+          "radius": 0.4,
+          "sectors": 9,
+          "portion": 37.5
+        }
+      ]
+    }
+  },
+  "r40-layout-112916": {
+    "centerByScale": [
+      12.671,
+      12.772,
+      10.732
+    ],
+    "centerPct": 12.058,
+    "gridPct": [
+      8.05,
+      11.872,
+      9.473,
+      10.813,
+      12.058,
+      10.535,
+      12.828,
+      13.393,
+      10.978
+    ],
+    "strongestCell": 7,
+    "largestPct": 13.393,
+    "effectiveCells": 8.908,
+    "circle": {
+      "peak": {
+        "radius": 0.38,
+        "sectors": 8,
+        "portion": 33.3333
+      },
+      "threshold": 3.375,
+      "all": [
+        {
+          "radius": 0.12,
+          "sectors": 5,
+          "portion": 20.8333
+        },
+        {
+          "radius": 0.14,
+          "sectors": 5,
+          "portion": 20.8333
+        },
+        {
+          "radius": 0.16,
+          "sectors": 6,
+          "portion": 25.0
+        },
+        {
+          "radius": 0.18,
+          "sectors": 2,
+          "portion": 8.3333
+        },
+        {
+          "radius": 0.2,
+          "sectors": 2,
+          "portion": 8.3333
+        },
+        {
+          "radius": 0.22,
+          "sectors": 3,
+          "portion": 12.5
+        },
+        {
+          "radius": 0.24,
+          "sectors": 2,
+          "portion": 8.3333
+        },
+        {
+          "radius": 0.26,
+          "sectors": 1,
+          "portion": 4.1667
+        },
+        {
+          "radius": 0.28,
+          "sectors": 3,
+          "portion": 12.5
+        },
+        {
+          "radius": 0.3,
+          "sectors": 4,
+          "portion": 16.6667
+        },
+        {
+          "radius": 0.32,
+          "sectors": 3,
+          "portion": 12.5
+        },
+        {
+          "radius": 0.34,
+          "sectors": 3,
+          "portion": 12.5
+        },
+        {
+          "radius": 0.36,
+          "sectors": 3,
+          "portion": 12.5
+        },
+        {
+          "radius": 0.38,
+          "sectors": 8,
+          "portion": 33.3333
+        },
+        {
+          "radius": 0.4,
+          "sectors": 7,
+          "portion": 29.1667
+        }
+      ]
+    }
+  },
+  "r40-layout-112917": {
+    "centerByScale": [
+      13.577,
+      11.401,
+      9.825
+    ],
+    "centerPct": 11.601,
+    "gridPct": [
+      10.31,
+      12.767,
+      9.716,
+      9.501,
+      11.601,
+      10.426,
+      11.977,
+      10.884,
+      12.819
+    ],
+    "strongestCell": 8,
+    "largestPct": 12.819,
+    "effectiveCells": 8.95,
+    "circle": {
+      "peak": {
+        "radius": 0.18,
+        "sectors": 11,
+        "portion": 45.8333
+      },
+      "threshold": 3.224,
+      "all": [
+        {
+          "radius": 0.12,
+          "sectors": 4,
+          "portion": 16.6667
+        },
+        {
+          "radius": 0.14,
+          "sectors": 7,
+          "portion": 29.1667
+        },
+        {
+          "radius": 0.16,
+          "sectors": 8,
+          "portion": 33.3333
+        },
+        {
+          "radius": 0.18,
+          "sectors": 11,
+          "portion": 45.8333
+        },
+        {
+          "radius": 0.2,
+          "sectors": 11,
+          "portion": 45.8333
+        },
+        {
+          "radius": 0.22,
+          "sectors": 9,
+          "portion": 37.5
+        },
+        {
+          "radius": 0.24,
+          "sectors": 8,
+          "portion": 33.3333
+        },
+        {
+          "radius": 0.26,
+          "sectors": 6,
+          "portion": 25.0
+        },
+        {
+          "radius": 0.28,
+          "sectors": 6,
+          "portion": 25.0
+        },
+        {
+          "radius": 0.3,
+          "sectors": 7,
+          "portion": 29.1667
+        },
+        {
+          "radius": 0.32,
+          "sectors": 7,
+          "portion": 29.1667
+        },
+        {
+          "radius": 0.34,
+          "sectors": 5,
+          "portion": 20.8333
+        },
+        {
+          "radius": 0.36,
+          "sectors": 5,
+          "portion": 20.8333
+        },
+        {
+          "radius": 0.38,
+          "sectors": 7,
+          "portion": 29.1667
+        },
+        {
+          "radius": 0.4,
+          "sectors": 7,
+          "portion": 29.1667
+        }
+      ]
+    }
+  },
+  "r41-layout-112916": {
+    "centerByScale": [
+      13.314,
+      18.047,
+      16.182
+    ],
+    "centerPct": 15.848,
+    "gridPct": [
+      8.298,
+      13.784,
+      7.079,
+      8.929,
+      15.848,
+      8.741,
+      12.452,
+      10.891,
+      13.978
+    ],
+    "strongestCell": 4,
+    "largestPct": 15.848,
+    "effectiveCells": 8.704,
+    "circle": {
+      "peak": {
+        "radius": 0.18,
+        "sectors": 12,
+        "portion": 50.0
+      },
+      "threshold": 2.263,
+      "all": [
+        {
+          "radius": 0.12,
+          "sectors": 8,
+          "portion": 33.3333
+        },
+        {
+          "radius": 0.14,
+          "sectors": 11,
+          "portion": 45.8333
+        },
+        {
+          "radius": 0.16,
+          "sectors": 11,
+          "portion": 45.8333
+        },
+        {
+          "radius": 0.18,
+          "sectors": 12,
+          "portion": 50.0
+        },
+        {
+          "radius": 0.2,
+          "sectors": 9,
+          "portion": 37.5
+        },
+        {
+          "radius": 0.22,
+          "sectors": 5,
+          "portion": 20.8333
+        },
+        {
+          "radius": 0.24,
+          "sectors": 2,
+          "portion": 8.3333
+        },
+        {
+          "radius": 0.26,
+          "sectors": 2,
+          "portion": 8.3333
+        },
+        {
+          "radius": 0.28,
+          "sectors": 2,
+          "portion": 8.3333
+        },
+        {
+          "radius": 0.3,
+          "sectors": 2,
+          "portion": 8.3333
+        },
+        {
+          "radius": 0.32,
+          "sectors": 5,
+          "portion": 20.8333
+        },
+        {
+          "radius": 0.34,
+          "sectors": 3,
+          "portion": 12.5
+        },
+        {
+          "radius": 0.36,
+          "sectors": 2,
+          "portion": 8.3333
+        },
+        {
+          "radius": 0.38,
+          "sectors": 1,
+          "portion": 4.1667
+        },
+        {
+          "radius": 0.4,
+          "sectors": 1,
+          "portion": 4.1667
+        }
+      ]
+    }
+  },
+  "r41-layout-112917": {
+    "centerByScale": [
+      10.582,
+      13.348,
+      12.285
+    ],
+    "centerPct": 12.072,
+    "gridPct": [
+      12.219,
+      12.426,
+      13.59,
+      10.086,
+      12.072,
+      9.965,
+      10.935,
+      8.473,
+      10.235
+    ],
+    "strongestCell": 2,
+    "largestPct": 13.59,
+    "effectiveCells": 8.918,
+    "circle": {
+      "peak": {
+        "radius": 0.18,
+        "sectors": 13,
+        "portion": 54.1667
+      },
+      "threshold": 3.528,
+      "all": [
+        {
+          "radius": 0.12,
+          "sectors": 2,
+          "portion": 8.3333
+        },
+        {
+          "radius": 0.14,
+          "sectors": 10,
+          "portion": 41.6667
+        },
+        {
+          "radius": 0.16,
+          "sectors": 12,
+          "portion": 50.0
+        },
+        {
+          "radius": 0.18,
+          "sectors": 13,
+          "portion": 54.1667
+        },
+        {
+          "radius": 0.2,
+          "sectors": 10,
+          "portion": 41.6667
+        },
+        {
+          "radius": 0.22,
+          "sectors": 10,
+          "portion": 41.6667
+        },
+        {
+          "radius": 0.24,
+          "sectors": 6,
+          "portion": 25.0
+        },
+        {
+          "radius": 0.26,
+          "sectors": 6,
+          "portion": 25.0
+        },
+        {
+          "radius": 0.28,
+          "sectors": 8,
+          "portion": 33.3333
+        },
+        {
+          "radius": 0.3,
+          "sectors": 9,
+          "portion": 37.5
+        },
+        {
+          "radius": 0.32,
+          "sectors": 11,
+          "portion": 45.8333
+        },
+        {
+          "radius": 0.34,
+          "sectors": 11,
+          "portion": 45.8333
+        },
+        {
+          "radius": 0.36,
+          "sectors": 9,
+          "portion": 37.5
+        },
+        {
+          "radius": 0.38,
+          "sectors": 6,
+          "portion": 25.0
+        },
+        {
+          "radius": 0.4,
+          "sectors": 6,
+          "portion": 25.0
+        }
+      ]
+    }
+  },
+  "04V1layout": {
+    "centerByScale": [
+      15.937,
+      15.46,
+      16.9
+    ],
+    "centerPct": 16.099,
+    "gridPct": [
+      5.863,
+      10.118,
+      9.131,
+      13.552,
+      16.099,
+      11.722,
+      10.703,
+      14.338,
+      8.472
+    ],
+    "strongestCell": 4,
+    "largestPct": 16.099,
+    "effectiveCells": 8.668,
+    "circle": {
+      "peak": {
+        "radius": 0.28,
+        "sectors": 24,
+        "portion": 100.0
+      },
+      "threshold": 3.65,
+      "all": [
+        {
+          "radius": 0.12,
+          "sectors": 10,
+          "portion": 41.6667
+        },
+        {
+          "radius": 0.14,
+          "sectors": 10,
+          "portion": 41.6667
+        },
+        {
+          "radius": 0.16,
+          "sectors": 9,
+          "portion": 37.5
+        },
+        {
+          "radius": 0.18,
+          "sectors": 9,
+          "portion": 37.5
+        },
+        {
+          "radius": 0.2,
+          "sectors": 16,
+          "portion": 66.6667
+        },
+        {
+          "radius": 0.22,
+          "sectors": 17,
+          "portion": 70.8333
+        },
+        {
+          "radius": 0.24,
+          "sectors": 22,
+          "portion": 91.6667
+        },
+        {
+          "radius": 0.26,
+          "sectors": 22,
+          "portion": 91.6667
+        },
+        {
+          "radius": 0.28,
+          "sectors": 24,
+          "portion": 100.0
+        },
+        {
+          "radius": 0.3,
+          "sectors": 24,
+          "portion": 100.0
+        },
+        {
+          "radius": 0.32,
+          "sectors": 22,
+          "portion": 91.6667
+        },
+        {
+          "radius": 0.34,
+          "sectors": 21,
+          "portion": 87.5
+        },
+        {
+          "radius": 0.36,
+          "sectors": 19,
+          "portion": 79.1667
+        },
+        {
+          "radius": 0.38,
+          "sectors": 14,
+          "portion": 58.3333
+        },
+        {
+          "radius": 0.4,
+          "sectors": 7,
+          "portion": 29.1667
+        }
+      ]
+    }
+  },
+  "04V2layout": {
+    "centerByScale": [
+      9.039,
+      9.967,
+      9.934
+    ],
+    "centerPct": 9.647,
+    "gridPct": [
+      8.123,
+      10.159,
+      9.667,
+      8.968,
+      9.647,
+      12.068,
+      15.391,
+      15.186,
+      10.791
+    ],
+    "strongestCell": 6,
+    "largestPct": 15.391,
+    "effectiveCells": 8.79,
+    "circle": {
+      "peak": {
+        "radius": 0.4,
+        "sectors": 12,
+        "portion": 50.0
+      },
+      "threshold": 3.637,
+      "all": [
+        {
+          "radius": 0.12,
+          "sectors": 5,
+          "portion": 20.8333
+        },
+        {
+          "radius": 0.14,
+          "sectors": 3,
+          "portion": 12.5
+        },
+        {
+          "radius": 0.16,
+          "sectors": 3,
+          "portion": 12.5
+        },
+        {
+          "radius": 0.18,
+          "sectors": 3,
+          "portion": 12.5
+        },
+        {
+          "radius": 0.2,
+          "sectors": 2,
+          "portion": 8.3333
+        },
+        {
+          "radius": 0.22,
+          "sectors": 2,
+          "portion": 8.3333
+        },
+        {
+          "radius": 0.24,
+          "sectors": 4,
+          "portion": 16.6667
+        },
+        {
+          "radius": 0.26,
+          "sectors": 7,
+          "portion": 29.1667
+        },
+        {
+          "radius": 0.28,
+          "sectors": 7,
+          "portion": 29.1667
+        },
+        {
+          "radius": 0.3,
+          "sectors": 6,
+          "portion": 25.0
+        },
+        {
+          "radius": 0.32,
+          "sectors": 6,
+          "portion": 25.0
+        },
+        {
+          "radius": 0.34,
+          "sectors": 7,
+          "portion": 29.1667
+        },
+        {
+          "radius": 0.36,
+          "sectors": 8,
+          "portion": 33.3333
+        },
+        {
+          "radius": 0.38,
+          "sectors": 10,
+          "portion": 41.6667
+        },
+        {
+          "radius": 0.4,
+          "sectors": 12,
+          "portion": 50.0
+        }
+      ]
+    }
+  },
+  "r16-layout-461205": {
+    "centerByScale": [
+      11.903,
+      9.561,
+      9.187
+    ],
+    "centerPct": 10.217,
+    "gridPct": [
+      15.587,
+      9.808,
+      5.327,
+      2.833,
+      10.217,
+      5.122,
+      11.977,
+      18.483,
+      20.645
+    ],
+    "strongestCell": 8,
+    "largestPct": 20.645,
+    "effectiveCells": 7.782,
+    "circle": {
+      "peak": {
+        "radius": 0.12,
+        "sectors": 8,
+        "portion": 33.3333
+      },
+      "threshold": 2.091,
+      "all": [
+        {
+          "radius": 0.12,
+          "sectors": 8,
+          "portion": 33.3333
+        },
+        {
+          "radius": 0.14,
+          "sectors": 6,
+          "portion": 25.0
+        },
+        {
+          "radius": 0.16,
+          "sectors": 4,
+          "portion": 16.6667
+        },
+        {
+          "radius": 0.18,
+          "sectors": 5,
+          "portion": 20.8333
+        },
+        {
+          "radius": 0.2,
+          "sectors": 3,
+          "portion": 12.5
+        },
+        {
+          "radius": 0.22,
+          "sectors": 1,
+          "portion": 4.1667
+        },
+        {
+          "radius": 0.24,
+          "sectors": 2,
+          "portion": 8.3333
+        },
+        {
+          "radius": 0.26,
+          "sectors": 2,
+          "portion": 8.3333
+        },
+        {
+          "radius": 0.28,
+          "sectors": 2,
+          "portion": 8.3333
+        },
+        {
+          "radius": 0.3,
+          "sectors": 3,
+          "portion": 12.5
+        },
+        {
+          "radius": 0.32,
+          "sectors": 3,
+          "portion": 12.5
+        },
+        {
+          "radius": 0.34,
+          "sectors": 2,
+          "portion": 8.3333
+        },
+        {
+          "radius": 0.36,
+          "sectors": 3,
+          "portion": 12.5
+        },
+        {
+          "radius": 0.38,
+          "sectors": 4,
+          "portion": 16.6667
+        },
+        {
+          "radius": 0.4,
+          "sectors": 4,
+          "portion": 16.6667
+        }
+      ]
+    }
+  },
+  "r17-layout-461204": {
+    "centerByScale": [
+      9.244,
+      9.661,
+      9.902
+    ],
+    "centerPct": 9.602,
+    "gridPct": [
+      11.154,
+      11.456,
+      9.048,
+      13.454,
+      9.602,
+      9.653,
+      10.677,
+      16.474,
+      8.481
+    ],
+    "strongestCell": 7,
+    "largestPct": 16.474,
+    "effectiveCells": 8.811,
+    "circle": {
+      "peak": {
+        "radius": 0.3,
+        "sectors": 11,
+        "portion": 45.8333
+      },
+      "threshold": 3.047,
+      "all": [
+        {
+          "radius": 0.12,
+          "sectors": 0,
+          "portion": 0.0
+        },
+        {
+          "radius": 0.14,
+          "sectors": 2,
+          "portion": 8.3333
+        },
+        {
+          "radius": 0.16,
+          "sectors": 2,
+          "portion": 8.3333
+        },
+        {
+          "radius": 0.18,
+          "sectors": 2,
+          "portion": 8.3333
+        },
+        {
+          "radius": 0.2,
+          "sectors": 1,
+          "portion": 4.1667
+        },
+        {
+          "radius": 0.22,
+          "sectors": 2,
+          "portion": 8.3333
+        },
+        {
+          "radius": 0.24,
+          "sectors": 3,
+          "portion": 12.5
+        },
+        {
+          "radius": 0.26,
+          "sectors": 6,
+          "portion": 25.0
+        },
+        {
+          "radius": 0.28,
+          "sectors": 9,
+          "portion": 37.5
+        },
+        {
+          "radius": 0.3,
+          "sectors": 11,
+          "portion": 45.8333
+        },
+        {
+          "radius": 0.32,
+          "sectors": 9,
+          "portion": 37.5
+        },
+        {
+          "radius": 0.34,
+          "sectors": 7,
+          "portion": 29.1667
+        },
+        {
+          "radius": 0.36,
+          "sectors": 7,
+          "portion": 29.1667
+        },
+        {
+          "radius": 0.38,
+          "sectors": 9,
+          "portion": 37.5
+        },
+        {
+          "radius": 0.4,
+          "sectors": 7,
+          "portion": 29.1667
+        }
+      ]
+    }
+  },
+  "r31-layout-461204": {
+    "centerByScale": [
+      6.169,
+      6.536,
+      7.835
+    ],
+    "centerPct": 6.847,
+    "gridPct": [
+      11.724,
+      12.6,
+      11.099,
+      8.156,
+      6.847,
+      8.904,
+      11.468,
+      14.694,
+      14.509
+    ],
+    "strongestCell": 7,
+    "largestPct": 14.694,
+    "effectiveCells": 8.757,
+    "circle": {
+      "peak": {
+        "radius": 0.4,
+        "sectors": 7,
+        "portion": 29.1667
+      },
+      "threshold": 2.923,
+      "all": [
+        {
+          "radius": 0.12,
+          "sectors": 4,
+          "portion": 16.6667
+        },
+        {
+          "radius": 0.14,
+          "sectors": 2,
+          "portion": 8.3333
+        },
+        {
+          "radius": 0.16,
+          "sectors": 2,
+          "portion": 8.3333
+        },
+        {
+          "radius": 0.18,
+          "sectors": 1,
+          "portion": 4.1667
+        },
+        {
+          "radius": 0.2,
+          "sectors": 0,
+          "portion": 0.0
+        },
+        {
+          "radius": 0.22,
+          "sectors": 0,
+          "portion": 0.0
+        },
+        {
+          "radius": 0.24,
+          "sectors": 3,
+          "portion": 12.5
+        },
+        {
+          "radius": 0.26,
+          "sectors": 4,
+          "portion": 16.6667
+        },
+        {
+          "radius": 0.28,
+          "sectors": 5,
+          "portion": 20.8333
+        },
+        {
+          "radius": 0.3,
+          "sectors": 6,
+          "portion": 25.0
+        },
+        {
+          "radius": 0.32,
+          "sectors": 5,
+          "portion": 20.8333
+        },
+        {
+          "radius": 0.34,
+          "sectors": 4,
+          "portion": 16.6667
+        },
+        {
+          "radius": 0.36,
+          "sectors": 3,
+          "portion": 12.5
+        },
+        {
+          "radius": 0.38,
+          "sectors": 6,
+          "portion": 25.0
+        },
+        {
+          "radius": 0.4,
+          "sectors": 7,
+          "portion": 29.1667
+        }
+      ]
+    }
+  }
+}

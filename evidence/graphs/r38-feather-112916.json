@@ -1,0 +1,400 @@
+{
+  "1": {
+    "class_type": "CheckpointLoaderSimple",
+    "inputs": {
+      "ckpt_name": "v1-5-pruned-emaonly-fp16.safetensors"
+    }
+  },
+  "2": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "text": "Refine the upper-middle central fish body by replacing dull brownish and muted grey-purple patches with luminous warm yellow, vibrant vermilion-orange, and bright rose-pink, restoring the lively interlocking light-and-dark structure of the original painting while keeping the dark outline intact.",
+      "clip": [
+        "1",
+        1
+      ]
+    }
+  },
+  "3": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "text": "neon, glossy, heavy outline, photograph, typography, watermark",
+      "clip": [
+        "1",
+        1
+      ]
+    }
+  },
+  "5": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "p3/99bd2df858fadb8e.png"
+    }
+  },
+  "6": {
+    "class_type": "PrepImageForClipVision",
+    "inputs": {
+      "image": [
+        "5",
+        0
+      ],
+      "interpolation": "LANCZOS",
+      "crop_position": "pad",
+      "sharpening": 0
+    }
+  },
+  "7": {
+    "class_type": "CLIPVisionLoader",
+    "inputs": {
+      "clip_name": "CLIP-ViT-H-14-laion2B-s32B-b79K.safetensors"
+    }
+  },
+  "8": {
+    "class_type": "IPAdapterModelLoader",
+    "inputs": {
+      "ipadapter_file": "ip-adapter-plus_sd15.safetensors"
+    }
+  },
+  "9": {
+    "class_type": "IPAdapterAdvanced",
+    "inputs": {
+      "model": [
+        "1",
+        0
+      ],
+      "ipadapter": [
+        "8",
+        0
+      ],
+      "image": [
+        "6",
+        0
+      ],
+      "weight": 0.6,
+      "weight_type": "style transfer",
+      "combine_embeds": "average",
+      "start_at": 0,
+      "end_at": 0.85,
+      "embeds_scaling": "V only",
+      "clip_vision": [
+        "7",
+        0
+      ]
+    }
+  },
+  "14": {
+    "class_type": "KSampler",
+    "inputs": {
+      "model": [
+        "9",
+        0
+      ],
+      "seed": 112916,
+      "steps": 16,
+      "cfg": 6,
+      "sampler_name": "euler",
+      "scheduler": "normal",
+      "positive": [
+        "2",
+        0
+      ],
+      "negative": [
+        "3",
+        0
+      ],
+      "latent_image": [
+        "32",
+        0
+      ],
+      "denoise": 0.36
+    }
+  },
+  "15": {
+    "class_type": "VAEDecode",
+    "inputs": {
+      "samples": [
+        "14",
+        0
+      ],
+      "vae": [
+        "1",
+        2
+      ]
+    }
+  },
+  "16": {
+    "class_type": "SaveImage",
+    "inputs": {
+      "images": [
+        "33",
+        0
+      ],
+      "filename_prefix": "authorship/r38-feather-112916"
+    }
+  },
+  "30": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "p3/a87cd7fea7f47488.png"
+    }
+  },
+  "31": {
+    "class_type": "VAEEncode",
+    "inputs": {
+      "pixels": [
+        "54",
+        0
+      ],
+      "vae": [
+        "1",
+        2
+      ]
+    }
+  },
+  "32": {
+    "class_type": "SetLatentNoiseMask",
+    "inputs": {
+      "samples": [
+        "31",
+        0
+      ],
+      "mask": [
+        "52",
+        0
+      ]
+    }
+  },
+  "33": {
+    "class_type": "ImageCompositeMasked",
+    "inputs": {
+      "destination": [
+        "30",
+        0
+      ],
+      "source": [
+        "15",
+        0
+      ],
+      "mask": [
+        "83",
+        0
+      ],
+      "x": 0,
+      "y": 0,
+      "resize_source": false
+    }
+  },
+  "40": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "p3/2ed4ed10121a9e0a.png"
+    }
+  },
+  "41": {
+    "class_type": "ImageToMask",
+    "inputs": {
+      "image": [
+        "40",
+        0
+      ],
+      "channel": "red"
+    }
+  },
+  "43": {
+    "class_type": "EmptyImage",
+    "inputs": {
+      "width": 512,
+      "height": 896,
+      "batch_size": 1,
+      "color": 15970834
+    }
+  },
+  "44": {
+    "class_type": "ImageCompositeMasked",
+    "inputs": {
+      "destination": [
+        "30",
+        0
+      ],
+      "source": [
+        "43",
+        0
+      ],
+      "mask": [
+        "41",
+        0
+      ],
+      "x": 0,
+      "y": 0,
+      "resize_source": false
+    }
+  },
+  "45": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "p3/0bfd8eb43ace02ff.png"
+    }
+  },
+  "46": {
+    "class_type": "ImageToMask",
+    "inputs": {
+      "image": [
+        "45",
+        0
+      ],
+      "channel": "red"
+    }
+  },
+  "47": {
+    "class_type": "MaskComposite",
+    "inputs": {
+      "destination": [
+        "41",
+        0
+      ],
+      "source": [
+        "46",
+        0
+      ],
+      "x": 0,
+      "y": 0,
+      "operation": "add"
+    }
+  },
+  "48": {
+    "class_type": "EmptyImage",
+    "inputs": {
+      "width": 512,
+      "height": 896,
+      "batch_size": 1,
+      "color": 15028262
+    }
+  },
+  "49": {
+    "class_type": "ImageCompositeMasked",
+    "inputs": {
+      "destination": [
+        "44",
+        0
+      ],
+      "source": [
+        "48",
+        0
+      ],
+      "mask": [
+        "46",
+        0
+      ],
+      "x": 0,
+      "y": 0,
+      "resize_source": false
+    }
+  },
+  "50": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "p3/98e87009b504feed.png"
+    }
+  },
+  "51": {
+    "class_type": "ImageToMask",
+    "inputs": {
+      "image": [
+        "50",
+        0
+      ],
+      "channel": "red"
+    }
+  },
+  "52": {
+    "class_type": "MaskComposite",
+    "inputs": {
+      "destination": [
+        "47",
+        0
+      ],
+      "source": [
+        "51",
+        0
+      ],
+      "x": 0,
+      "y": 0,
+      "operation": "add"
+    }
+  },
+  "53": {
+    "class_type": "EmptyImage",
+    "inputs": {
+      "width": 512,
+      "height": 896,
+      "batch_size": 1,
+      "color": 15507634
+    }
+  },
+  "54": {
+    "class_type": "ImageCompositeMasked",
+    "inputs": {
+      "destination": [
+        "49",
+        0
+      ],
+      "source": [
+        "53",
+        0
+      ],
+      "mask": [
+        "51",
+        0
+      ],
+      "x": 0,
+      "y": 0,
+      "resize_source": false
+    }
+  },
+  "80": {
+    "class_type": "MaskToImage",
+    "inputs": {
+      "mask": [
+        "52",
+        0
+      ]
+    }
+  },
+  "81": {
+    "class_type": "ImageBlur",
+    "inputs": {
+      "image": [
+        "80",
+        0
+      ],
+      "blur_radius": 2,
+      "sigma": 1
+    }
+  },
+  "82": {
+    "class_type": "ImageToMask",
+    "inputs": {
+      "image": [
+        "81",
+        0
+      ],
+      "channel": "red"
+    }
+  },
+  "83": {
+    "class_type": "MaskComposite",
+    "inputs": {
+      "destination": [
+        "52",
+        0
+      ],
+      "source": [
+        "82",
+        0
+      ],
+      "x": 0,
+      "y": 0,
+      "operation": "multiply"
+    }
+  }
+}

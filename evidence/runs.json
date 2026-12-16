@@ -1,0 +1,1301 @@
+{
+  "01H1-112916": {
+    "collection": "paired",
+    "work": "Fish",
+    "seed": 112916,
+    "denoise": 1,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0,
+    "graph": "evidence/graphs/01H1-112916.json",
+    "inputs": {
+      "p3/99bd2df858fadb8e.png": "evidence/inputs/99bd2df858fadb8e.png"
+    },
+    "output": "evidence/outputs/01H1-112916.png",
+    "original_png_sha256": "59be98d3139656ad74fdab2c2c7b20ca2ebfaaa0b1c0669fd98b441f6a56a7a3",
+    "public_png_sha256": "9f1ec157f6b76140ff30ca2fb997d16572618eca570c77d19866dbda36f4c88b"
+  },
+  "01H1-112917": {
+    "collection": "paired",
+    "work": "Fish",
+    "seed": 112917,
+    "denoise": 1,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0,
+    "graph": "evidence/graphs/01H1-112917.json",
+    "inputs": {
+      "p3/99bd2df858fadb8e.png": "evidence/inputs/99bd2df858fadb8e.png"
+    },
+    "output": "evidence/outputs/01H1-112917.png",
+    "original_png_sha256": "261d4fd858cdf1691c156530da0308a241d52999b7d8b1c83fe38d3c137ab24b",
+    "public_png_sha256": "986243a6b22fc2f92d89f9b0247afa5a35673c6a2846c532cbe46fa5a2d8c9d5"
+  },
+  "01H1-112918": {
+    "collection": "paired",
+    "work": "Fish",
+    "seed": 112918,
+    "denoise": 1,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0,
+    "graph": "evidence/graphs/01H1-112918.json",
+    "inputs": {
+      "p3/99bd2df858fadb8e.png": "evidence/inputs/99bd2df858fadb8e.png"
+    },
+    "output": "evidence/outputs/01H1-112918.png",
+    "original_png_sha256": "c7e4f3333a291d33311ae2b02df472782b76747306ec9cbada7d476ba77103fb",
+    "public_png_sha256": "a046cfdcb57ef79b743d08905d1348fadf9d436847836cea6315548d40054176"
+  },
+  "01H2-112916": {
+    "collection": "paired",
+    "work": "Fish",
+    "seed": 112916,
+    "denoise": 1,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0,
+    "graph": "evidence/graphs/01H2-112916.json",
+    "inputs": {
+      "p3/99bd2df858fadb8e.png": "evidence/inputs/99bd2df858fadb8e.png"
+    },
+    "output": "evidence/outputs/01H2-112916.png",
+    "original_png_sha256": "8e49f3cfed65ddb59b61f70a703cb28d39ece4696e1768b247e6b84f4e85d208",
+    "public_png_sha256": "c9877130f77a429c3ceaf15545591fdcf096e0b9fb151b4dcc25c45f90d88367"
+  },
+  "01H2-112917": {
+    "collection": "paired",
+    "work": "Fish",
+    "seed": 112917,
+    "denoise": 1,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0,
+    "graph": "evidence/graphs/01H2-112917.json",
+    "inputs": {
+      "p3/99bd2df858fadb8e.png": "evidence/inputs/99bd2df858fadb8e.png"
+    },
+    "output": "evidence/outputs/01H2-112917.png",
+    "original_png_sha256": "c8217ed593c138996b8e06e3d32ee61a04b05462471b51ba458efd79b1eb5515",
+    "public_png_sha256": "e35c67c0e2732cfc58092c5841a74db29d7e3a5193d41cceb088f56f0af1c06b"
+  },
+  "01H2-112918": {
+    "collection": "paired",
+    "work": "Fish",
+    "seed": 112918,
+    "denoise": 1,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0,
+    "graph": "evidence/graphs/01H2-112918.json",
+    "inputs": {
+      "p3/99bd2df858fadb8e.png": "evidence/inputs/99bd2df858fadb8e.png"
+    },
+    "output": "evidence/outputs/01H2-112918.png",
+    "original_png_sha256": "b635e12acef1a3ec6fe938e1c18c0639d230a89efbd5c1655e04706984370b49",
+    "public_png_sha256": "b4a7211aaced48f6bb0cffd109390001f05fc873338ba04784a25fc3c370ef10"
+  },
+  "07H1-806423": {
+    "collection": "paired",
+    "work": "Colored Stones",
+    "seed": 806423,
+    "denoise": 1,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0,
+    "graph": "evidence/graphs/07H1-806423.json",
+    "inputs": {
+      "p3/ab6813508e1de3b4.png": "evidence/inputs/ab6813508e1de3b4.png"
+    },
+    "output": "evidence/outputs/07H1-806423.png",
+    "original_png_sha256": "545d8c9edf4f0c70f1a8eeae6877f41896fb36fec4b618220e2d69fc36fb99fe",
+    "public_png_sha256": "cc2f40341bdafac0f2f43ef0c43acd294a4872f23f76de3395e1c7cb8386faa7"
+  },
+  "07H1-806424": {
+    "collection": "paired",
+    "work": "Colored Stones",
+    "seed": 806424,
+    "denoise": 1,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0,
+    "graph": "evidence/graphs/07H1-806424.json",
+    "inputs": {
+      "p3/ab6813508e1de3b4.png": "evidence/inputs/ab6813508e1de3b4.png"
+    },
+    "output": "evidence/outputs/07H1-806424.png",
+    "original_png_sha256": "92321db6fa59572a9ef286a854b7bf86dd42dcee0f2a539555c522d56e43b7a7",
+    "public_png_sha256": "18ca66d2145c0f07fd131fe563be221180ab3cc79ae42aa65608b8a32cd497d5"
+  },
+  "07H1-806425": {
+    "collection": "paired",
+    "work": "Colored Stones",
+    "seed": 806425,
+    "denoise": 1,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0,
+    "graph": "evidence/graphs/07H1-806425.json",
+    "inputs": {
+      "p3/ab6813508e1de3b4.png": "evidence/inputs/ab6813508e1de3b4.png"
+    },
+    "output": "evidence/outputs/07H1-806425.png",
+    "original_png_sha256": "84b8bca37923a2d9e2e91d0426489252dea75a262cc0ef689077946b00c6dfc8",
+    "public_png_sha256": "208813064a18548087f857bc28b9f9c304d15fb38e7be6f9d9cb637404d8d78b"
+  },
+  "07H2-806423": {
+    "collection": "paired",
+    "work": "Colored Stones",
+    "seed": 806423,
+    "denoise": 1,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0,
+    "graph": "evidence/graphs/07H2-806423.json",
+    "inputs": {
+      "p3/ab6813508e1de3b4.png": "evidence/inputs/ab6813508e1de3b4.png"
+    },
+    "output": "evidence/outputs/07H2-806423.png",
+    "original_png_sha256": "bd8950ba1a7157414cf43c6938b1aab7a9c58fdbae62f22a70b586fe5d18abd1",
+    "public_png_sha256": "2f1cb5b2eba85774bb14f26e1ee4926276ecfc437a44f7c72a8e969632308550"
+  },
+  "07H2-806424": {
+    "collection": "paired",
+    "work": "Colored Stones",
+    "seed": 806424,
+    "denoise": 1,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0,
+    "graph": "evidence/graphs/07H2-806424.json",
+    "inputs": {
+      "p3/ab6813508e1de3b4.png": "evidence/inputs/ab6813508e1de3b4.png"
+    },
+    "output": "evidence/outputs/07H2-806424.png",
+    "original_png_sha256": "afb80b0dbe7cd082aafc45212a2ac839f2c42500dc362d24beec05b1d4c3cda3",
+    "public_png_sha256": "3fcf44b65047270cad7111ce3c71422cb276d16333b8f5993adc9a4cf70424b3"
+  },
+  "07H2-806425": {
+    "collection": "paired",
+    "work": "Colored Stones",
+    "seed": 806425,
+    "denoise": 1,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0,
+    "graph": "evidence/graphs/07H2-806425.json",
+    "inputs": {
+      "p3/ab6813508e1de3b4.png": "evidence/inputs/ab6813508e1de3b4.png"
+    },
+    "output": "evidence/outputs/07H2-806425.png",
+    "original_png_sha256": "1d514bba2108164287390857e80871005c0775ef08d7fb2523f845f20436b5e6",
+    "public_png_sha256": "478c23a87b3fdfeadb7cfb31e27d0e1f138fcf056ca767bb3096308620438b83"
+  },
+  "r32-layout-806423": {
+    "collection": "retest",
+    "work": "Colored Stones",
+    "seed": 806423,
+    "denoise": 1,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0.5,
+    "graph": "evidence/graphs/r32-layout-806423.json",
+    "inputs": {
+      "p3/ab6813508e1de3b4.png": "evidence/inputs/ab6813508e1de3b4.png",
+      "p3/a89b14b6e4e44887.png": "evidence/inputs/a89b14b6e4e44887.png"
+    },
+    "output": "evidence/plates/trials/stones-a.png",
+    "original_png_sha256": "919b492da9dfe0be37323ed8f4a4c7c877990d2d9667d190983a91916fafa459",
+    "public_png_sha256": "6bc9b5ed0798049b2ff7d46edfac5296ae8d6df1a3d705cca7245002be92f31b",
+    "requested_mode": "V",
+    "reviewed_draft": "from-63f1a95048422de3ac1e3bfc1fddf5686e795e6d23ba8e72a148dc9b7e782591",
+    "path_source": "path-replay",
+    "proposal": "evidence/proposals/r32.json"
+  },
+  "r32-layout-806424": {
+    "collection": "retest",
+    "work": "Colored Stones",
+    "seed": 806424,
+    "denoise": 1,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0.5,
+    "graph": "evidence/graphs/r32-layout-806424.json",
+    "inputs": {
+      "p3/ab6813508e1de3b4.png": "evidence/inputs/ab6813508e1de3b4.png",
+      "p3/a89b14b6e4e44887.png": "evidence/inputs/a89b14b6e4e44887.png"
+    },
+    "output": "evidence/outputs/r32-layout-806424.png",
+    "original_png_sha256": "e50e15221589c09ef587bf14d21a02331e2b165303f981b29672d0d790277adb",
+    "public_png_sha256": "24d4bd5e3038ac644ab296e35f4fad61cd9d22a89ec80c2e4706f7d09c02cdae",
+    "requested_mode": "V",
+    "reviewed_draft": "from-63f1a95048422de3ac1e3bfc1fddf5686e795e6d23ba8e72a148dc9b7e782591",
+    "path_source": "path-replay",
+    "proposal": "evidence/proposals/r32.json"
+  },
+  "r32-layout-806425": {
+    "collection": "retest",
+    "work": "Colored Stones",
+    "seed": 806425,
+    "denoise": 1,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0.5,
+    "graph": "evidence/graphs/r32-layout-806425.json",
+    "inputs": {
+      "p3/ab6813508e1de3b4.png": "evidence/inputs/ab6813508e1de3b4.png",
+      "p3/a89b14b6e4e44887.png": "evidence/inputs/a89b14b6e4e44887.png"
+    },
+    "output": "evidence/outputs/r32-layout-806425.png",
+    "original_png_sha256": "e2f16746530d75561a15aea28a0606e0c040055c8611af8c4e78f4b61dd7ddf1",
+    "public_png_sha256": "78fddd3dafe1fffeb092bffea06b006d737758383ec6b362de204ebd8023a925",
+    "requested_mode": "V",
+    "reviewed_draft": "from-63f1a95048422de3ac1e3bfc1fddf5686e795e6d23ba8e72a148dc9b7e782591",
+    "path_source": "path-replay",
+    "proposal": "evidence/proposals/r32.json"
+  },
+  "r32-plain-806423": {
+    "collection": "retest",
+    "work": "Colored Stones",
+    "seed": 806423,
+    "denoise": 1,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0,
+    "graph": "evidence/graphs/r32-plain-806423.json",
+    "inputs": {
+      "p3/ab6813508e1de3b4.png": "evidence/inputs/ab6813508e1de3b4.png"
+    },
+    "output": "evidence/outputs/r32-plain-806423.png",
+    "original_png_sha256": "40a1bde66b42a86eb76c5805bb3f2d213b4b121b6ff32e008ee48307ace6cb47",
+    "public_png_sha256": "eb864385d074d68b6eb662228193021e59dda984b12b2137758ecff6216d2f9b",
+    "requested_mode": "V",
+    "reviewed_draft": "from-63f1a95048422de3ac1e3bfc1fddf5686e795e6d23ba8e72a148dc9b7e782591",
+    "proposal": "evidence/proposals/r32.json"
+  },
+  "r33-layout-112916": {
+    "collection": "retest",
+    "work": "Fish",
+    "seed": 112916,
+    "denoise": 1,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0.5,
+    "graph": "evidence/graphs/r33-layout-112916.json",
+    "inputs": {
+      "p3/99bd2df858fadb8e.png": "evidence/inputs/99bd2df858fadb8e.png",
+      "p3/67c5117a21ac3068.png": "evidence/inputs/67c5117a21ac3068.png"
+    },
+    "output": "evidence/plates/trials/fish-b.png",
+    "original_png_sha256": "1eb47211e761bcde94541765537848b72a8fcbe710db056c143a72517a5b53e5",
+    "public_png_sha256": "ecf00264c562442582058bab02f98e39f4169881cacdd6ab255d48a4d4b29893",
+    "requested_mode": "V",
+    "reviewed_draft": "from-4a4e7cc900b942f7548b025cf0402a09bc46ac2d121fa182f63b731144db1f2c",
+    "path_source": "path-replay",
+    "proposal": "evidence/proposals/r33.json"
+  },
+  "r33-layout-112917": {
+    "collection": "retest",
+    "work": "Fish",
+    "seed": 112917,
+    "denoise": 1,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0.5,
+    "graph": "evidence/graphs/r33-layout-112917.json",
+    "inputs": {
+      "p3/99bd2df858fadb8e.png": "evidence/inputs/99bd2df858fadb8e.png",
+      "p3/67c5117a21ac3068.png": "evidence/inputs/67c5117a21ac3068.png"
+    },
+    "output": "evidence/outputs/r33-layout-112917.png",
+    "original_png_sha256": "9cb54733c9685cd91dffd8430811a6a1c6b345a9c1df7e788e68f2a4f1bee5c6",
+    "public_png_sha256": "d1a304dbd8f6337b21b2f98a25b9971069573974b741cabf997440cb2e3a0bba",
+    "requested_mode": "V",
+    "reviewed_draft": "from-4a4e7cc900b942f7548b025cf0402a09bc46ac2d121fa182f63b731144db1f2c",
+    "path_source": "path-replay",
+    "proposal": "evidence/proposals/r33.json"
+  },
+  "r33-layout-112918": {
+    "collection": "retest",
+    "work": "Fish",
+    "seed": 112918,
+    "denoise": 1,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0.5,
+    "graph": "evidence/graphs/r33-layout-112918.json",
+    "inputs": {
+      "p3/99bd2df858fadb8e.png": "evidence/inputs/99bd2df858fadb8e.png",
+      "p3/67c5117a21ac3068.png": "evidence/inputs/67c5117a21ac3068.png"
+    },
+    "output": "evidence/outputs/r33-layout-112918.png",
+    "original_png_sha256": "f16ef6c7553e6f4fad752d286643bda673e977ca42c264b1f1799adf226623e5",
+    "public_png_sha256": "e8b7dbec9bbabd0dbba2a2b5612bd2f4978fefc54aea01ea95c69c9fa0c1d2c9",
+    "requested_mode": "V",
+    "reviewed_draft": "from-4a4e7cc900b942f7548b025cf0402a09bc46ac2d121fa182f63b731144db1f2c",
+    "path_source": "path-replay",
+    "proposal": "evidence/proposals/r33.json"
+  },
+  "r33-plain-112916": {
+    "collection": "retest",
+    "work": "Fish",
+    "seed": 112916,
+    "denoise": 1,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0,
+    "graph": "evidence/graphs/r33-plain-112916.json",
+    "inputs": {
+      "p3/99bd2df858fadb8e.png": "evidence/inputs/99bd2df858fadb8e.png"
+    },
+    "output": "evidence/outputs/r33-plain-112916.png",
+    "original_png_sha256": "6629f293719a62ecf0e68d93611617deec0feca2b8d4a25cc0a03fdb3def2688",
+    "public_png_sha256": "911bf519823a20b28ab96f9ee9f548c8ce5819f52085919082d03d16e971853c",
+    "requested_mode": "V",
+    "reviewed_draft": "from-4a4e7cc900b942f7548b025cf0402a09bc46ac2d121fa182f63b731144db1f2c",
+    "proposal": "evidence/proposals/r33.json"
+  },
+  "r34-layout-806423": {
+    "collection": "retest",
+    "work": "Colored Stones",
+    "seed": 806423,
+    "denoise": 1,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0.5,
+    "graph": "evidence/graphs/r34-layout-806423.json",
+    "inputs": {
+      "p3/ab6813508e1de3b4.png": "evidence/inputs/ab6813508e1de3b4.png",
+      "p3/0d0c887f91802567.png": "evidence/inputs/0d0c887f91802567.png"
+    },
+    "output": "evidence/plates/trials/stones-b.png",
+    "original_png_sha256": "7a45735e2188c80bf1d5fc3fa2b01c8b3bf1032bb04b91a77d27f37b8f6f95de",
+    "public_png_sha256": "654d596fe76f1ffa7d31d62be7a366ebcae32fe34d1cadf8b8e4cf1414b71a89",
+    "requested_mode": "H",
+    "reviewed_draft": "from-63f1a95048422de3ac1e3bfc1fddf5686e795e6d23ba8e72a148dc9b7e782591",
+    "path_source": "path-replay",
+    "proposal": "evidence/proposals/r34.json"
+  },
+  "r34-layout-806424": {
+    "collection": "retest",
+    "work": "Colored Stones",
+    "seed": 806424,
+    "denoise": 1,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0.5,
+    "graph": "evidence/graphs/r34-layout-806424.json",
+    "inputs": {
+      "p3/ab6813508e1de3b4.png": "evidence/inputs/ab6813508e1de3b4.png",
+      "p3/0d0c887f91802567.png": "evidence/inputs/0d0c887f91802567.png"
+    },
+    "output": "evidence/outputs/r34-layout-806424.png",
+    "original_png_sha256": "cc4a758eabe898935aecae65d6ae5c9dfb3c107cbaaf8b664ff6312753e16646",
+    "public_png_sha256": "74233a345a7bdb33f18e5edcc624b6309b8b59512b4c04101e84e0c83b4cf020",
+    "requested_mode": "H",
+    "reviewed_draft": "from-63f1a95048422de3ac1e3bfc1fddf5686e795e6d23ba8e72a148dc9b7e782591",
+    "path_source": "path-replay",
+    "proposal": "evidence/proposals/r34.json"
+  },
+  "r34-layout-806425": {
+    "collection": "retest",
+    "work": "Colored Stones",
+    "seed": 806425,
+    "denoise": 1,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0.5,
+    "graph": "evidence/graphs/r34-layout-806425.json",
+    "inputs": {
+      "p3/ab6813508e1de3b4.png": "evidence/inputs/ab6813508e1de3b4.png",
+      "p3/0d0c887f91802567.png": "evidence/inputs/0d0c887f91802567.png"
+    },
+    "output": "evidence/outputs/r34-layout-806425.png",
+    "original_png_sha256": "7dadfe52ca01b58754c5d6a0bdae570c61394c91f1474c589ac600063a448c6c",
+    "public_png_sha256": "73fa4f6641ba7f144ed51228b3be6da5cb1986a7ba17b9c1f5202aaf4cf70b60",
+    "requested_mode": "H",
+    "reviewed_draft": "from-63f1a95048422de3ac1e3bfc1fddf5686e795e6d23ba8e72a148dc9b7e782591",
+    "path_source": "path-replay",
+    "proposal": "evidence/proposals/r34.json"
+  },
+  "r34-plain-806423": {
+    "collection": "retest",
+    "work": "Colored Stones",
+    "seed": 806423,
+    "denoise": 1,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0,
+    "graph": "evidence/graphs/r34-plain-806423.json",
+    "inputs": {
+      "p3/ab6813508e1de3b4.png": "evidence/inputs/ab6813508e1de3b4.png"
+    },
+    "output": "evidence/outputs/r34-plain-806423.png",
+    "original_png_sha256": "594ca83df4e6482103bc32b6441db4bf2e91b379b840fbc1b8c22856460b8d76",
+    "public_png_sha256": "1c438ce444f0b4729a4b76f3a3321a26be68c1369e6aba8b5ba9e07fd8e3b2f4",
+    "requested_mode": "H",
+    "reviewed_draft": "from-63f1a95048422de3ac1e3bfc1fddf5686e795e6d23ba8e72a148dc9b7e782591",
+    "proposal": "evidence/proposals/r34.json"
+  },
+  "r35-layout-112916": {
+    "collection": "retest",
+    "work": "Fish",
+    "seed": 112916,
+    "denoise": 1,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0.5,
+    "graph": "evidence/graphs/r35-layout-112916.json",
+    "inputs": {
+      "p3/99bd2df858fadb8e.png": "evidence/inputs/99bd2df858fadb8e.png",
+      "p3/fca0bfcac4fd5c1a.png": "evidence/inputs/fca0bfcac4fd5c1a.png"
+    },
+    "output": "evidence/plates/trials/fish-a.png",
+    "original_png_sha256": "26b63045483c7eb495cf6cfd95fcb3ab257e9c34df128bbdbb63967647bcce98",
+    "public_png_sha256": "47c1b03efb426c85c794f80d5e8ca1d0db438c68bd21b93ac531289bd535315a",
+    "requested_mode": "H",
+    "reviewed_draft": "from-4a4e7cc900b942f7548b025cf0402a09bc46ac2d121fa182f63b731144db1f2c",
+    "path_source": "path-replay",
+    "proposal": "evidence/proposals/r35.json"
+  },
+  "r35-layout-112917": {
+    "collection": "retest",
+    "work": "Fish",
+    "seed": 112917,
+    "denoise": 1,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0.5,
+    "graph": "evidence/graphs/r35-layout-112917.json",
+    "inputs": {
+      "p3/99bd2df858fadb8e.png": "evidence/inputs/99bd2df858fadb8e.png",
+      "p3/fca0bfcac4fd5c1a.png": "evidence/inputs/fca0bfcac4fd5c1a.png"
+    },
+    "output": "evidence/outputs/r35-layout-112917.png",
+    "original_png_sha256": "08b7547678dbbf2b5c21ecf38afb3ae0b207a4e5521a2a84c4c794457fad9863",
+    "public_png_sha256": "77868a8f079134917e51953a3a6c6c9308a9e8810543f4386668825c838c30de",
+    "requested_mode": "H",
+    "reviewed_draft": "from-4a4e7cc900b942f7548b025cf0402a09bc46ac2d121fa182f63b731144db1f2c",
+    "path_source": "path-replay",
+    "proposal": "evidence/proposals/r35.json"
+  },
+  "r35-layout-112918": {
+    "collection": "retest",
+    "work": "Fish",
+    "seed": 112918,
+    "denoise": 1,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0.5,
+    "graph": "evidence/graphs/r35-layout-112918.json",
+    "inputs": {
+      "p3/99bd2df858fadb8e.png": "evidence/inputs/99bd2df858fadb8e.png",
+      "p3/fca0bfcac4fd5c1a.png": "evidence/inputs/fca0bfcac4fd5c1a.png"
+    },
+    "output": "evidence/outputs/r35-layout-112918.png",
+    "original_png_sha256": "0c4a217326dc314ade2a2c3124df39c3b2a9ceb3b4904c6db0fc59aaf3e03519",
+    "public_png_sha256": "5337bba05ef8a75491c1e9017d81af89aef57dc7241c47be5abe37de9842564c",
+    "requested_mode": "H",
+    "reviewed_draft": "from-4a4e7cc900b942f7548b025cf0402a09bc46ac2d121fa182f63b731144db1f2c",
+    "path_source": "path-replay",
+    "proposal": "evidence/proposals/r35.json"
+  },
+  "r35-plain-112916": {
+    "collection": "retest",
+    "work": "Fish",
+    "seed": 112916,
+    "denoise": 1,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0,
+    "graph": "evidence/graphs/r35-plain-112916.json",
+    "inputs": {
+      "p3/99bd2df858fadb8e.png": "evidence/inputs/99bd2df858fadb8e.png"
+    },
+    "output": "evidence/outputs/r35-plain-112916.png",
+    "original_png_sha256": "b171b573ec027efd28ebd48bb55c3aad432611e5eefba6ca92ace6d6c53b91df",
+    "public_png_sha256": "9591beaa8e03113e33993611a857dc33f53400bff3af7bcb0fd296989c515f90",
+    "requested_mode": "H",
+    "reviewed_draft": "from-4a4e7cc900b942f7548b025cf0402a09bc46ac2d121fa182f63b731144db1f2c",
+    "proposal": "evidence/proposals/r35.json"
+  },
+  "r36-anchor-806423": {
+    "collection": "retest",
+    "work": "Colored Stones",
+    "seed": 806423,
+    "denoise": 0.36,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0,
+    "graph": "evidence/graphs/r36-anchor-806423.json",
+    "inputs": {
+      "p3/ab6813508e1de3b4.png": "evidence/inputs/ab6813508e1de3b4.png",
+      "p3/1269c0625362fd23.png": "evidence/inputs/1269c0625362fd23.png",
+      "p3/4305d7125770aed8.png": "evidence/inputs/4305d7125770aed8.png",
+      "p3/1a9ed76ea935bc30.png": "evidence/inputs/1a9ed76ea935bc30.png",
+      "p3/032cb3bd0763303b.png": "evidence/inputs/032cb3bd0763303b.png"
+    },
+    "output": "evidence/outputs/r36-anchor-806423.png",
+    "original_png_sha256": "197bc6707abe33c5c172c05a8d202387136c18926bc6c2b2255d0293413c06ef",
+    "public_png_sha256": "7815a5a69d2def5885e5c4a47946b14b0fa9751d26eda7c5a4d670e3f3db07d2",
+    "requested_mode": "C",
+    "reviewed_draft": "r32-layout-806423",
+    "mask_targets": [
+      "#72B5D8",
+      "#8D7BA8",
+      "#D48899"
+    ],
+    "proposal": "evidence/proposals/r36.json"
+  },
+  "r36-text-806423": {
+    "collection": "retest",
+    "work": "Colored Stones",
+    "seed": 806423,
+    "denoise": 0.36,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0,
+    "graph": "evidence/graphs/r36-text-806423.json",
+    "inputs": {
+      "p3/ab6813508e1de3b4.png": "evidence/inputs/ab6813508e1de3b4.png",
+      "p3/1269c0625362fd23.png": "evidence/inputs/1269c0625362fd23.png",
+      "p3/4305d7125770aed8.png": "evidence/inputs/4305d7125770aed8.png",
+      "p3/1a9ed76ea935bc30.png": "evidence/inputs/1a9ed76ea935bc30.png",
+      "p3/032cb3bd0763303b.png": "evidence/inputs/032cb3bd0763303b.png"
+    },
+    "output": "evidence/outputs/r36-text-806423.png",
+    "original_png_sha256": "02f48fe8c4721b00b980ccd6873f88f09ff8e0da16dc199db4c7dfa19ba7f13a",
+    "public_png_sha256": "4eef0ef69658966f94c67ecdcd643363385e64c0e0ee5e3627a8361c6fd5b1a6",
+    "requested_mode": "C",
+    "reviewed_draft": "r32-layout-806423",
+    "mask_targets": [
+      "#72B5D8",
+      "#8D7BA8",
+      "#D48899"
+    ],
+    "proposal": "evidence/proposals/r36.json"
+  },
+  "r36-anchor-806424": {
+    "collection": "retest",
+    "work": "Colored Stones",
+    "seed": 806424,
+    "denoise": 0.36,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0,
+    "graph": "evidence/graphs/r36-anchor-806424.json",
+    "inputs": {
+      "p3/ab6813508e1de3b4.png": "evidence/inputs/ab6813508e1de3b4.png",
+      "p3/1269c0625362fd23.png": "evidence/inputs/1269c0625362fd23.png",
+      "p3/4305d7125770aed8.png": "evidence/inputs/4305d7125770aed8.png",
+      "p3/1a9ed76ea935bc30.png": "evidence/inputs/1a9ed76ea935bc30.png",
+      "p3/032cb3bd0763303b.png": "evidence/inputs/032cb3bd0763303b.png"
+    },
+    "output": "evidence/outputs/r36-anchor-806424.png",
+    "original_png_sha256": "58ab3267ea2dc21c841f036fa4141c9a8dcb7f5fb6ad49040aa4ce85a20d1366",
+    "public_png_sha256": "d34c4b7a5fbfc707658bc3e5c2580580a215de0b52bfb10ef6832a4c55ccbca6",
+    "requested_mode": "C",
+    "reviewed_draft": "r32-layout-806423",
+    "mask_targets": [
+      "#72B5D8",
+      "#8D7BA8",
+      "#D48899"
+    ],
+    "proposal": "evidence/proposals/r36.json"
+  },
+  "r36-text-806424": {
+    "collection": "retest",
+    "work": "Colored Stones",
+    "seed": 806424,
+    "denoise": 0.36,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0,
+    "graph": "evidence/graphs/r36-text-806424.json",
+    "inputs": {
+      "p3/ab6813508e1de3b4.png": "evidence/inputs/ab6813508e1de3b4.png",
+      "p3/1269c0625362fd23.png": "evidence/inputs/1269c0625362fd23.png",
+      "p3/4305d7125770aed8.png": "evidence/inputs/4305d7125770aed8.png",
+      "p3/1a9ed76ea935bc30.png": "evidence/inputs/1a9ed76ea935bc30.png",
+      "p3/032cb3bd0763303b.png": "evidence/inputs/032cb3bd0763303b.png"
+    },
+    "output": "evidence/outputs/r36-text-806424.png",
+    "original_png_sha256": "58f21b1386ef5d5880700874c506c17fb4b3893638e1266824cfbb4f989a64f5",
+    "public_png_sha256": "b338e4c3894fec6abd7ce47d5044e223833f607f7e47621618588f25de7eec34",
+    "requested_mode": "C",
+    "reviewed_draft": "r32-layout-806423",
+    "mask_targets": [
+      "#72B5D8",
+      "#8D7BA8",
+      "#D48899"
+    ],
+    "proposal": "evidence/proposals/r36.json"
+  },
+  "r36-feather-806423": {
+    "collection": "retest",
+    "work": "Colored Stones",
+    "seed": 806423,
+    "denoise": 0.36,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0,
+    "graph": "evidence/graphs/r36-feather-806423.json",
+    "inputs": {
+      "p3/ab6813508e1de3b4.png": "evidence/inputs/ab6813508e1de3b4.png",
+      "p3/1269c0625362fd23.png": "evidence/inputs/1269c0625362fd23.png",
+      "p3/4305d7125770aed8.png": "evidence/inputs/4305d7125770aed8.png",
+      "p3/1a9ed76ea935bc30.png": "evidence/inputs/1a9ed76ea935bc30.png",
+      "p3/032cb3bd0763303b.png": "evidence/inputs/032cb3bd0763303b.png"
+    },
+    "output": "evidence/outputs/r36-feather-806423.png",
+    "original_png_sha256": "3d36f06faf0bee31fdcd146238cff9093b8df98a79e29a76f686e6e8a32834b5",
+    "public_png_sha256": "d761b032f40485cbd57b322d90e7db71f8b863ff2a98316bf352d7b6b9402d0a",
+    "requested_mode": "C",
+    "reviewed_draft": "r32-layout-806423",
+    "mask_targets": [
+      "#72B5D8",
+      "#8D7BA8",
+      "#D48899"
+    ],
+    "proposal": "evidence/proposals/r36.json"
+  },
+  "r38-anchor-112916": {
+    "collection": "retest",
+    "work": "Fish",
+    "seed": 112916,
+    "denoise": 0.36,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0,
+    "graph": "evidence/graphs/r38-anchor-112916.json",
+    "inputs": {
+      "p3/99bd2df858fadb8e.png": "evidence/inputs/99bd2df858fadb8e.png",
+      "p3/a87cd7fea7f47488.png": "evidence/inputs/a87cd7fea7f47488.png",
+      "p3/2ed4ed10121a9e0a.png": "evidence/inputs/2ed4ed10121a9e0a.png",
+      "p3/0bfd8eb43ace02ff.png": "evidence/inputs/0bfd8eb43ace02ff.png",
+      "p3/98e87009b504feed.png": "evidence/inputs/98e87009b504feed.png"
+    },
+    "output": "evidence/plates/trials/fish-color-target.png",
+    "original_png_sha256": "c4f4cbeb42f868748aaf46584f2d9cc6fa9082ee8cb79aa60cdf8feaa81f114a",
+    "public_png_sha256": "e85f5112e3781b0b090db5a67c27b649beebb97af39ad85ff8c36e3529c14814",
+    "requested_mode": "C",
+    "reviewed_draft": "r33-layout-112916",
+    "mask_targets": [
+      "#F3B212",
+      "#E55026",
+      "#ECA0B2"
+    ],
+    "proposal": "evidence/proposals/r38.json"
+  },
+  "r38-text-112916": {
+    "collection": "retest",
+    "work": "Fish",
+    "seed": 112916,
+    "denoise": 0.36,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0,
+    "graph": "evidence/graphs/r38-text-112916.json",
+    "inputs": {
+      "p3/99bd2df858fadb8e.png": "evidence/inputs/99bd2df858fadb8e.png",
+      "p3/a87cd7fea7f47488.png": "evidence/inputs/a87cd7fea7f47488.png",
+      "p3/2ed4ed10121a9e0a.png": "evidence/inputs/2ed4ed10121a9e0a.png",
+      "p3/0bfd8eb43ace02ff.png": "evidence/inputs/0bfd8eb43ace02ff.png",
+      "p3/98e87009b504feed.png": "evidence/inputs/98e87009b504feed.png"
+    },
+    "output": "evidence/plates/trials/fish-color-text.png",
+    "original_png_sha256": "d3730dd8acd9495556db6c459ff957d01a4600851c0e891e4f5fb1d640fd5658",
+    "public_png_sha256": "2382e54217dea461e132e8126fad0c7e3f086ca9352a4d8b3e7fb6a2c90b5c31",
+    "requested_mode": "C",
+    "reviewed_draft": "r33-layout-112916",
+    "mask_targets": [
+      "#F3B212",
+      "#E55026",
+      "#ECA0B2"
+    ],
+    "proposal": "evidence/proposals/r38.json"
+  },
+  "r38-anchor-112917": {
+    "collection": "retest",
+    "work": "Fish",
+    "seed": 112917,
+    "denoise": 0.36,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0,
+    "graph": "evidence/graphs/r38-anchor-112917.json",
+    "inputs": {
+      "p3/99bd2df858fadb8e.png": "evidence/inputs/99bd2df858fadb8e.png",
+      "p3/a87cd7fea7f47488.png": "evidence/inputs/a87cd7fea7f47488.png",
+      "p3/2ed4ed10121a9e0a.png": "evidence/inputs/2ed4ed10121a9e0a.png",
+      "p3/0bfd8eb43ace02ff.png": "evidence/inputs/0bfd8eb43ace02ff.png",
+      "p3/98e87009b504feed.png": "evidence/inputs/98e87009b504feed.png"
+    },
+    "output": "evidence/outputs/r38-anchor-112917.png",
+    "original_png_sha256": "ef9c1c610432656a577387922332b21ef6810523ed5170e35807744854ae4a45",
+    "public_png_sha256": "f5022bb6744702bd6676eb3c373f208653c166d567bb2f7043301bf30d4f9cf9",
+    "requested_mode": "C",
+    "reviewed_draft": "r33-layout-112916",
+    "mask_targets": [
+      "#F3B212",
+      "#E55026",
+      "#ECA0B2"
+    ],
+    "proposal": "evidence/proposals/r38.json"
+  },
+  "r38-text-112917": {
+    "collection": "retest",
+    "work": "Fish",
+    "seed": 112917,
+    "denoise": 0.36,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0,
+    "graph": "evidence/graphs/r38-text-112917.json",
+    "inputs": {
+      "p3/99bd2df858fadb8e.png": "evidence/inputs/99bd2df858fadb8e.png",
+      "p3/a87cd7fea7f47488.png": "evidence/inputs/a87cd7fea7f47488.png",
+      "p3/2ed4ed10121a9e0a.png": "evidence/inputs/2ed4ed10121a9e0a.png",
+      "p3/0bfd8eb43ace02ff.png": "evidence/inputs/0bfd8eb43ace02ff.png",
+      "p3/98e87009b504feed.png": "evidence/inputs/98e87009b504feed.png"
+    },
+    "output": "evidence/outputs/r38-text-112917.png",
+    "original_png_sha256": "0efd71d7b917a385cbb9d94caa5fc7915a02f2533c8d6a8faccbc30f889c94da",
+    "public_png_sha256": "101be27db1321b5ea0712e53eb3a677974642d8d61ae836445c8e8ddc899dc9e",
+    "requested_mode": "C",
+    "reviewed_draft": "r33-layout-112916",
+    "mask_targets": [
+      "#F3B212",
+      "#E55026",
+      "#ECA0B2"
+    ],
+    "proposal": "evidence/proposals/r38.json"
+  },
+  "r38-feather-112916": {
+    "collection": "retest",
+    "work": "Fish",
+    "seed": 112916,
+    "denoise": 0.36,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0,
+    "graph": "evidence/graphs/r38-feather-112916.json",
+    "inputs": {
+      "p3/99bd2df858fadb8e.png": "evidence/inputs/99bd2df858fadb8e.png",
+      "p3/a87cd7fea7f47488.png": "evidence/inputs/a87cd7fea7f47488.png",
+      "p3/2ed4ed10121a9e0a.png": "evidence/inputs/2ed4ed10121a9e0a.png",
+      "p3/0bfd8eb43ace02ff.png": "evidence/inputs/0bfd8eb43ace02ff.png",
+      "p3/98e87009b504feed.png": "evidence/inputs/98e87009b504feed.png"
+    },
+    "output": "evidence/outputs/r38-feather-112916.png",
+    "original_png_sha256": "6e036f44c3f2d50e67823c723f249a367c1a8907991c9b3e32476ef37ab8845b",
+    "public_png_sha256": "18c18de0baf482213e9583ebf7087772cffc77230966083d317a8d73117b81a2",
+    "requested_mode": "C",
+    "reviewed_draft": "r33-layout-112916",
+    "mask_targets": [
+      "#F3B212",
+      "#E55026",
+      "#ECA0B2"
+    ],
+    "proposal": "evidence/proposals/r38.json"
+  },
+  "r37-anchor-112916": {
+    "collection": "retest",
+    "work": "Fish",
+    "seed": 112916,
+    "denoise": 0.36,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0,
+    "graph": "evidence/graphs/r37-anchor-112916.json",
+    "inputs": {
+      "p3/99bd2df858fadb8e.png": "evidence/inputs/99bd2df858fadb8e.png",
+      "p3/a87cd7fea7f47488.png": "evidence/inputs/a87cd7fea7f47488.png",
+      "p3/2ed4ed10121a9e0a.png": "evidence/inputs/2ed4ed10121a9e0a.png",
+      "p3/0bfd8eb43ace02ff.png": "evidence/inputs/0bfd8eb43ace02ff.png",
+      "p3/98e87009b504feed.png": "evidence/inputs/98e87009b504feed.png"
+    },
+    "output": "evidence/outputs/r37-anchor-112916.png",
+    "original_png_sha256": "13723b70240a9350ccf6599b94385c6244b0444a7e16c003833fe712bbdb086b",
+    "public_png_sha256": "bb6886e28c3e8ae5aac3baf7a43223df1a8f96cb60e7dd9640572d876d0493dc",
+    "requested_mode": "C",
+    "reviewed_draft": "r33-layout-112916",
+    "mask_targets": [
+      "#F3B212",
+      "#E55026",
+      "#ECA0B2"
+    ],
+    "proposal": "evidence/proposals/r37.json"
+  },
+  "r39-layout-806423": {
+    "collection": "retest",
+    "work": "Colored Stones",
+    "seed": 806423,
+    "denoise": 1,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0.5,
+    "graph": "evidence/graphs/r39-layout-806423.json",
+    "inputs": {
+      "p3/ab6813508e1de3b4.png": "evidence/inputs/ab6813508e1de3b4.png",
+      "p3/11714eecdd5bedf4.png": "evidence/inputs/11714eecdd5bedf4.png"
+    },
+    "output": "evidence/plates/trials/stones-test.png",
+    "original_png_sha256": "a2b0233c0c33a807e51f846852bb39098724571e01b28bf5705bb23afe1afc35",
+    "public_png_sha256": "e6e22be3ebfd9b17f6252de995dd42232b5dbecb6ff8063aa8bc37942eede2be",
+    "requested_mode": "H",
+    "reviewed_draft": "r34-layout-806423",
+    "path_source": "path-replay",
+    "proposal": "evidence/proposals/r39.json"
+  },
+  "r39-layout-806424": {
+    "collection": "retest",
+    "work": "Colored Stones",
+    "seed": 806424,
+    "denoise": 1,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0.5,
+    "graph": "evidence/graphs/r39-layout-806424.json",
+    "inputs": {
+      "p3/ab6813508e1de3b4.png": "evidence/inputs/ab6813508e1de3b4.png",
+      "p3/11714eecdd5bedf4.png": "evidence/inputs/11714eecdd5bedf4.png"
+    },
+    "output": "evidence/outputs/r39-layout-806424.png",
+    "original_png_sha256": "ad756740a1657967e5e799f69960a810c6fd0b23f799019ec25bde474a13e01e",
+    "public_png_sha256": "1bfbbb322e6c565983dbd22ba18ec40853d2b6212bf2c77b926cfe43bc34c243",
+    "requested_mode": "H",
+    "reviewed_draft": "r34-layout-806423",
+    "path_source": "path-replay",
+    "proposal": "evidence/proposals/r39.json"
+  },
+  "r40-layout-112916": {
+    "collection": "retest",
+    "work": "Fish",
+    "seed": 112916,
+    "denoise": 1,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0.5,
+    "graph": "evidence/graphs/r40-layout-112916.json",
+    "inputs": {
+      "p3/99bd2df858fadb8e.png": "evidence/inputs/99bd2df858fadb8e.png",
+      "p3/d9a27279e2133305.png": "evidence/inputs/d9a27279e2133305.png"
+    },
+    "output": "evidence/outputs/r40-layout-112916.png",
+    "original_png_sha256": "75351446e806bed82db05fdee6cc7bba5b10769a32a36d94bbbcccfeff27c07d",
+    "public_png_sha256": "2f36684ab152c0789c0ef17bd1122aa2bb1a98bbfbd59cadff79e2a0eb1f8b04",
+    "requested_mode": "H",
+    "reviewed_draft": "r35-layout-112916",
+    "path_source": "path-replay",
+    "proposal": "evidence/proposals/r40.json"
+  },
+  "r40-layout-112917": {
+    "collection": "retest",
+    "work": "Fish",
+    "seed": 112917,
+    "denoise": 1,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0.5,
+    "graph": "evidence/graphs/r40-layout-112917.json",
+    "inputs": {
+      "p3/99bd2df858fadb8e.png": "evidence/inputs/99bd2df858fadb8e.png",
+      "p3/d9a27279e2133305.png": "evidence/inputs/d9a27279e2133305.png"
+    },
+    "output": "evidence/outputs/r40-layout-112917.png",
+    "original_png_sha256": "897804a2209fd338436df39753a43e059359be0ca2c0a694d784c32b5184a3cb",
+    "public_png_sha256": "864ffd5fd5ed0647b8b0469e86fc0c23006bff3e536ecd993b59e052706629f8",
+    "requested_mode": "H",
+    "reviewed_draft": "r35-layout-112916",
+    "path_source": "path-replay",
+    "proposal": "evidence/proposals/r40.json"
+  },
+  "r41-bounded-112916": {
+    "collection": "shape",
+    "work": "Fish",
+    "seed": 112916,
+    "denoise": 0.86,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0.5,
+    "graph": "evidence/graphs/r41-bounded-112916.json",
+    "inputs": {
+      "p3/99bd2df858fadb8e.png": "evidence/inputs/99bd2df858fadb8e.png",
+      "p3/59600db1fb73d125.png": "evidence/inputs/59600db1fb73d125.png",
+      "p3/fad2bd6c8fb01721.png": "evidence/inputs/fad2bd6c8fb01721.png",
+      "p3/dc651b4e9e802314.png": "evidence/inputs/dc651b4e9e802314.png"
+    },
+    "output": "evidence/plates/trials/fish-first-pass.png",
+    "original_png_sha256": "f7b953b70a3b0422074546437e76c1320fd35b5afddd5c3b2e0a1f8a4b02ac86",
+    "public_png_sha256": "7ddff3f0c0a16db34383e871672098dca3de1ae0a9ca904d2209689056c24334",
+    "requested_mode": "H",
+    "reviewed_draft": "r35-layout-112916",
+    "path_source": "path-replay",
+    "proposal": "evidence/proposals/r41.json"
+  },
+  "r41-bounded-112917": {
+    "collection": "shape",
+    "work": "Fish",
+    "seed": 112917,
+    "denoise": 0.86,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0.5,
+    "graph": "evidence/graphs/r41-bounded-112917.json",
+    "inputs": {
+      "p3/99bd2df858fadb8e.png": "evidence/inputs/99bd2df858fadb8e.png",
+      "p3/59600db1fb73d125.png": "evidence/inputs/59600db1fb73d125.png",
+      "p3/fad2bd6c8fb01721.png": "evidence/inputs/fad2bd6c8fb01721.png",
+      "p3/dc651b4e9e802314.png": "evidence/inputs/dc651b4e9e802314.png"
+    },
+    "output": "evidence/outputs/r41-bounded-112917.png",
+    "original_png_sha256": "b34173e971122338e6737673daccb7bad0d9eec6f6e1d44e8ffb5cee3f9f0e12",
+    "public_png_sha256": "ba06af40082c859d8d92e666f182bba3edf78881eb82f8e2fe9e6c24214304b6",
+    "requested_mode": "H",
+    "reviewed_draft": "r35-layout-112916",
+    "path_source": "path-replay",
+    "proposal": "evidence/proposals/r41.json"
+  },
+  "r41-fullnoise-112916": {
+    "collection": "shape",
+    "work": "Fish",
+    "seed": 112916,
+    "denoise": 1,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0.5,
+    "graph": "evidence/graphs/r41-fullnoise-112916.json",
+    "inputs": {
+      "p3/99bd2df858fadb8e.png": "evidence/inputs/99bd2df858fadb8e.png",
+      "p3/59600db1fb73d125.png": "evidence/inputs/59600db1fb73d125.png",
+      "p3/fad2bd6c8fb01721.png": "evidence/inputs/fad2bd6c8fb01721.png",
+      "p3/dc651b4e9e802314.png": "evidence/inputs/dc651b4e9e802314.png"
+    },
+    "output": "evidence/outputs/r41-fullnoise-112916.png",
+    "original_png_sha256": "25768c903a3153bd5e547aac7922b6a95989060ae69160c36fa8e44bfd39de2a",
+    "public_png_sha256": "f70156bbc14d015764a47bf7a6c584b4e9972f7c5dda7673568ab00336ea15ee",
+    "requested_mode": "H",
+    "reviewed_draft": "r35-layout-112916",
+    "path_source": "path-replay",
+    "proposal": "evidence/proposals/r41.json"
+  },
+  "r41-layout-112916": {
+    "collection": "shape",
+    "work": "Fish",
+    "seed": 112916,
+    "denoise": 1,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0.5,
+    "graph": "evidence/graphs/r41-layout-112916.json",
+    "inputs": {
+      "p3/99bd2df858fadb8e.png": "evidence/inputs/99bd2df858fadb8e.png",
+      "p3/59600db1fb73d125.png": "evidence/inputs/59600db1fb73d125.png"
+    },
+    "output": "evidence/plates/trials/fish-full.png",
+    "original_png_sha256": "4f68d1142049df8e398e6df160ccd3521a3d4b373459a7d796167ef711b54254",
+    "public_png_sha256": "fdbe1b80bc0fe2183d249e749827f328c4a0f07560b30c8a18d5be6b67bb1d34",
+    "requested_mode": "H",
+    "reviewed_draft": "r35-layout-112916",
+    "path_source": "path-replay",
+    "proposal": "evidence/proposals/r41.json"
+  },
+  "r41-layout-112917": {
+    "collection": "shape",
+    "work": "Fish",
+    "seed": 112917,
+    "denoise": 1,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0.5,
+    "graph": "evidence/graphs/r41-layout-112917.json",
+    "inputs": {
+      "p3/99bd2df858fadb8e.png": "evidence/inputs/99bd2df858fadb8e.png",
+      "p3/59600db1fb73d125.png": "evidence/inputs/59600db1fb73d125.png"
+    },
+    "output": "evidence/outputs/r41-layout-112917.png",
+    "original_png_sha256": "1c4570fc32d382feb361ba10aaad406a6572fdd9fb099998ae565b1a3214850f",
+    "public_png_sha256": "c94a6bc853fc4f88627f0eea004fe5fe20c21ddb18eee5575e041a2d53568770",
+    "requested_mode": "H",
+    "reviewed_draft": "r35-layout-112916",
+    "path_source": "path-replay",
+    "proposal": "evidence/proposals/r41.json"
+  },
+  "r41-subtle-112916": {
+    "collection": "shape",
+    "work": "Fish",
+    "seed": 112916,
+    "denoise": 0.64,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0.5,
+    "graph": "evidence/graphs/r41-subtle-112916.json",
+    "inputs": {
+      "p3/99bd2df858fadb8e.png": "evidence/inputs/99bd2df858fadb8e.png",
+      "p3/59600db1fb73d125.png": "evidence/inputs/59600db1fb73d125.png",
+      "p3/fad2bd6c8fb01721.png": "evidence/inputs/fad2bd6c8fb01721.png",
+      "p3/dc651b4e9e802314.png": "evidence/inputs/dc651b4e9e802314.png"
+    },
+    "output": "evidence/outputs/r41-subtle-112916.png",
+    "original_png_sha256": "692aa143f24009361299501fc5c5bc457881d0df36ce82229bd40ab151ffd43b",
+    "public_png_sha256": "d6a9c7eb1f57fae81a1a93665bae9eb79c1405953deb3b4616cf26691477f575",
+    "requested_mode": "H",
+    "reviewed_draft": "r35-layout-112916",
+    "path_source": "path-replay",
+    "proposal": "evidence/proposals/r41.json"
+  },
+  "r42-bounded-112916": {
+    "collection": "shape",
+    "work": "Fish",
+    "seed": 112916,
+    "denoise": 0.86,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0.5,
+    "graph": "evidence/graphs/r42-bounded-112916.json",
+    "inputs": {
+      "p3/99bd2df858fadb8e.png": "evidence/inputs/99bd2df858fadb8e.png",
+      "p3/47668f2c34cdf1d5.png": "evidence/inputs/47668f2c34cdf1d5.png",
+      "p3/fad2bd6c8fb01721.png": "evidence/inputs/fad2bd6c8fb01721.png",
+      "p3/dc651b4e9e802314.png": "evidence/inputs/dc651b4e9e802314.png"
+    },
+    "output": "evidence/plates/trials/fish-revised.png",
+    "original_png_sha256": "276b7d26e57fff20ef6d8c566dacc88c8418d237b4f50065bde81a09301133ce",
+    "public_png_sha256": "6de66ce6f86b95978ab88dbd55267449f07ab88243394669386a1212328a68ca",
+    "requested_mode": "H",
+    "reviewed_draft": "r35-layout-112916",
+    "path_source": "path-replay",
+    "proposal": "evidence/proposals/r42.json"
+  },
+  "r42-bounded-112917": {
+    "collection": "shape",
+    "work": "Fish",
+    "seed": 112917,
+    "denoise": 0.86,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0.5,
+    "graph": "evidence/graphs/r42-bounded-112917.json",
+    "inputs": {
+      "p3/99bd2df858fadb8e.png": "evidence/inputs/99bd2df858fadb8e.png",
+      "p3/47668f2c34cdf1d5.png": "evidence/inputs/47668f2c34cdf1d5.png",
+      "p3/fad2bd6c8fb01721.png": "evidence/inputs/fad2bd6c8fb01721.png",
+      "p3/dc651b4e9e802314.png": "evidence/inputs/dc651b4e9e802314.png"
+    },
+    "output": "evidence/plates/trials/fish-alternate.png",
+    "original_png_sha256": "a643663e6293e63b6448b8e74f67b404edb4159c892894aac8a6c277cf5779f8",
+    "public_png_sha256": "ce393369791a80642650100ca24603a70a5a6eed55217738f396d26fbbe49feb",
+    "requested_mode": "H",
+    "reviewed_draft": "r35-layout-112916",
+    "path_source": "path-replay",
+    "proposal": "evidence/proposals/r42.json"
+  },
+  "r42-fullnoise-112916": {
+    "collection": "shape",
+    "work": "Fish",
+    "seed": 112916,
+    "denoise": 1,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0.5,
+    "graph": "evidence/graphs/r42-fullnoise-112916.json",
+    "inputs": {
+      "p3/99bd2df858fadb8e.png": "evidence/inputs/99bd2df858fadb8e.png",
+      "p3/47668f2c34cdf1d5.png": "evidence/inputs/47668f2c34cdf1d5.png",
+      "p3/fad2bd6c8fb01721.png": "evidence/inputs/fad2bd6c8fb01721.png",
+      "p3/dc651b4e9e802314.png": "evidence/inputs/dc651b4e9e802314.png"
+    },
+    "output": "evidence/outputs/r42-fullnoise-112916.png",
+    "original_png_sha256": "c6669968bb73590e98de1d2c07685fab969a624c078118d0c0222457275fa472",
+    "public_png_sha256": "00ea99910e1ba2e17233ec36da48b7f6bf05c00929f5a87047186c6ab006388b",
+    "requested_mode": "H",
+    "reviewed_draft": "r35-layout-112916",
+    "path_source": "path-replay",
+    "proposal": "evidence/proposals/r42.json"
+  },
+  "04V1layout": {
+    "collection": "lotus",
+    "work": "Lotus Leaves",
+    "seed": 461204,
+    "denoise": 1,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0.5,
+    "graph": "evidence/graphs/04V1layout.json",
+    "inputs": {
+      "p3/5adb33056d2eccd8.png": "evidence/inputs/5adb33056d2eccd8.png",
+      "p3/2983839a4fd6a26e.png": "evidence/inputs/2983839a4fd6a26e.png"
+    },
+    "output": "evidence/outputs/04V1layout.png",
+    "original_png_sha256": "206e0903f5ab6f154f8cc643e185bc900c25a6e65f36d3fdf74a792924d4602d",
+    "public_png_sha256": "818bc88253c468997ae53cbc4017cd5a728e90676c192cbc561df9aa83c80142",
+    "proposal": "evidence/proposals/04V1layout.json",
+    "requested_mode": "V",
+    "path_source": "path-replay"
+  },
+  "04V2layout": {
+    "collection": "lotus",
+    "work": "Lotus Leaves",
+    "seed": 461204,
+    "denoise": 1,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0.5,
+    "graph": "evidence/graphs/04V2layout.json",
+    "inputs": {
+      "p3/5adb33056d2eccd8.png": "evidence/inputs/5adb33056d2eccd8.png",
+      "p3/955ddd221c117c90.png": "evidence/inputs/955ddd221c117c90.png"
+    },
+    "output": "evidence/plates/trials/lotus-reference.png",
+    "original_png_sha256": "fbf61231510f290efdacb9c49d38e29a5454406050c04e654b41a0961fe828d9",
+    "public_png_sha256": "83f4020c1a142ad4699f22eee5bdacf006d0cc20821d4f7b3dc78129480670be",
+    "proposal": "evidence/proposals/04V2layout.json",
+    "requested_mode": "V",
+    "path_source": "path-replay"
+  },
+  "r11-anchor-461204": {
+    "collection": "lotus",
+    "work": "Lotus Leaves",
+    "seed": 461204,
+    "denoise": 0.36,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0,
+    "graph": "evidence/graphs/r11-anchor-461204.json",
+    "inputs": {
+      "p3/5adb33056d2eccd8.png": "evidence/inputs/5adb33056d2eccd8.png",
+      "p3/78767af92cd1fdc6.png": "evidence/inputs/78767af92cd1fdc6.png",
+      "p3/ac5cac9a192a45eb.png": "evidence/inputs/ac5cac9a192a45eb.png",
+      "p3/0a47806aa8cf6a2e.png": "evidence/inputs/0a47806aa8cf6a2e.png"
+    },
+    "output": "evidence/outputs/r11-anchor-461204.png",
+    "original_png_sha256": "e36645bcb34a33a25b2a1a07d54f466192d3cd3d86af5442d1c5a97f70524e86",
+    "public_png_sha256": "80ebb388e6288cf9b110e90aca8cd1da30925d8c99a7306c06c9c346f8b01595",
+    "requested_mode": "C",
+    "reviewed_draft": "04V2layout",
+    "mask_targets": [
+      "#E8DC86",
+      "#D66622"
+    ],
+    "proposal": "evidence/proposals/r11.json"
+  },
+  "r16-layout-461205": {
+    "collection": "lotus",
+    "work": "Lotus Leaves",
+    "seed": 461205,
+    "denoise": 1,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0.5,
+    "graph": "evidence/graphs/r16-layout-461205.json",
+    "inputs": {
+      "p3/5adb33056d2eccd8.png": "evidence/inputs/5adb33056d2eccd8.png",
+      "p3/99037aba9c110d94.png": "evidence/inputs/99037aba9c110d94.png"
+    },
+    "output": "evidence/outputs/r16-layout-461205.png",
+    "original_png_sha256": "70421c924bcc50eb3c154820785fbd49a87fd727c9973093ae1ca4092f836d59",
+    "public_png_sha256": "bef85919b08cffc983010ee4fecf385bb8241a17e11e65f05b73451425848a4c",
+    "requested_mode": "H",
+    "reviewed_draft": "04V1layout",
+    "path_source": "path-replay",
+    "proposal": "evidence/proposals/r16.json"
+  },
+  "r17-layout-461204": {
+    "collection": "lotus",
+    "work": "Lotus Leaves",
+    "seed": 461204,
+    "denoise": 1,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0.5,
+    "graph": "evidence/graphs/r17-layout-461204.json",
+    "inputs": {
+      "p3/5adb33056d2eccd8.png": "evidence/inputs/5adb33056d2eccd8.png",
+      "p3/ba2a782f44c8e20a.png": "evidence/inputs/ba2a782f44c8e20a.png"
+    },
+    "output": "evidence/plates/trials/lotus-vertical.png",
+    "original_png_sha256": "e3befc06be42f96cbc9b5720bc72ece38db38a31f6d7788418741c7db232f59f",
+    "public_png_sha256": "c24f6ec2a553f5d0b587c4a9ffc17d0141d180e0ce557232433aaa719855792f",
+    "requested_mode": "V",
+    "reviewed_draft": "04V1layout",
+    "path_source": "path-replay",
+    "proposal": "evidence/proposals/r17.json"
+  },
+  "r22-feather-461204": {
+    "collection": "lotus",
+    "work": "Lotus Leaves",
+    "seed": 461204,
+    "denoise": 0.36,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0,
+    "graph": "evidence/graphs/r22-feather-461204.json",
+    "inputs": {
+      "p3/5adb33056d2eccd8.png": "evidence/inputs/5adb33056d2eccd8.png",
+      "p3/78767af92cd1fdc6.png": "evidence/inputs/78767af92cd1fdc6.png",
+      "p3/ba03f6ad24c205b0.png": "evidence/inputs/ba03f6ad24c205b0.png",
+      "p3/8d5f9e23ad7e9ef4.png": "evidence/inputs/8d5f9e23ad7e9ef4.png"
+    },
+    "output": "evidence/plates/trials/lotus-a.png",
+    "original_png_sha256": "ce3474c79718d80fc51aad26e76c15c157e5534151108f90465aceb9a714c59a",
+    "public_png_sha256": "17d2e75a221fea4c36eefbb3fc69190ba803398a40db68085ba806194670df6d",
+    "requested_mode": "C",
+    "reviewed_draft": "04V2layout",
+    "mask_targets": [
+      "#C26619",
+      "#E5DF94"
+    ],
+    "proposal": "evidence/proposals/r22.json"
+  },
+  "r23-feather-461204": {
+    "collection": "lotus",
+    "work": "Lotus Leaves",
+    "seed": 461204,
+    "denoise": 0.36,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0,
+    "graph": "evidence/graphs/r23-feather-461204.json",
+    "inputs": {
+      "p3/5adb33056d2eccd8.png": "evidence/inputs/5adb33056d2eccd8.png",
+      "p3/b4b9891b051ddec7.png": "evidence/inputs/b4b9891b051ddec7.png",
+      "p3/78767af92cd1fdc6.png": "evidence/inputs/78767af92cd1fdc6.png",
+      "p3/272bc7f105d37dd2.png": "evidence/inputs/272bc7f105d37dd2.png",
+      "p3/2393334d2c4ef575.png": "evidence/inputs/2393334d2c4ef575.png",
+      "p3/38ff645aa0ab65ff.png": "evidence/inputs/38ff645aa0ab65ff.png"
+    },
+    "output": "evidence/plates/trials/lotus-b.png",
+    "original_png_sha256": "0cb4f602276cdaf80c24458225958fbaa23e535c11d9c1f5af753159b5da8124",
+    "public_png_sha256": "e9eb256786a079001feaa8ce907463e8a57cc680819c1f9b468beb2cf91450d1",
+    "requested_mode": "C",
+    "reviewed_draft": "r11-anchor-461204",
+    "mask_targets": [
+      "RESTORE",
+      "#E66C1A",
+      "#F3EA86"
+    ],
+    "proposal": "evidence/proposals/r23.json"
+  },
+  "r31-layout-461204": {
+    "collection": "lotus",
+    "work": "Lotus Leaves",
+    "seed": 461204,
+    "denoise": 1,
+    "lora": false,
+    "ip_adapter": 0.6,
+    "controlnet": 0.5,
+    "graph": "evidence/graphs/r31-layout-461204.json",
+    "inputs": {
+      "p3/5adb33056d2eccd8.png": "evidence/inputs/5adb33056d2eccd8.png",
+      "p3/99037aba9c110d94.png": "evidence/inputs/99037aba9c110d94.png"
+    },
+    "output": "evidence/plates/trials/lotus-horizontal.png",
+    "original_png_sha256": "cf2d7b0b432e955848bc8866238e381adfbaa69b64bbca691f2bc8d6b7f67c3b",
+    "public_png_sha256": "d7e05783b3b054310bf26e5836aa780bf5beb85f8aab6e40341a04904e914566",
+    "requested_mode": "H",
+    "reviewed_draft": "r16-layout-461205",
+    "proposal": "evidence/proposals/r31.json",
+    "path_source": "reused r16"
+  }
+}

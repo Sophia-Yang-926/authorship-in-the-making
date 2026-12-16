@@ -1,0 +1,18 @@
+{
+  "base": {
+    "name": "v1-5-pruned-emaonly-fp16.safetensors",
+    "sha256": "e9476a13728cd75d8279f6ec8bad753a66a1957ca375a1464dc63b37db6e3916"
+  },
+  "clipVision": {
+    "name": "CLIP-ViT-H-14-laion2B-s32B-b79K.safetensors",
+    "sha256": "6ca9667da1ca9e0b0f75e46bb030f7e011f44f86cbfb8d5a36590fcd7507b030"
+  },
+  "ipAdapter": {
+    "name": "ip-adapter-plus_sd15.safetensors",
+    "sha256": "a1c250be40455cc61a43da1201ec3f1edaea71214865fb47f57927e06cbe4996"
+  },
+  "controlNet": {
+    "name": "control_v11p_sd15_canny_fp16.safetensors",
+    "sha256": "8932b66e15aae835b3490dbf989f56c253104cee08a88bf21283762f557c9f10"
+  }
+}

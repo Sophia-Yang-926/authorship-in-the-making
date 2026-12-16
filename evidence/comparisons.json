@@ -1,0 +1,714 @@
+{
+  "stones-01": {
+    "collection": "stones-screen",
+    "seed": 806421,
+    "denoise": 1.0,
+    "lora": true,
+    "lora_strength": 1.85,
+    "ip_adapter": 0.6,
+    "controlnet": 0.4,
+    "graph": "evidence/graphs/stones-01.json",
+    "inputs": {
+      "p3/ee31acd81bcbd76e.png": "evidence/plates/studies/stones-source.png"
+    },
+    "output": "evidence/outputs/stones-01.png",
+    "original_png_sha256": "d059ad215e30f86540909948e79653773b2eb859b65089a6f6e928a706d94a80",
+    "public_png_sha256": "d059ad215e30f86540909948e79653773b2eb859b65089a6f6e928a706d94a80"
+  },
+  "stones-02": {
+    "collection": "stones-screen",
+    "seed": 806421,
+    "denoise": 1.0,
+    "lora": false,
+    "lora_strength": 0,
+    "ip_adapter": 0,
+    "controlnet": 0,
+    "graph": "evidence/graphs/stones-02.json",
+    "inputs": {},
+    "output": "evidence/outputs/stones-02.png",
+    "original_png_sha256": "f9b4292dca5a7d6124a089adc67bd8a630b3a95a90376599db995430d25af956",
+    "public_png_sha256": "f9b4292dca5a7d6124a089adc67bd8a630b3a95a90376599db995430d25af956"
+  },
+  "stones-03": {
+    "collection": "stones-screen",
+    "seed": 806421,
+    "denoise": 1.0,
+    "lora": true,
+    "lora_strength": 1.85,
+    "ip_adapter": 0,
+    "controlnet": 0,
+    "graph": "evidence/graphs/stones-03.json",
+    "inputs": {},
+    "output": "evidence/outputs/stones-03.png",
+    "original_png_sha256": "6dd0cc7bb6ae2f093fd4df237d3fb3eaaeeca3d1b2afbb1cb1958c9760de2c83",
+    "public_png_sha256": "6dd0cc7bb6ae2f093fd4df237d3fb3eaaeeca3d1b2afbb1cb1958c9760de2c83"
+  },
+  "stones-04": {
+    "collection": "stones-screen",
+    "seed": 806421,
+    "denoise": 1.0,
+    "lora": false,
+    "lora_strength": 0,
+    "ip_adapter": 0.6,
+    "controlnet": 0.4,
+    "graph": "evidence/graphs/stones-04.json",
+    "inputs": {
+      "p3/ee31acd81bcbd76e.png": "evidence/plates/studies/stones-source.png"
+    },
+    "output": "evidence/outputs/stones-04.png",
+    "original_png_sha256": "0218c052cfa03f1bab657c0fcbeaa9b2b8adb59262381c53c6f99e38f7f752da",
+    "public_png_sha256": "0218c052cfa03f1bab657c0fcbeaa9b2b8adb59262381c53c6f99e38f7f752da"
+  },
+  "stones-05": {
+    "collection": "stones-screen",
+    "seed": 806422,
+    "denoise": 1.0,
+    "lora": false,
+    "lora_strength": 0,
+    "ip_adapter": 0,
+    "controlnet": 0,
+    "graph": "evidence/graphs/stones-05.json",
+    "inputs": {},
+    "output": "evidence/outputs/stones-05.png",
+    "original_png_sha256": "677c5933e0d54eeca29e2c923c827d4a1a0885c1c7c5726749b79d2600612ac4",
+    "public_png_sha256": "677c5933e0d54eeca29e2c923c827d4a1a0885c1c7c5726749b79d2600612ac4"
+  },
+  "stones-06": {
+    "collection": "stones-screen",
+    "seed": 806422,
+    "denoise": 1.0,
+    "lora": false,
+    "lora_strength": 0,
+    "ip_adapter": 0.6,
+    "controlnet": 0.4,
+    "graph": "evidence/graphs/stones-06.json",
+    "inputs": {
+      "p3/ee31acd81bcbd76e.png": "evidence/plates/studies/stones-source.png"
+    },
+    "output": "evidence/outputs/stones-06.png",
+    "original_png_sha256": "59c3ba01cfc1b780b35b8510acfdcb60306c836a38486400b5474dc4c9703334",
+    "public_png_sha256": "59c3ba01cfc1b780b35b8510acfdcb60306c836a38486400b5474dc4c9703334"
+  },
+  "stones-07": {
+    "collection": "stones-screen",
+    "seed": 806422,
+    "denoise": 1.0,
+    "lora": true,
+    "lora_strength": 1.85,
+    "ip_adapter": 0.6,
+    "controlnet": 0.4,
+    "graph": "evidence/graphs/stones-07.json",
+    "inputs": {
+      "p3/ee31acd81bcbd76e.png": "evidence/plates/studies/stones-source.png"
+    },
+    "output": "evidence/outputs/stones-07.png",
+    "original_png_sha256": "5a0d1b01c5478fa767382bac886cd59725c4045c24ba42febc620c526ce164b7",
+    "public_png_sha256": "5a0d1b01c5478fa767382bac886cd59725c4045c24ba42febc620c526ce164b7"
+  },
+  "stones-08": {
+    "collection": "stones-screen",
+    "seed": 806422,
+    "denoise": 1.0,
+    "lora": true,
+    "lora_strength": 1.85,
+    "ip_adapter": 0,
+    "controlnet": 0,
+    "graph": "evidence/graphs/stones-08.json",
+    "inputs": {},
+    "output": "evidence/outputs/stones-08.png",
+    "original_png_sha256": "c2ac06aecbf24006db8d78f11a42cf47b34da3aba6a590a2b806f90b13784045",
+    "public_png_sha256": "c2ac06aecbf24006db8d78f11a42cf47b34da3aba6a590a2b806f90b13784045"
+  },
+  "stones-09": {
+    "collection": "stones-screen",
+    "seed": 806423,
+    "denoise": 1.0,
+    "lora": false,
+    "lora_strength": 0,
+    "ip_adapter": 0.6,
+    "controlnet": 0.4,
+    "graph": "evidence/graphs/stones-09.json",
+    "inputs": {
+      "p3/ee31acd81bcbd76e.png": "evidence/plates/studies/stones-source.png"
+    },
+    "output": "evidence/plates/studies/stones-09.png",
+    "original_png_sha256": "532677c1524e6366168f095fea25865c5eb17f0e1eff6fdd6cf974f7fe8c0f01",
+    "public_png_sha256": "532677c1524e6366168f095fea25865c5eb17f0e1eff6fdd6cf974f7fe8c0f01"
+  },
+  "stones-10": {
+    "collection": "stones-screen",
+    "seed": 806423,
+    "denoise": 1.0,
+    "lora": true,
+    "lora_strength": 1.85,
+    "ip_adapter": 0,
+    "controlnet": 0,
+    "graph": "evidence/graphs/stones-10.json",
+    "inputs": {},
+    "output": "evidence/outputs/stones-10.png",
+    "original_png_sha256": "f81c6c99f42d3141aca354ccdae4c6fda68b3dc31947bf39b600e172a4abba37",
+    "public_png_sha256": "f81c6c99f42d3141aca354ccdae4c6fda68b3dc31947bf39b600e172a4abba37"
+  },
+  "stones-11": {
+    "collection": "stones-screen",
+    "seed": 806423,
+    "denoise": 1.0,
+    "lora": false,
+    "lora_strength": 0,
+    "ip_adapter": 0,
+    "controlnet": 0,
+    "graph": "evidence/graphs/stones-11.json",
+    "inputs": {},
+    "output": "evidence/outputs/stones-11.png",
+    "original_png_sha256": "c1dbcbf6d65352dbafff77a07ffc49260d27bbc8eb0e558ac8e233e794d89d3e",
+    "public_png_sha256": "c1dbcbf6d65352dbafff77a07ffc49260d27bbc8eb0e558ac8e233e794d89d3e"
+  },
+  "stones-12": {
+    "collection": "stones-screen",
+    "seed": 806423,
+    "denoise": 1.0,
+    "lora": true,
+    "lora_strength": 1.85,
+    "ip_adapter": 0.6,
+    "controlnet": 0.4,
+    "graph": "evidence/graphs/stones-12.json",
+    "inputs": {
+      "p3/ee31acd81bcbd76e.png": "evidence/plates/studies/stones-source.png"
+    },
+    "output": "evidence/plates/trials/stones-weight-high.png",
+    "original_png_sha256": "fd4a34989b152f49a2ec8b8e4c1f25fb5ea2e94814063a67ae5c4860ad08a596",
+    "public_png_sha256": "fd4a34989b152f49a2ec8b8e4c1f25fb5ea2e94814063a67ae5c4860ad08a596"
+  },
+  "stones-light-old-806423": {
+    "collection": "strength",
+    "seed": 806423,
+    "denoise": 1.0,
+    "lora": true,
+    "lora_strength": 0.65,
+    "ip_adapter": 0.6,
+    "controlnet": 0.4,
+    "graph": "evidence/graphs/stones-light-old-806423.json",
+    "inputs": {
+      "p3/ee31acd81bcbd76e.png": "evidence/plates/studies/stones-source.png"
+    },
+    "output": "evidence/plates/trials/stones-weight-low.png",
+    "original_png_sha256": "30716d2c1f704019a27a6a346e7cdac9d16a9e6d9e828ecdf41d9cea2b1103f9",
+    "public_png_sha256": "30716d2c1f704019a27a6a346e7cdac9d16a9e6d9e828ecdf41d9cea2b1103f9"
+  },
+  "stones-light-overlap-806423": {
+    "collection": "strength",
+    "seed": 806423,
+    "denoise": 1.0,
+    "lora": true,
+    "lora_strength": 0.65,
+    "ip_adapter": 0.6,
+    "controlnet": 0.4,
+    "graph": "evidence/graphs/stones-light-overlap-806423.json",
+    "inputs": {
+      "p3/ee31acd81bcbd76e.png": "evidence/plates/studies/stones-source.png"
+    },
+    "output": "evidence/outputs/stones-light-overlap-806423.png",
+    "original_png_sha256": "36871b107317fd32166edb49ce4349345a80b517e7f9e3ffabdd981b5a490d50",
+    "public_png_sha256": "36871b107317fd32166edb49ce4349345a80b517e7f9e3ffabdd981b5a490d50"
+  },
+  "stones-matched-standard-806421": {
+    "collection": "continuation",
+    "seed": 806421,
+    "denoise": 1.0,
+    "lora": true,
+    "lora_strength": 1.85,
+    "ip_adapter": 0.6,
+    "controlnet": 0.4,
+    "graph": "evidence/graphs/stones-matched-standard-806421.json",
+    "inputs": {
+      "p3/ee31acd81bcbd76e.png": "evidence/plates/studies/stones-source.png"
+    },
+    "output": "evidence/outputs/stones-matched-standard-806421.png",
+    "original_png_sha256": "156ce8ffc112404bd3ac6d40e5e798aacac1a4fa79ff548b41492ba93a5af085",
+    "public_png_sha256": "156ce8ffc112404bd3ac6d40e5e798aacac1a4fa79ff548b41492ba93a5af085"
+  },
+  "stones-matched-overlap-806421": {
+    "collection": "continuation",
+    "seed": 806421,
+    "denoise": 1.0,
+    "lora": true,
+    "lora_strength": 1.85,
+    "ip_adapter": 0.6,
+    "controlnet": 0.4,
+    "graph": "evidence/graphs/stones-matched-overlap-806421.json",
+    "inputs": {
+      "p3/ee31acd81bcbd76e.png": "evidence/plates/studies/stones-source.png"
+    },
+    "output": "evidence/outputs/stones-matched-overlap-806421.png",
+    "original_png_sha256": "dd076a21a71c5914dc442788a78cd2d0f6ced74587eebeb58f7acec1021d4040",
+    "public_png_sha256": "dd076a21a71c5914dc442788a78cd2d0f6ced74587eebeb58f7acec1021d4040"
+  },
+  "stones-matched-standard-806422": {
+    "collection": "continuation",
+    "seed": 806422,
+    "denoise": 1.0,
+    "lora": true,
+    "lora_strength": 1.85,
+    "ip_adapter": 0.6,
+    "controlnet": 0.4,
+    "graph": "evidence/graphs/stones-matched-standard-806422.json",
+    "inputs": {
+      "p3/ee31acd81bcbd76e.png": "evidence/plates/studies/stones-source.png"
+    },
+    "output": "evidence/outputs/stones-matched-standard-806422.png",
+    "original_png_sha256": "858d3697a3cb7c65c7d5de31cea8fdeb8d5048bd566a6b1ee2dbf808a2947f04",
+    "public_png_sha256": "858d3697a3cb7c65c7d5de31cea8fdeb8d5048bd566a6b1ee2dbf808a2947f04"
+  },
+  "stones-matched-overlap-806422": {
+    "collection": "continuation",
+    "seed": 806422,
+    "denoise": 1.0,
+    "lora": true,
+    "lora_strength": 1.85,
+    "ip_adapter": 0.6,
+    "controlnet": 0.4,
+    "graph": "evidence/graphs/stones-matched-overlap-806422.json",
+    "inputs": {
+      "p3/ee31acd81bcbd76e.png": "evidence/plates/studies/stones-source.png"
+    },
+    "output": "evidence/outputs/stones-matched-overlap-806422.png",
+    "original_png_sha256": "bf9171367682a7223269f74058c2c46d96bcdf85ded8761885ab413bda6335ed",
+    "public_png_sha256": "bf9171367682a7223269f74058c2c46d96bcdf85ded8761885ab413bda6335ed"
+  },
+  "stones-matched-standard-806423": {
+    "collection": "continuation",
+    "seed": 806423,
+    "denoise": 1.0,
+    "lora": true,
+    "lora_strength": 1.85,
+    "ip_adapter": 0.6,
+    "controlnet": 0.4,
+    "graph": "evidence/graphs/stones-matched-standard-806423.json",
+    "inputs": {
+      "p3/ee31acd81bcbd76e.png": "evidence/plates/studies/stones-source.png"
+    },
+    "output": "evidence/plates/trials/stones-uniform.png",
+    "original_png_sha256": "ef3a66bec65a1172ad53b8d767be1c99decafcbc48d473eae72c190f4c887b96",
+    "public_png_sha256": "ef3a66bec65a1172ad53b8d767be1c99decafcbc48d473eae72c190f4c887b96"
+  },
+  "stones-matched-overlap-806423": {
+    "collection": "continuation",
+    "seed": 806423,
+    "denoise": 1.0,
+    "lora": true,
+    "lora_strength": 1.85,
+    "ip_adapter": 0.6,
+    "controlnet": 0.4,
+    "graph": "evidence/graphs/stones-matched-overlap-806423.json",
+    "inputs": {
+      "p3/ee31acd81bcbd76e.png": "evidence/plates/studies/stones-source.png"
+    },
+    "output": "evidence/plates/trials/stones-overlap.png",
+    "original_png_sha256": "337636c5bfe81d8c492588abe17cdb8c3f91760e39b703ac6d329c81f4fd2eac",
+    "public_png_sha256": "337636c5bfe81d8c492588abe17cdb8c3f91760e39b703ac6d329c81f4fd2eac"
+  },
+  "stones-isolated-reference-806423": {
+    "collection": "isolated",
+    "seed": 806423,
+    "denoise": 1.0,
+    "lora": false,
+    "lora_strength": 0,
+    "ip_adapter": 0.6,
+    "controlnet": 0,
+    "graph": "evidence/graphs/stones-isolated-reference-806423.json",
+    "inputs": {
+      "p3/ee31acd81bcbd76e.png": "evidence/plates/studies/stones-source.png"
+    },
+    "output": "evidence/plates/studies/stones-ip.png",
+    "original_png_sha256": "1f7f666ea620d3e03bda1a8f43a384aefdf6ccc77a0fae07cea3daa0c67182b6",
+    "public_png_sha256": "1f7f666ea620d3e03bda1a8f43a384aefdf6ccc77a0fae07cea3daa0c67182b6"
+  },
+  "stones-isolated-edges-806423": {
+    "collection": "isolated",
+    "seed": 806423,
+    "denoise": 1.0,
+    "lora": false,
+    "lora_strength": 0,
+    "ip_adapter": 0,
+    "controlnet": 0.4,
+    "graph": "evidence/graphs/stones-isolated-edges-806423.json",
+    "inputs": {
+      "p3/ee31acd81bcbd76e.png": "evidence/plates/studies/stones-source.png"
+    },
+    "output": "evidence/plates/studies/stones-control.png",
+    "original_png_sha256": "3da4e2cd1fed2a047dca1a3ee059d954c42e70cf248aa16444c00e223ce1a8d7",
+    "public_png_sha256": "3da4e2cd1fed2a047dca1a3ee059d954c42e70cf248aa16444c00e223ce1a8d7"
+  },
+  "stones-guided-perceptual-806423": {
+    "collection": "restart-context",
+    "seed": 806423,
+    "denoise": 1.0,
+    "lora": true,
+    "lora_strength": 0.65,
+    "ip_adapter": 0.6,
+    "controlnet": 0.4,
+    "graph": "evidence/graphs/stones-guided-perceptual-806423.json",
+    "inputs": {
+      "p3/ee31acd81bcbd76e.png": "evidence/plates/studies/stones-source.png"
+    },
+    "output": "evidence/outputs/stones-guided-perceptual-806423.png",
+    "original_png_sha256": "6813d73492650e7433a6cf3d7c1408a77e98c532ab0d52ee91e6481f1bc3f3f1",
+    "public_png_sha256": "6813d73492650e7433a6cf3d7c1408a77e98c532ab0d52ee91e6481f1bc3f3f1"
+  },
+  "stones-guided-balanced-806423": {
+    "collection": "restart-context",
+    "seed": 806423,
+    "denoise": 1.0,
+    "lora": true,
+    "lora_strength": 0.65,
+    "ip_adapter": 0.6,
+    "controlnet": 0.4,
+    "graph": "evidence/graphs/stones-guided-balanced-806423.json",
+    "inputs": {
+      "p3/ee31acd81bcbd76e.png": "evidence/plates/studies/stones-source.png"
+    },
+    "output": "evidence/outputs/stones-guided-balanced-806423.png",
+    "original_png_sha256": "c8cb8418cf8ede1e450edb9d2ac69a0bcf7c7bd5cc612d39779bfc7e88cfda66",
+    "public_png_sha256": "c8cb8418cf8ede1e450edb9d2ac69a0bcf7c7bd5cc612d39779bfc7e88cfda66"
+  },
+  "stones-free-parent-806421": {
+    "collection": "restart-context",
+    "seed": 806421,
+    "denoise": 1.0,
+    "lora": true,
+    "lora_strength": 1.0,
+    "ip_adapter": 0,
+    "controlnet": 0,
+    "graph": "evidence/graphs/stones-free-parent-806421.json",
+    "inputs": {},
+    "output": "evidence/outputs/stones-free-parent-806421.png",
+    "original_png_sha256": "56e96db8f1f9a7121f3c4da8459e2cbfd1219cc0432c83ae541a50658851b109",
+    "public_png_sha256": "56e96db8f1f9a7121f3c4da8459e2cbfd1219cc0432c83ae541a50658851b109"
+  },
+  "stones-free-balanced-806421": {
+    "collection": "restart-context",
+    "seed": 806421,
+    "denoise": 1.0,
+    "lora": true,
+    "lora_strength": 1.0,
+    "ip_adapter": 0,
+    "controlnet": 0,
+    "graph": "evidence/graphs/stones-free-balanced-806421.json",
+    "inputs": {},
+    "output": "evidence/outputs/stones-free-balanced-806421.png",
+    "original_png_sha256": "a63678154346bf0e2bb9d7f3877356adf9d6882eaf0b64dd830510d22783a9d2",
+    "public_png_sha256": "a63678154346bf0e2bb9d7f3877356adf9d6882eaf0b64dd830510d22783a9d2"
+  },
+  "stones-free-perceptual-806421": {
+    "collection": "restart-context",
+    "seed": 806421,
+    "denoise": 1.0,
+    "lora": true,
+    "lora_strength": 1.0,
+    "ip_adapter": 0,
+    "controlnet": 0,
+    "graph": "evidence/graphs/stones-free-perceptual-806421.json",
+    "inputs": {},
+    "output": "evidence/outputs/stones-free-perceptual-806421.png",
+    "original_png_sha256": "74f50693b7880f33191db55aea1c00723b2b2cb54ee83320322962d858d23ce1",
+    "public_png_sha256": "74f50693b7880f33191db55aea1c00723b2b2cb54ee83320322962d858d23ce1"
+  },
+  "stones-free-parent-806422": {
+    "collection": "restart-context",
+    "seed": 806422,
+    "denoise": 1.0,
+    "lora": true,
+    "lora_strength": 1.0,
+    "ip_adapter": 0,
+    "controlnet": 0,
+    "graph": "evidence/graphs/stones-free-parent-806422.json",
+    "inputs": {},
+    "output": "evidence/outputs/stones-free-parent-806422.png",
+    "original_png_sha256": "ee897c102b0915370e65c7b93a4c2f44fbb2d3b4265946037f5c81e9e4999ff8",
+    "public_png_sha256": "ee897c102b0915370e65c7b93a4c2f44fbb2d3b4265946037f5c81e9e4999ff8"
+  },
+  "stones-free-balanced-806422": {
+    "collection": "restart-context",
+    "seed": 806422,
+    "denoise": 1.0,
+    "lora": true,
+    "lora_strength": 1.0,
+    "ip_adapter": 0,
+    "controlnet": 0,
+    "graph": "evidence/graphs/stones-free-balanced-806422.json",
+    "inputs": {},
+    "output": "evidence/outputs/stones-free-balanced-806422.png",
+    "original_png_sha256": "662cd53c658b148603b70612f7fb955ed33c319667da74a5d3e07de791648d94",
+    "public_png_sha256": "662cd53c658b148603b70612f7fb955ed33c319667da74a5d3e07de791648d94"
+  },
+  "stones-free-perceptual-806422": {
+    "collection": "restart-context",
+    "seed": 806422,
+    "denoise": 1.0,
+    "lora": true,
+    "lora_strength": 1.0,
+    "ip_adapter": 0,
+    "controlnet": 0,
+    "graph": "evidence/graphs/stones-free-perceptual-806422.json",
+    "inputs": {},
+    "output": "evidence/outputs/stones-free-perceptual-806422.png",
+    "original_png_sha256": "a2fbab58ebe4f94213c0305188c1c129871db690fba6809be087e27f9ece094a",
+    "public_png_sha256": "a2fbab58ebe4f94213c0305188c1c129871db690fba6809be087e27f9ece094a"
+  },
+  "stones-free-parent-806423": {
+    "collection": "restart-context",
+    "seed": 806423,
+    "denoise": 1.0,
+    "lora": true,
+    "lora_strength": 1.0,
+    "ip_adapter": 0,
+    "controlnet": 0,
+    "graph": "evidence/graphs/stones-free-parent-806423.json",
+    "inputs": {},
+    "output": "evidence/outputs/stones-free-parent-806423.png",
+    "original_png_sha256": "f9ca9997c9973aca3bff628fb7cce078ac968994cf4667959883369fd5f631ac",
+    "public_png_sha256": "f9ca9997c9973aca3bff628fb7cce078ac968994cf4667959883369fd5f631ac"
+  },
+  "stones-free-balanced-806423": {
+    "collection": "restart-context",
+    "seed": 806423,
+    "denoise": 1.0,
+    "lora": true,
+    "lora_strength": 1.0,
+    "ip_adapter": 0,
+    "controlnet": 0,
+    "graph": "evidence/graphs/stones-free-balanced-806423.json",
+    "inputs": {},
+    "output": "evidence/outputs/stones-free-balanced-806423.png",
+    "original_png_sha256": "95f036707356606c1421b561301434e6e29f1c4a7a6461e95bb0616948becb8f",
+    "public_png_sha256": "95f036707356606c1421b561301434e6e29f1c4a7a6461e95bb0616948becb8f"
+  },
+  "stones-free-perceptual-806423": {
+    "collection": "restart-context",
+    "seed": 806423,
+    "denoise": 1.0,
+    "lora": true,
+    "lora_strength": 1.0,
+    "ip_adapter": 0,
+    "controlnet": 0,
+    "graph": "evidence/graphs/stones-free-perceptual-806423.json",
+    "inputs": {},
+    "output": "evidence/outputs/stones-free-perceptual-806423.png",
+    "original_png_sha256": "c45fee9d44a5ffe4f4b620a8e5b1764da682e781ab345311372cdc9057cdb616",
+    "public_png_sha256": "c45fee9d44a5ffe4f4b620a8e5b1764da682e781ab345311372cdc9057cdb616"
+  },
+  "fish-v3": {
+    "collection": "water",
+    "seed": 112916,
+    "denoise": 1.0,
+    "lora": false,
+    "lora_strength": 0,
+    "ip_adapter": 0.55,
+    "controlnet": 0.5,
+    "graph": "evidence/graphs/fish-v3.json",
+    "inputs": {
+      "p3/99bd2df858fadb8e.png": "evidence/inputs/99bd2df858fadb8e.png",
+      "p3/793485e9f8528303.png": "evidence/inputs/793485e9f8528303.png"
+    },
+    "output": "evidence/plates/studies/fish-v3.png",
+    "original_png_sha256": "1138d55064b7e67680dc21ee40dafc249b02fb89e1a71aeb4590539763cb3e23",
+    "public_png_sha256": "1138d55064b7e67680dc21ee40dafc249b02fb89e1a71aeb4590539763cb3e23"
+  },
+  "fish-v4": {
+    "collection": "water",
+    "seed": 112916,
+    "denoise": 1.0,
+    "lora": false,
+    "lora_strength": 0,
+    "ip_adapter": 0.55,
+    "controlnet": 0.5,
+    "graph": "evidence/graphs/fish-v4.json",
+    "inputs": {
+      "p3/99bd2df858fadb8e.png": "evidence/inputs/99bd2df858fadb8e.png",
+      "p3/793485e9f8528303.png": "evidence/inputs/793485e9f8528303.png"
+    },
+    "output": "evidence/plates/studies/fish-v4.png",
+    "original_png_sha256": "03652310a745fb1aab0d2b4c70d20aedf60aba791f280cef7bdda4620a06839d",
+    "public_png_sha256": "03652310a745fb1aab0d2b4c70d20aedf60aba791f280cef7bdda4620a06839d"
+  },
+  "lotus-flat": {
+    "collection": "lightness",
+    "seed": 461204,
+    "denoise": 1.0,
+    "lora": false,
+    "lora_strength": 0,
+    "ip_adapter": 0.8,
+    "controlnet": 0.5,
+    "graph": "evidence/graphs/lotus-flat.json",
+    "inputs": {
+      "p3/438f3022e77576dc.png": "evidence/inputs/438f3022e77576dc.png",
+      "p3/54dbd8abf6446b01.png": "evidence/inputs/54dbd8abf6446b01.png"
+    },
+    "output": "evidence/plates/reading/lotus-before.png",
+    "original_png_sha256": "392f4c0ade2a86ac84d51ca1709a1c547c60422da0f8e63927c6b0631a9653f6",
+    "public_png_sha256": "392f4c0ade2a86ac84d51ca1709a1c547c60422da0f8e63927c6b0631a9653f6"
+  },
+  "lotus-calibrated": {
+    "collection": "lightness",
+    "seed": 461204,
+    "denoise": 1.0,
+    "lora": false,
+    "lora_strength": 0,
+    "ip_adapter": 0.8,
+    "controlnet": 0.5,
+    "graph": "evidence/graphs/lotus-calibrated.json",
+    "inputs": {
+      "p3/17e63f2d73400064.png": "evidence/inputs/17e63f2d73400064.png",
+      "p3/54dbd8abf6446b01.png": "evidence/inputs/54dbd8abf6446b01.png"
+    },
+    "output": "evidence/plates/reading/lotus-after.png",
+    "original_png_sha256": "c1669f428f5989f1aba64f8ea2f261d4c29f117e071ae2ed9afa05029be9b6db",
+    "public_png_sha256": "c1669f428f5989f1aba64f8ea2f261d4c29f117e071ae2ed9afa05029be9b6db"
+  },
+  "blocks_base": {
+    "collection": "pilot",
+    "seed": 806412,
+    "denoise": 1.0,
+    "lora": false,
+    "lora_strength": 0,
+    "ip_adapter": 0,
+    "controlnet": 0,
+    "graph": "evidence/graphs/blocks_base.json",
+    "inputs": {},
+    "output": "evidence/outputs/blocks_base.png",
+    "original_png_sha256": "1fa4d33af4e9e1335b9d3ae1451d31875a42d89f61bfc61a44850fc6dfe844d2",
+    "public_png_sha256": "a8e674b559bd04e3954f8f5ad4e7ff4489c2afef880aa0922bb034c2da14542e"
+  },
+  "blocks_step040": {
+    "collection": "pilot",
+    "seed": 806412,
+    "denoise": 1.0,
+    "lora": true,
+    "lora_strength": 0.8,
+    "ip_adapter": 0,
+    "controlnet": 0,
+    "graph": "evidence/graphs/blocks_step040.json",
+    "inputs": {},
+    "output": "evidence/outputs/blocks_step040.png",
+    "original_png_sha256": "305120b4ffa41d0f65ce3ba50018f06604727dc79952faf8beef25e5c5c1a0a6",
+    "public_png_sha256": "56694560afda5384138dff10c8f150ee3bec4abc00d124b87643e449fb1b6c3d"
+  },
+  "blocks_step080": {
+    "collection": "pilot",
+    "seed": 806412,
+    "denoise": 1.0,
+    "lora": true,
+    "lora_strength": 0.8,
+    "ip_adapter": 0,
+    "controlnet": 0,
+    "graph": "evidence/graphs/blocks_step080.json",
+    "inputs": {},
+    "output": "evidence/outputs/blocks_step080.png",
+    "original_png_sha256": "d93098f2b2038863ee031a069abf53c3963c2381c1117b4a8a9eecb19b0d2ecf",
+    "public_png_sha256": "70f60810a06b925a2bdc870f1fcc62a1df8bee28fd1029aa7d1541c15da89361"
+  },
+  "blocks_step120": {
+    "collection": "pilot",
+    "seed": 806412,
+    "denoise": 1.0,
+    "lora": true,
+    "lora_strength": 0.8,
+    "ip_adapter": 0,
+    "controlnet": 0,
+    "graph": "evidence/graphs/blocks_step120.json",
+    "inputs": {},
+    "output": "evidence/outputs/blocks_step120.png",
+    "original_png_sha256": "c8b88e468d8f70a69482b8c7d8cb4df534fb464afd335b04681f218cbe46daee",
+    "public_png_sha256": "49ee37e4d09eef7e67ef0362ca4a9238d109e06548b04803b58f46e757663aed"
+  },
+  "fruit_base": {
+    "collection": "pilot",
+    "seed": 806412,
+    "denoise": 1.0,
+    "lora": false,
+    "lora_strength": 0,
+    "ip_adapter": 0,
+    "controlnet": 0,
+    "graph": "evidence/graphs/fruit_base.json",
+    "inputs": {},
+    "output": "evidence/outputs/fruit_base.png",
+    "original_png_sha256": "3c51a5f2b383e88224dbea23ce2d78fbf442e116379abf9a826621d8f27c4c10",
+    "public_png_sha256": "3e4917a7bdb724ac25fa909d4d06fa341e99a72e3efcf7babcf0112a61e06423"
+  },
+  "fruit_step040": {
+    "collection": "pilot",
+    "seed": 806412,
+    "denoise": 1.0,
+    "lora": true,
+    "lora_strength": 0.8,
+    "ip_adapter": 0,
+    "controlnet": 0,
+    "graph": "evidence/graphs/fruit_step040.json",
+    "inputs": {},
+    "output": "evidence/outputs/fruit_step040.png",
+    "original_png_sha256": "227051ffd26fce87b4f9bc024c3b4c374648ebdf2e5ed42bb02e92b690e30468",
+    "public_png_sha256": "51eb64bfdc889540c4fbcee91a55e2f2603a9b0d254d51978136bfa47aded778"
+  },
+  "fruit_step080": {
+    "collection": "pilot",
+    "seed": 806412,
+    "denoise": 1.0,
+    "lora": true,
+    "lora_strength": 0.8,
+    "ip_adapter": 0,
+    "controlnet": 0,
+    "graph": "evidence/graphs/fruit_step080.json",
+    "inputs": {},
+    "output": "evidence/outputs/fruit_step080.png",
+    "original_png_sha256": "0b2c13a378e92b3556ee24afa80f86afe4a1d4c5b5aecc1ce7cf6905e736fbe1",
+    "public_png_sha256": "e84a9c8be7cbf9df97c4e2d45035f197f51c1406d03f7675d247dcc42d58151b"
+  },
+  "fruit_step120": {
+    "collection": "pilot",
+    "seed": 806412,
+    "denoise": 1.0,
+    "lora": true,
+    "lora_strength": 0.8,
+    "ip_adapter": 0,
+    "controlnet": 0,
+    "graph": "evidence/graphs/fruit_step120.json",
+    "inputs": {},
+    "output": "evidence/outputs/fruit_step120.png",
+    "original_png_sha256": "aaade83b553449bb3d2738c92f5e6d0355004d079a207e865efe89835ee85458",
+    "public_png_sha256": "c04a628908b93974f661791557e9dd7beb8107a90eb91802078445d2e9762238"
+  },
+  "bowl-020": {
+    "collection": "vessel",
+    "seed": 112916,
+    "denoise": 1.0,
+    "lora": true,
+    "lora_strength": 0.6,
+    "ip_adapter": 0.2,
+    "controlnet": 0.65,
+    "graph": "evidence/graphs/bowl-020.json",
+    "inputs": {
+      "p3/a7060bf5933c78ee.png": "evidence/inputs/a7060bf5933c78ee.png",
+      "p3/b2c1680643242568.png": "evidence/inputs/b2c1680643242568.png"
+    },
+    "output": "evidence/outputs/bowl-020.png",
+    "original_png_sha256": "a2f14b395612488d548cca51a9a5511cae1769d39c50b2e574c432e9f318ac59",
+    "public_png_sha256": "8914100682a43e42dc71a9eacfcf5bc19d2dcc971bf8b9aeac1be6aebd4ae373"
+  },
+  "bowl-035": {
+    "collection": "vessel",
+    "seed": 112916,
+    "denoise": 1.0,
+    "lora": true,
+    "lora_strength": 0.6,
+    "ip_adapter": 0.35,
+    "controlnet": 0.65,
+    "graph": "evidence/graphs/bowl-035.json",
+    "inputs": {
+      "p3/a7060bf5933c78ee.png": "evidence/inputs/a7060bf5933c78ee.png",
+      "p3/b2c1680643242568.png": "evidence/inputs/b2c1680643242568.png"
+    },
+    "output": "evidence/outputs/bowl-035.png",
+    "original_png_sha256": "2fc84a8baa68146f8abdad71c2bc03dfaa9991c82adbb3a342b6766558da5d12",
+    "public_png_sha256": "538f16f456db88bec5faa9a85d0385575377556c705cb3afe24ea9c26232837d"
+  }
+}

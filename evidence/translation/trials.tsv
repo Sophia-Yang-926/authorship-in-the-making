@@ -1,0 +1,14 @@
+id	work	protocol	cohort	output	sha256
+10	Fruit and Curves	0.33	separate retry	evidence/translation/10.jpg	2b61c6b1227d23157cdabc3e7969f206084c2ebf78a9c5ad37f8d250ef4b1c53
+05	White Blossoms	0.33	eight paintings	evidence/translation/05.jpg	956a3dbd94d9ff4ffd83433785f4198d084aa82443ccd6dbfc6404f416765ca7
+06	Swan	0.33	eight paintings	evidence/translation/06.jpg	da58b570fb11f64eb006854bee46c8928239ef7695113985d52ce164e32bcd73
+07	Colored Stones	0.33	eight paintings	evidence/translation/07.jpg	3f7bd641a7f8161f02f95362b70a47550adce58efdd59867b7ad994d0c198fcd
+01	Fish	0.33	eight paintings	evidence/translation/01.jpg	fd7250de64cf15af45c8cd40b98f530af2727d609ea1378f6d8f4315e3212d62
+02	Pear Blossoms	0.33	eight paintings	evidence/translation/02.jpg	e013ffce75d34d0a281875bb51be23afb9a2e7c15aa0b27213b864953a100f11
+04	Lotus Leaves	0.33	eight paintings	evidence/translation/04.jpg	d88df40854b94b2f37c093fdbc221c03cc6074de315c5435b41ecc2dff1d520f
+08	Red and Orange Lilies	0.33	eight paintings	evidence/translation/08.jpg	b41b9789e070d0fd567ca44b836e8b7a6348594aafc0751f7ce97e29211ca291
+09	Peonies	0.33	eight paintings	evidence/translation/09.jpg	f8efc44f60d712ea50d0501d449c4d8ade67763d2fa06f4b5df7be06ccde9ffb
+06	Swan	line-test	focused retest	text only	not applicable
+07	Colored Stones	line-test	focused retest	evidence/translation/07b.jpg	c4543833abc2d64ea17315cd8fe6c0c19b2c294fc0a20fe2635a924703fc6dd8
+08	Red and Orange Lilies	line-test	focused retest	evidence/translation/08b.jpg	8d89f4c25c215d23919e0518ac7c42100c8195e9ee427747b72b465bac3e8936
+06	Swan	line-test	focused retest	evidence/translation/06b.jpg	bcd534283394f79a5643c3b95becc65100df07fe07e54bc1461b3eba5f94a61f

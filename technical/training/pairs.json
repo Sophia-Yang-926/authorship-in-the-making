@@ -1,0 +1,324 @@
+[
+  {
+    "trainer": "technical/training/continuation.py",
+    "examples": "technical/training/continuation-examples.json",
+    "initialization": {
+      "sha256": "5398d9c5f835e15810f97516cfdf69b02005304b6cf9e9bdff7cc853d9b0720f",
+      "tensors": 256,
+      "completed_before": 1300,
+      "optimizer": "fresh AdamW"
+    },
+    "settings": {
+      "arm": "standard",
+      "steps": 48,
+      "rank": 4,
+      "alpha": 4,
+      "lr": 0.00012,
+      "seed": 806431,
+      "max_edge": 384,
+      "gradient_accumulation_steps": 1,
+      "max_grad_norm": 1.0,
+      "device": "cpu",
+      "manifest_sha256": "c307c7cd1eefc272fee5e79ffd3a6cdea5bcf1d8040152b62d83ea758cbea821",
+      "batch_size": 1,
+      "training_images": 12,
+      "excluded_images": 2,
+      "dtype": "float32",
+      "optimizer": "AdamW",
+      "weight_decay": 0.01,
+      "trainer_sha256": "2907f4bc762586d09697eb0b08fe77bf6b2905cc6268946084e53ce55829a780",
+      "train_artwork_ids": [
+        "P3-ORIG-04",
+        "P3-ORIG-05",
+        "P3-ORIG-06",
+        "P3-ORIG-08",
+        "P3-ORIG-10"
+      ],
+      "excluded_artwork_ids": [
+        "P3-ORIG-03",
+        "P3-ORIG-07"
+      ],
+      "lora_target_modules": [
+        "to_q",
+        "to_k",
+        "to_v",
+        "to_out.0"
+      ],
+      "versions": {
+        "torch": "2.15.0",
+        "diffusers": "0.43.0",
+        "peft": "0.21.2",
+        "transformers": "5.22.2",
+        "safetensors": "0.8.0"
+      }
+    },
+    "result": {
+      "optimizer_updates": 48,
+      "trainable_parameter_count": 797184,
+      "frozen_parameter_count": 859520964,
+      "base_parameters_unchanged": true,
+      "base_parameters_sha256_before": "9f8c03c2cc1c34ab5fc6caec26e4a6e8c036382bcd337d220987b626b0ecd099",
+      "base_parameters_sha256_after": "9f8c03c2cc1c34ab5fc6caec26e4a6e8c036382bcd337d220987b626b0ecd099",
+      "delta_l2_from_initial": 0.7988673583947303,
+      "changed_parameter_tensors": 256,
+      "checkpoints": [
+        {
+          "optimizer_updates": 24,
+          "adapter_sha256": "753f2c79a9a49ad014613570974be8e4a7e7f1157385272fe4c5f70d533c04a7",
+          "delta_l2_from_initial": 0.5878686759061432,
+          "changed_parameter_tensors": 256
+        },
+        {
+          "optimizer_updates": 48,
+          "adapter_sha256": "ed5c7b92711f08c2af01a78618b91dc90f349fc6d26bfb32697eef0ec3c18325",
+          "delta_l2_from_initial": 0.7988673583947303,
+          "changed_parameter_tensors": 256
+        }
+      ]
+    }
+  },
+  {
+    "trainer": "technical/training/continuation.py",
+    "examples": "technical/training/continuation-examples.json",
+    "initialization": {
+      "sha256": "5398d9c5f835e15810f97516cfdf69b02005304b6cf9e9bdff7cc853d9b0720f",
+      "tensors": 256,
+      "completed_before": 1300,
+      "optimizer": "fresh AdamW"
+    },
+    "settings": {
+      "arm": "overlap",
+      "steps": 48,
+      "rank": 4,
+      "alpha": 4,
+      "lr": 0.00012,
+      "seed": 806431,
+      "max_edge": 384,
+      "gradient_accumulation_steps": 1,
+      "max_grad_norm": 1.0,
+      "device": "cpu",
+      "manifest_sha256": "c307c7cd1eefc272fee5e79ffd3a6cdea5bcf1d8040152b62d83ea758cbea821",
+      "batch_size": 1,
+      "training_images": 12,
+      "excluded_images": 2,
+      "dtype": "float32",
+      "optimizer": "AdamW",
+      "weight_decay": 0.01,
+      "trainer_sha256": "2907f4bc762586d09697eb0b08fe77bf6b2905cc6268946084e53ce55829a780",
+      "train_artwork_ids": [
+        "P3-ORIG-04",
+        "P3-ORIG-05",
+        "P3-ORIG-06",
+        "P3-ORIG-08",
+        "P3-ORIG-10"
+      ],
+      "excluded_artwork_ids": [
+        "P3-ORIG-03",
+        "P3-ORIG-07"
+      ],
+      "lora_target_modules": [
+        "to_q",
+        "to_k",
+        "to_v",
+        "to_out.0"
+      ],
+      "versions": {
+        "torch": "2.15.0",
+        "diffusers": "0.43.0",
+        "peft": "0.21.2",
+        "transformers": "5.22.2",
+        "safetensors": "0.8.0"
+      }
+    },
+    "result": {
+      "optimizer_updates": 48,
+      "trainable_parameter_count": 797184,
+      "frozen_parameter_count": 859520964,
+      "base_parameters_unchanged": true,
+      "base_parameters_sha256_before": "9f8c03c2cc1c34ab5fc6caec26e4a6e8c036382bcd337d220987b626b0ecd099",
+      "base_parameters_sha256_after": "9f8c03c2cc1c34ab5fc6caec26e4a6e8c036382bcd337d220987b626b0ecd099",
+      "delta_l2_from_initial": 0.7898263661822337,
+      "changed_parameter_tensors": 256,
+      "checkpoints": [
+        {
+          "optimizer_updates": 24,
+          "adapter_sha256": "a3202a0681f58595835f7f8b348f30dbf27fb4edc68472ff687fb9d4f975b090",
+          "delta_l2_from_initial": 0.5865785669721947,
+          "changed_parameter_tensors": 256
+        },
+        {
+          "optimizer_updates": 48,
+          "adapter_sha256": "6f8757315b2e5a74a124cbc3accaa875d04c1ddeebd8e25f76e137712910d125",
+          "delta_l2_from_initial": 0.7898263661822337,
+          "changed_parameter_tensors": 256
+        }
+      ]
+    }
+  },
+  {
+    "trainer": "technical/training/fresh.py",
+    "examples": "technical/training/fresh-examples.json",
+    "initialization": {
+      "parent": null,
+      "completed_before": 0,
+      "zero_B_tensors": 128,
+      "adapter_type": "fresh SD1.5 LoRA",
+      "optimizer": "fresh AdamW"
+    },
+    "settings": {
+      "arm": "balanced",
+      "steps": 112,
+      "rank": 4,
+      "alpha": 4,
+      "lr": 0.0001,
+      "seed": 806441,
+      "max_edge": 512,
+      "gradient_accumulation_steps": 1,
+      "max_grad_norm": 1.0,
+      "device": "cpu",
+      "gamma": 5.0,
+      "manifest_sha256": "c9ea084111665b073553c9505469508af209a98a3775ec4ec94e8b42be9dc69e",
+      "batch_size": 1,
+      "training_images": 14,
+      "excluded_images": 3,
+      "dtype": "float32",
+      "optimizer": "AdamW",
+      "weight_decay": 0.01,
+      "trainer_sha256": "7deb1d77d16f06cc959396bf0c6d7fd3d056ac275e11dc978d99d8c1e2f8527c",
+      "train_artwork_ids": [
+        "P3-ORIG-01",
+        "P3-ORIG-02",
+        "P3-ORIG-04",
+        "P3-ORIG-05",
+        "P3-ORIG-06",
+        "P3-ORIG-08",
+        "P3-ORIG-09"
+      ],
+      "excluded_artwork_ids": [
+        "P3-ORIG-03",
+        "P3-ORIG-07",
+        "P3-ORIG-10"
+      ],
+      "lora_target_modules": [
+        "to_q",
+        "to_k",
+        "to_v",
+        "to_out.0"
+      ],
+      "versions": {
+        "torch": "2.15.0",
+        "diffusers": "0.43.0",
+        "peft": "0.21.2",
+        "transformers": "5.22.2",
+        "safetensors": "0.8.0"
+      }
+    },
+    "result": {
+      "optimizer_updates": 112,
+      "trainable_parameter_count": 797184,
+      "frozen_parameter_count": 859520964,
+      "base_parameters_unchanged": true,
+      "base_parameters_sha256_before": "9f8c03c2cc1c34ab5fc6caec26e4a6e8c036382bcd337d220987b626b0ecd099",
+      "base_parameters_sha256_after": "9f8c03c2cc1c34ab5fc6caec26e4a6e8c036382bcd337d220987b626b0ecd099",
+      "delta_l2_from_initial": 1.234126465854481,
+      "changed_parameter_tensors": 256,
+      "checkpoints": [
+        {
+          "optimizer_updates": 56,
+          "adapter_sha256": "30043b46c27c4004a80d4b52d9e36ed98a43a831ddfe0d06964a33c3c9fc670a",
+          "delta_l2_from_initial": 0.8060606904933582,
+          "changed_parameter_tensors": 256
+        },
+        {
+          "optimizer_updates": 112,
+          "adapter_sha256": "d3a998fb4e02d59550fbac6eb1c776e87c1c7e6654c8e325365c9ca30f569057",
+          "delta_l2_from_initial": 1.234126465854481,
+          "changed_parameter_tensors": 256
+        }
+      ]
+    }
+  },
+  {
+    "trainer": "technical/training/fresh.py",
+    "examples": "technical/training/fresh-examples.json",
+    "initialization": {
+      "parent": null,
+      "completed_before": 0,
+      "zero_B_tensors": 128,
+      "adapter_type": "fresh SD1.5 LoRA",
+      "optimizer": "fresh AdamW"
+    },
+    "settings": {
+      "arm": "perceptual",
+      "steps": 112,
+      "rank": 4,
+      "alpha": 4,
+      "lr": 0.0001,
+      "seed": 806441,
+      "max_edge": 512,
+      "gradient_accumulation_steps": 1,
+      "max_grad_norm": 1.0,
+      "device": "cpu",
+      "gamma": 5.0,
+      "manifest_sha256": "c9ea084111665b073553c9505469508af209a98a3775ec4ec94e8b42be9dc69e",
+      "batch_size": 1,
+      "training_images": 14,
+      "excluded_images": 3,
+      "dtype": "float32",
+      "optimizer": "AdamW",
+      "weight_decay": 0.01,
+      "trainer_sha256": "7deb1d77d16f06cc959396bf0c6d7fd3d056ac275e11dc978d99d8c1e2f8527c",
+      "train_artwork_ids": [
+        "P3-ORIG-01",
+        "P3-ORIG-02",
+        "P3-ORIG-04",
+        "P3-ORIG-05",
+        "P3-ORIG-06",
+        "P3-ORIG-08",
+        "P3-ORIG-09"
+      ],
+      "excluded_artwork_ids": [
+        "P3-ORIG-03",
+        "P3-ORIG-07",
+        "P3-ORIG-10"
+      ],
+      "lora_target_modules": [
+        "to_q",
+        "to_k",
+        "to_v",
+        "to_out.0"
+      ],
+      "versions": {
+        "torch": "2.15.0",
+        "diffusers": "0.43.0",
+        "peft": "0.21.2",
+        "transformers": "5.22.2",
+        "safetensors": "0.8.0"
+      }
+    },
+    "result": {
+      "optimizer_updates": 112,
+      "trainable_parameter_count": 797184,
+      "frozen_parameter_count": 859520964,
+      "base_parameters_unchanged": true,
+      "base_parameters_sha256_before": "9f8c03c2cc1c34ab5fc6caec26e4a6e8c036382bcd337d220987b626b0ecd099",
+      "base_parameters_sha256_after": "9f8c03c2cc1c34ab5fc6caec26e4a6e8c036382bcd337d220987b626b0ecd099",
+      "delta_l2_from_initial": 1.262567395134257,
+      "changed_parameter_tensors": 256,
+      "checkpoints": [
+        {
+          "optimizer_updates": 56,
+          "adapter_sha256": "4b50952c3aaa44e76c4841819667f9b93389e25979d3fd5d1baaebbfd442a4bc",
+          "delta_l2_from_initial": 0.7977220326752908,
+          "changed_parameter_tensors": 256
+        },
+        {
+          "optimizer_updates": 112,
+          "adapter_sha256": "c427a55ba6812f6d0990c6a00bb7d876994cf1ac837911f550605a5296c07736",
+          "delta_l2_from_initial": 1.262567395134257,
+          "changed_parameter_tensors": 256
+        }
+      ]
+    }
+  }
+]

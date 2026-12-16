@@ -1,0 +1,13 @@
+position	seed	lora_strength	reference	guide	response	output	graph
+01	806421	1.85	0.6	0.4	no formal rating	evidence/outputs/stones-01.png	evidence/graphs/stones-01.json
+02	806421	0	0	0	no formal rating	evidence/outputs/stones-02.png	evidence/graphs/stones-02.json
+03	806421	1.85	0	0	no formal rating	evidence/outputs/stones-03.png	evidence/graphs/stones-03.json
+04	806421	0	0.6	0.4	no formal rating	evidence/outputs/stones-04.png	evidence/graphs/stones-04.json
+05	806422	0	0	0	no formal rating	evidence/outputs/stones-05.png	evidence/graphs/stones-05.json
+06	806422	0	0.6	0.4	no formal rating	evidence/outputs/stones-06.png	evidence/graphs/stones-06.json
+07	806422	1.85	0.6	0.4	no formal rating	evidence/outputs/stones-07.png	evidence/graphs/stones-07.json
+08	806422	1.85	0	0	no formal rating	evidence/outputs/stones-08.png	evidence/graphs/stones-08.json
+09	806423	0	0.6	0.4	singled out for comparison	evidence/plates/studies/stones-09.png	evidence/graphs/stones-09.json
+10	806423	1.85	0	0	no formal rating	evidence/outputs/stones-10.png	evidence/graphs/stones-10.json
+11	806423	0	0	0	no formal rating	evidence/outputs/stones-11.png	evidence/graphs/stones-11.json
+12	806423	1.85	0.6	0.4	no formal rating	evidence/plates/trials/stones-weight-high.png	evidence/graphs/stones-12.json

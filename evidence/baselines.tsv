@@ -1,0 +1,11 @@
+run	work	direction	seed	reference	output	graph
+01H1A	Fish	H	112916	0.6	evidence/outputs/01H1A.png	evidence/graphs/01H1A.json
+01H2A	Fish	H	112916	0.6	evidence/outputs/01H2A.png	evidence/graphs/01H2A.json
+04H1S	Lotus Leaves	H	461204	0.6	evidence/outputs/04H1S.png	evidence/graphs/04H1S.json
+04H2S	Lotus Leaves	H	461204	0.6	evidence/outputs/04H2S.png	evidence/graphs/04H2S.json
+04V1S	Lotus Leaves	V	461204	0.6	evidence/outputs/04V1S.png	evidence/graphs/04V1S.json
+04V2S	Lotus Leaves	V	461204	0.6	evidence/outputs/04V2S.png	evidence/graphs/04V2S.json
+07H1S	Colored Stones	H	806423	0.6	evidence/outputs/07H1S.png	evidence/graphs/07H1S.json
+07H2S	Colored Stones	H	806423	0.6	evidence/outputs/07H2S.png	evidence/graphs/07H2S.json
+07V1S	Colored Stones	V	806423	0.6	evidence/outputs/07V1S.png	evidence/graphs/07V1S.json
+07V2S	Colored Stones	V	806423	0.6	evidence/outputs/07V2S.png	evidence/graphs/07V2S.json
