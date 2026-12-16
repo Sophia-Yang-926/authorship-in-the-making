@@ -6,9 +6,17 @@ When I create with AI, which of my decisions shape the work? I built a workbench
 
 ## How I work with AI
 
-I begin with a relationship in one of my paintings. I can ask the model to develop it within the same subject or let it take on another role. A petal’s edge, for example, can become the ridge of a hill. I record the proposal, my response and the effect of my next action. The [flower studies](https://jimengyang.com/#project/authorship/directions) show both a revision I kept and a change the model never made.
+I begin with a relationship in one of my paintings. I can ask the model to develop it within the same subject or let it take on another role. A petal’s edge, for example, can become the ridge of a hill. I record the proposal, my response and the effect of my next action. The [flower studies](https://jimengyang.com/#project/authorship/tools) show both a revision I kept and a change the model never made.
 
-[Read the illustrated case study](https://jimengyang.com/#project/authorship)
+[Follow the illustrated workflow](https://jimengyang.com/#project/authorship/directions)
+
+## From a photograph to a proposal
+
+1. **Translate the painting.** I tested the [full painting Skill, version 0.33, in Chinese](technical/skills/painting-cocreation-0.33.md) in the Gemini web interface. Its last section documents a decision specific to one painting.
+2. **Check line and color separately.** An [independent test of line and texture, in Chinese](technical/skills/line-and-texture-test.md) helped me see why smoothing a surface could also erase hatching. The [studio comparisons](https://jimengyang.com/#project/authorship/reading) show the trade-off.
+3. **Propose compositions.** In a later version of the workbench, my [English reading brief](technical/skills/visual-reading.txt) asked for observations tied to visible evidence and two directions for developing them. Bracketed fields stand in for measurements, a session reference and optional feedback. I later separated observation and revision into two exchanges.
+
+These documents show how I revised instructions for Gemini. I trained a separate LoRA with Stable Diffusion 1.5. For an English overview of the original collaboration rules, see the [studio protocol](technical/collaboration-skill.en.md).
 
 ## What you can inspect
 
