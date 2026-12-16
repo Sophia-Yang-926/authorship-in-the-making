@@ -51,6 +51,18 @@ I rendered the same prompt at seed 806412. Changes in the length of the fruit sh
 
 The [five-stage record](../technical/training/history.json) contains 17 distinct paintings and 44 distinct image and crop combinations. Crops share a source. The pilot and separate duration tests are excluded from the cumulative count. *Colored Stones* was available during development. It is unsuitable as an independent test of generalization even when excluded from gradient updates.
 
+### Matching the displayed examples to the training data
+
+The portfolio shows a window from each training stage. The archive contains display copies of the five source works. The [plate records](../evidence/study-plates.json) give the normalized left, top, right and bottom coordinates for each window. The first view spans the whole painting. The [audit](../verify.py) matches the source digest, artwork ID and window to a row in the training history. These are training inputs. The paired renders below test the learned weights.
+
+| Stage | Painting | Window | Source preview |
+| --- | --- | --- | --- |
+| 1 | P3-ORIG-05 | 0, 0, 1, 1 | <img src="../evidence/plates/training/training-1.webp" height="92" alt="White flowers break the seams of a dark grid."> |
+| 2 | P3-ORIG-06 | 0.28, 0.02, 0.98, 0.68 | <img src="../evidence/plates/training/training-2.webp" height="92" alt="Short strokes turn with the curve of a neck."> |
+| 3 | P3-ORIG-08 | 0, 0.06, 0.99, 0.58 | <img src="../evidence/plates/training/training-3.webp" height="92" alt="Vermilion touches olive through a pink gap."> |
+| 4 | P3-WEB-16 | 0.03, 0.03, 0.96, 0.96 | <img src="../evidence/plates/training/training-4.webp" height="92" alt="A ribbed red line threads through scattered shapes."> |
+| 5 | P3-WEB-19 | 0.113, 0.1, 0.883, 0.88 | <img src="../evidence/plates/training/training-5.webp" height="92" alt="A dark leaf cuts across two pink fruits."> |
+
 ### Two paired follow-ups
 
 I suspected a global prediction error gave a few crossing strokes little influence. I tested two related changes with [paired settings and checkpoint hashes](../technical/training/pairs.json).

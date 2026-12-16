@@ -22,6 +22,12 @@ I redrew the oval for the rim and adjusted the stems. I outlined the composition
 
 The matte [Mayco Fundamentals underglaze](https://www.maycocolors.com/color/fired/fundamentals-underglazes/) allowed me to see the strokes as I worked. The studio supplied its own transparent glaze. I wanted the painted layers to remain visible under a reflective surface. In the fifth pair below, the leaves darkened and the center came forward. [Clear glaze behavior](https://ceramicartsnetwork.org/ceramics-monthly/ceramics-monthly-article/techno-file-clear-glaze-clarity) and [heatwork](https://www.ortonceramic.com/pyrometric-cones-faq) give context. Differences in illumination, pigment, firing and thickness remain uncontrolled.
 
+### Illustrated studio sequence
+
+The [six-panel storyboard](../evidence/plates/studio/studio-sequence.webp) illustrates the route I used for *Flowers and a Vessel*. I cut a disc from the slab, drew on the clay, bisque-fired the outline, built up the underglaze and had the disc bisque-fired again. I dipped it in clear glaze and examined the fired surface. The sequence for *White Blossoms* used one bisque firing.
+
+I used AI to reconstruct the scenes from my own drawings and a studio photograph. On the [portfolio page](https://jimengyang.com/#project/authorship/firing), each note uses letterforms from my handwritten annotations for *NOT MINE*. The [plate record](../evidence/study-plates.json) preserves the six phrases in reading order. I use the paired photographs below to assess visible changes in the actual work.
+
 ## Eight paired observations
 
 | Record | Before clear glaze | After glaze firing |

@@ -6,6 +6,48 @@ A **vertical** exploration keeps the subject or identity of the forms and change
 
 I use two separate labels. The request records my intention before rendering. The review describes what I can actually see afterward. I can retain an image while disagreeing with the requested direction.
 
+## Repeated transformation on the Gemini website
+
+I used a single floral painting in two studies. In one, I varied the references supplied at each step. In the other, I chose which proposals to pursue and recorded how I classified each result. I generated these studies on the Gemini website. The later ComfyUI tests address a separate question about controlling the location of a mark.
+
+### Changing the available references
+
+I alternated horizontal (H) and vertical (V) requests, starting once in each direction. Within each starting direction the two branches share the first result. Rounds 2–4 use either the previous result alone or the previous result together with the original painting. This gives **14 distinct outputs** across four sequences.
+
+| Starting image | First H request | First V request |
+| --- | --- | --- |
+| <img src="../evidence/plates/series/painting.webp" height="128" alt="Dense clusters of flowers cover a green and pink ground."> | <img src="../evidence/plates/series/h1-shared.webp" height="128" alt="Pale contours separate undulating rose, olive and violet bands."> | <img src="../evidence/plates/series/v1-shared.webp" height="128" alt="A diagonal cluster of flowers with green leaves and curling pale lines."> |
+
+| Requested order | References after round 1 | Round 2 | Round 3 | Round 4 |
+| --- | --- | --- | --- | --- |
+| H V H V | Previous result | <img src="../evidence/plates/series/hvhv-last-2.webp" height="126" alt="A pale pink opening narrows to a seam between folded bands."> | <img src="../evidence/plates/series/hvhv-last-3.webp" height="126" alt="An open pink field sits above two slopes meeting in a dark valley."> | <img src="../evidence/plates/series/hvhv-last-4.webp" height="126" alt="Folded bands of paint descend toward a dark central valley."> |
+| H V H V | Previous result and painting | <img src="../evidence/plates/series/hvhv-both-2.webp" height="126" alt="The bands curl around a small spiral in the left half."> | <img src="../evidence/plates/series/hvhv-both-3.webp" height="126" alt="Olive and pink bands continue across the surface around a magenta curl."> | <img src="../evidence/plates/series/hvhv-both-4.webp" height="126" alt="Pale contours gather around small flower shapes threaded through the bands."> |
+| V H V H | Previous result | <img src="../evidence/plates/series/vhvh-last-2.webp" height="126" alt="Rose and olive marks collect in a column near the middle."> | <img src="../evidence/plates/series/vhvh-last-3.webp" height="126" alt="A central column of green, red and cream flowers."> | <img src="../evidence/plates/series/vhvh-last-4.webp" height="126" alt="The flowers remain closely grouped along a central axis."> |
+| V H V H | Previous result and painting | <img src="../evidence/plates/series/vhvh-both-2.webp" height="126" alt="A slanting cluster of flowers separates open pink fields."> | <img src="../evidence/plates/series/vhvh-both-3.webp" height="126" alt="A diagonal cluster runs between two large pink openings."> | <img src="../evidence/plates/series/vhvh-both-4.webp" height="126" alt="Two garlands enclose a continuous band of empty pink."> |
+
+In the horizontal start, the line between two bands became the edge of a valley in the first branch. In the second, the line enclosed small flowers again. In the vertical start, the first branch retained a column of flowers. In the second, two garlands framed an open pink field.
+
+I observed one continuation per branch at each step. The web interface exposed no fixed seed. After the first divergence, the parent images differ as well. These examples document possible trajectories. They cannot isolate the causal effect of adding the painting or estimate its likelihood.
+
+### Revising the direction during review
+
+I gave the seven selected works their labels after looking at them. **In rounds 2, 3 and 4 I requested a horizontal move and judged the selected result vertical.** The intermediate flat study let me reconsider the opening between green and dark red without introducing another object.
+
+| Study | Request | My reading | Selected view |
+| --- | --- | --- | --- |
+| 1 | H | H | <img src="../evidence/plates/series/review-1.webp" height="110" alt="A wide pink field opens between olive and deep wine."> |
+| 2 | H | V | <img src="../evidence/plates/series/review-2.webp" height="110" alt="Pink wraps around an olive island below a dark plane."> |
+| Intermediate translation | flat | flat | <img src="../evidence/plates/series/review-3.webp" height="110" alt="The same shapes reduced to flat patches of color."> |
+| 3 | H | V | <img src="../evidence/plates/series/review-4.webp" height="110" alt="The olive field separates into two lobes."> |
+| 4 | H | V | <img src="../evidence/plates/series/review-5.webp" height="110" alt="The curved pink passage narrows between olive and wine."> |
+| 5 | H | H | <img src="../evidence/plates/series/review-6.webp" height="110" alt="Loose clumps of olive and wine break across a pale field."> |
+| 6 | V | V | <img src="../evidence/plates/series/review-7.webp" height="110" alt="A larger opening separates the painted marks."> |
+| 7 | H | H | <img src="../evidence/plates/series/review-8.webp" height="110" alt="Translucent rectangular strokes cross dark planes and pink marks."> |
+
+Selection, revision and changes of reference interrupt this sequence. The row order documents my review. It does not imply that each displayed image served as the sole input to the next one.
+
+[Plate records](../evidence/study-plates.json) include the exact prompt and ordered input digests for each of the 14 branch outputs. The independent review series distinguishes the selected result from its presentation preview. The [portfolio](https://jimengyang.com/#project/authorship/tools) lets readers switch rounds and enlarge details.
+
 ## Reclassifying Lotus Leaves
 
 | Initial proposal | Reference alone | With a layout | My reading of the results |

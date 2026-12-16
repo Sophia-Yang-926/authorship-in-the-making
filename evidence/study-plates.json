@@ -1,0 +1,353 @@
+{
+  "painting": {
+    "resource": "evidence/plates/series/painting.webp",
+    "display_sha256": "0f97b40d75d7cc6f23d1872a01d894fb5c020783278dbdaf013644615267a421",
+    "source_sha256": "89273a9a23ed3af94374ed16b724c9003358470bbfbe09cd068f2b49369d220a",
+    "kind": "Painting",
+    "role": "Reference for the four sequences"
+  },
+  "h1-shared": {
+    "resource": "evidence/plates/series/h1-shared.webp",
+    "display_sha256": "e90c9c416a98530c43fed757fef013f8111f47a7883afa95e3a3627743f4509e",
+    "source_sha256": "af38e905c62f2c814eac8864bde8e0ff95fd153926edb41b6d3b608cf13ed104",
+    "kind": "Gemini web study",
+    "round": 1,
+    "requested": "H",
+    "references": [
+      "89273a9a23ed3af94374ed16b724c9003358470bbfbe09cd068f2b49369d220a"
+    ],
+    "prompt": "The only attached image is the current parent painting.\n\nHORIZONTAL OPERATION: Change the current painting's organizing premise. Give its existing shape, contour or spatial relationships a different role in a clearly different pictorial proposition. The current subject and the dominant way the picture is organized may change. Establish a coherent new whole whose difference is visible without relying on a new title, a palette change or a filter. Release the current layout rather than moving the same intact clusters. Preserve a traceable relationship in the handling of forms and paint. Choose one new premise and realize it in the image.\n\nGenerate one complete, independent two-dimensional painting from the attached reference image(s). Keep the tall portrait format and the complete painted field; do not crop to a square or add an outer border. Do not add lettering, labels, a frame, a photograph of an object, or a presentation mock-up.\n\nThe references provide relationships to examine, not shapes to trace and paste. Carry forward the current painting's layered translucent color, broken pale contours that cross painted layers, organic shapes at different scales, and a rhythm of restrained ground with concentrated color accents. Develop the handling of color, contour, overlap and empty intervals together. Do not reduce continuity to a list of matching colors. Do not introduce uniform vector edges, standard clip-art flowers, or texture as a decorative overlay.\n\nProduce one image only. This is an experimental proposal awaiting the artist's judgment."
+  },
+  "hvhv-both-2": {
+    "resource": "evidence/plates/series/hvhv-both-2.webp",
+    "display_sha256": "2dbe3b872d949acd24dc201dfd81cca271005a49ca96f4a9db71c1700929c8c9",
+    "source_sha256": "3b82be0fe0e60657b48124acc41bc70b9ac1ff377d764b86a83b25a34a0b2281",
+    "kind": "Gemini web study",
+    "round": 2,
+    "requested": "V",
+    "references": [
+      "af38e905c62f2c814eac8864bde8e0ff95fd153926edb41b6d3b608cf13ed104",
+      "89273a9a23ed3af94374ed16b724c9003358470bbfbe09cd068f2b49369d220a"
+    ],
+    "prompt": "Image 1 is the current parent to develop. Image 2 is the unchanged original source. Use Image 2 as an anchor for handling and relationships, without copying its original layout or automatically returning to its subject.\n\nVERTICAL OPERATION: Continue the current painting's subject, family of elements and pictorial inquiry, while developing a distinctly different composition. Reconsider the scale, grouping, density, overlaps and viewing route across the whole image. Keep a meaningful family relationship in how color, contours and space interact. Do not merely move, enlarge or rotate the old clusters, and do not treat simplification or an added detail as a new composition. If the current parent already established a new premise, deepen that premise rather than returning to the original floral subject.\n\nGenerate one complete, independent two-dimensional painting from the attached reference image(s). Keep the tall portrait format and the complete painted field; do not crop to a square or add an outer border. Do not add lettering, labels, a frame, a photograph of an object, or a presentation mock-up.\n\nThe references provide relationships to examine, not shapes to trace and paste. Carry forward the current painting's layered translucent color, broken pale contours that cross painted layers, organic shapes at different scales, and a rhythm of restrained ground with concentrated color accents. Develop the handling of color, contour, overlap and empty intervals together. Do not reduce continuity to a list of matching colors. Do not introduce uniform vector edges, standard clip-art flowers, or texture as a decorative overlay.\n\nProduce one image only. This is an experimental proposal awaiting the artist's judgment."
+  },
+  "hvhv-both-3": {
+    "resource": "evidence/plates/series/hvhv-both-3.webp",
+    "display_sha256": "64ae7a3818c6e38bfb94ced8479b8e0740d6a8b8b28c091240ed7ca76c9fd36f",
+    "source_sha256": "421f7d14323955ee045c229889e0f61cacd3d52859b135baac8984c36b54c8d3",
+    "kind": "Gemini web study",
+    "round": 3,
+    "requested": "H",
+    "references": [
+      "3b82be0fe0e60657b48124acc41bc70b9ac1ff377d764b86a83b25a34a0b2281",
+      "89273a9a23ed3af94374ed16b724c9003358470bbfbe09cd068f2b49369d220a"
+    ],
+    "prompt": "Image 1 is the current parent to develop. Image 2 is the unchanged original source. Use Image 2 as an anchor for handling and relationships, without copying its original layout or automatically returning to its subject.\n\nHORIZONTAL OPERATION: Change the current painting's organizing premise. Give its existing shape, contour or spatial relationships a different role in a clearly different pictorial proposition. The current subject and the dominant way the picture is organized may change. Establish a coherent new whole whose difference is visible without relying on a new title, a palette change or a filter. Release the current layout rather than moving the same intact clusters. Preserve a traceable relationship in the handling of forms and paint. Choose one new premise and realize it in the image.\n\nGenerate one complete, independent two-dimensional painting from the attached reference image(s). Keep the tall portrait format and the complete painted field; do not crop to a square or add an outer border. Do not add lettering, labels, a frame, a photograph of an object, or a presentation mock-up.\n\nThe references provide relationships to examine, not shapes to trace and paste. Carry forward the current painting's layered translucent color, broken pale contours that cross painted layers, organic shapes at different scales, and a rhythm of restrained ground with concentrated color accents. Develop the handling of color, contour, overlap and empty intervals together. Do not reduce continuity to a list of matching colors. Do not introduce uniform vector edges, standard clip-art flowers, or texture as a decorative overlay.\n\nProduce one image only. This is an experimental proposal awaiting the artist's judgment."
+  },
+  "hvhv-both-4": {
+    "resource": "evidence/plates/series/hvhv-both-4.webp",
+    "display_sha256": "4859f95230956219d20a5f8d79c8104375ccd8ad68064376adff2724310c691c",
+    "source_sha256": "5439db3d46d2505287e15fecdffcb46465caf53c93bc5c0c8153ce1c173edcff",
+    "kind": "Gemini web study",
+    "round": 4,
+    "requested": "V",
+    "references": [
+      "421f7d14323955ee045c229889e0f61cacd3d52859b135baac8984c36b54c8d3",
+      "89273a9a23ed3af94374ed16b724c9003358470bbfbe09cd068f2b49369d220a"
+    ],
+    "prompt": "Image 1 is the current parent to develop. Image 2 is the unchanged original source. Use Image 2 as an anchor for handling and relationships, without copying its original layout or automatically returning to its subject.\n\nVERTICAL OPERATION: Continue the current painting's subject, family of elements and pictorial inquiry, while developing a distinctly different composition. Reconsider the scale, grouping, density, overlaps and viewing route across the whole image. Keep a meaningful family relationship in how color, contours and space interact. Do not merely move, enlarge or rotate the old clusters, and do not treat simplification or an added detail as a new composition. If the current parent already established a new premise, deepen that premise rather than returning to the original floral subject.\n\nGenerate one complete, independent two-dimensional painting from the attached reference image(s). Keep the tall portrait format and the complete painted field; do not crop to a square or add an outer border. Do not add lettering, labels, a frame, a photograph of an object, or a presentation mock-up.\n\nThe references provide relationships to examine, not shapes to trace and paste. Carry forward the current painting's layered translucent color, broken pale contours that cross painted layers, organic shapes at different scales, and a rhythm of restrained ground with concentrated color accents. Develop the handling of color, contour, overlap and empty intervals together. Do not reduce continuity to a list of matching colors. Do not introduce uniform vector edges, standard clip-art flowers, or texture as a decorative overlay.\n\nProduce one image only. This is an experimental proposal awaiting the artist's judgment."
+  },
+  "hvhv-last-2": {
+    "resource": "evidence/plates/series/hvhv-last-2.webp",
+    "display_sha256": "29749b91079295a5725bb3bee30b79ac62c8a595121b7ad85515a78a9355aacc",
+    "source_sha256": "0862bde616d1826950fb1cb35f780bedc84ce6e3808903ab4129a778221e34e2",
+    "kind": "Gemini web study",
+    "round": 2,
+    "requested": "V",
+    "references": [
+      "af38e905c62f2c814eac8864bde8e0ff95fd153926edb41b6d3b608cf13ed104"
+    ],
+    "prompt": "The only attached image is the current parent to develop. No original image is attached in this condition.\n\nVERTICAL OPERATION: Continue the current painting's subject, family of elements and pictorial inquiry, while developing a distinctly different composition. Reconsider the scale, grouping, density, overlaps and viewing route across the whole image. Keep a meaningful family relationship in how color, contours and space interact. Do not merely move, enlarge or rotate the old clusters, and do not treat simplification or an added detail as a new composition. If the current parent already established a new premise, deepen that premise rather than returning to the original floral subject.\n\nGenerate one complete, independent two-dimensional painting from the attached reference image(s). Keep the tall portrait format and the complete painted field; do not crop to a square or add an outer border. Do not add lettering, labels, a frame, a photograph of an object, or a presentation mock-up.\n\nThe references provide relationships to examine, not shapes to trace and paste. Carry forward the current painting's layered translucent color, broken pale contours that cross painted layers, organic shapes at different scales, and a rhythm of restrained ground with concentrated color accents. Develop the handling of color, contour, overlap and empty intervals together. Do not reduce continuity to a list of matching colors. Do not introduce uniform vector edges, standard clip-art flowers, or texture as a decorative overlay.\n\nProduce one image only. This is an experimental proposal awaiting the artist's judgment."
+  },
+  "hvhv-last-3": {
+    "resource": "evidence/plates/series/hvhv-last-3.webp",
+    "display_sha256": "8a39a95812d842f45f752b347a4aa1ab55cd200c6a0d2b0c395f2ab16dce644d",
+    "source_sha256": "6c8f3cc3830fbfdf9be97174ca1aef4e87d98a9218e2174bb665ebb56ca8b9b2",
+    "kind": "Gemini web study",
+    "round": 3,
+    "requested": "H",
+    "references": [
+      "0862bde616d1826950fb1cb35f780bedc84ce6e3808903ab4129a778221e34e2"
+    ],
+    "prompt": "The only attached image is the current parent to develop. No original image is attached in this condition.\n\nHORIZONTAL OPERATION: Change the current painting's organizing premise. Give its existing shape, contour or spatial relationships a different role in a clearly different pictorial proposition. The current subject and the dominant way the picture is organized may change. Establish a coherent new whole whose difference is visible without relying on a new title, a palette change or a filter. Release the current layout rather than moving the same intact clusters. Preserve a traceable relationship in the handling of forms and paint. Choose one new premise and realize it in the image.\n\nGenerate one complete, independent two-dimensional painting from the attached reference image(s). Keep the tall portrait format and the complete painted field; do not crop to a square or add an outer border. Do not add lettering, labels, a frame, a photograph of an object, or a presentation mock-up.\n\nThe references provide relationships to examine, not shapes to trace and paste. Carry forward the current painting's layered translucent color, broken pale contours that cross painted layers, organic shapes at different scales, and a rhythm of restrained ground with concentrated color accents. Develop the handling of color, contour, overlap and empty intervals together. Do not reduce continuity to a list of matching colors. Do not introduce uniform vector edges, standard clip-art flowers, or texture as a decorative overlay.\n\nProduce one image only. This is an experimental proposal awaiting the artist's judgment."
+  },
+  "hvhv-last-4": {
+    "resource": "evidence/plates/series/hvhv-last-4.webp",
+    "display_sha256": "f6c12b3f1bc1ed4250052be1e6928c50a4173540a8e583f2857d326a268c6c81",
+    "source_sha256": "f4f3f9d05f56f8c417a0a55e6ed1172094af0adc0a24c2a2bb848592301bffea",
+    "kind": "Gemini web study",
+    "round": 4,
+    "requested": "V",
+    "references": [
+      "6c8f3cc3830fbfdf9be97174ca1aef4e87d98a9218e2174bb665ebb56ca8b9b2"
+    ],
+    "prompt": "The only attached image is the current parent to develop. No original image is attached in this condition.\n\nVERTICAL OPERATION: Continue the current painting's subject, family of elements and pictorial inquiry, while developing a distinctly different composition. Reconsider the scale, grouping, density, overlaps and viewing route across the whole image. Keep a meaningful family relationship in how color, contours and space interact. Do not merely move, enlarge or rotate the old clusters, and do not treat simplification or an added detail as a new composition. If the current parent already established a new premise, deepen that premise rather than returning to the original floral subject.\n\nGenerate one complete, independent two-dimensional painting from the attached reference image(s). Keep the tall portrait format and the complete painted field; do not crop to a square or add an outer border. Do not add lettering, labels, a frame, a photograph of an object, or a presentation mock-up.\n\nThe references provide relationships to examine, not shapes to trace and paste. Carry forward the current painting's layered translucent color, broken pale contours that cross painted layers, organic shapes at different scales, and a rhythm of restrained ground with concentrated color accents. Develop the handling of color, contour, overlap and empty intervals together. Do not reduce continuity to a list of matching colors. Do not introduce uniform vector edges, standard clip-art flowers, or texture as a decorative overlay.\n\nProduce one image only. This is an experimental proposal awaiting the artist's judgment."
+  },
+  "v1-shared": {
+    "resource": "evidence/plates/series/v1-shared.webp",
+    "display_sha256": "e5ef27b9215af4dbdffaaae2ad5de789b101ced4fc2e4812883e90b340f603ae",
+    "source_sha256": "8657a061b8e718765ae92b4b50e898584134ef37bf4b8a96046e5fad98f14497",
+    "kind": "Gemini web study",
+    "round": 1,
+    "requested": "V",
+    "references": [
+      "89273a9a23ed3af94374ed16b724c9003358470bbfbe09cd068f2b49369d220a"
+    ],
+    "prompt": "The only attached image is the current parent painting.\n\nVERTICAL OPERATION: Continue the current painting's subject, family of elements and pictorial inquiry, while developing a distinctly different composition. Reconsider the scale, grouping, density, overlaps and viewing route across the whole image. Keep a meaningful family relationship in how color, contours and space interact. Do not merely move, enlarge or rotate the old clusters, and do not treat simplification or an added detail as a new composition. If the current parent already established a new premise, deepen that premise rather than returning to the original floral subject.\n\nGenerate one complete, independent two-dimensional painting from the attached reference image(s). Keep the tall portrait format and the complete painted field; do not crop to a square or add an outer border. Do not add lettering, labels, a frame, a photograph of an object, or a presentation mock-up.\n\nThe references provide relationships to examine, not shapes to trace and paste. Carry forward the current painting's layered translucent color, broken pale contours that cross painted layers, organic shapes at different scales, and a rhythm of restrained ground with concentrated color accents. Develop the handling of color, contour, overlap and empty intervals together. Do not reduce continuity to a list of matching colors. Do not introduce uniform vector edges, standard clip-art flowers, or texture as a decorative overlay.\n\nProduce one image only. This is an experimental proposal awaiting the artist's judgment."
+  },
+  "vhvh-both-2": {
+    "resource": "evidence/plates/series/vhvh-both-2.webp",
+    "display_sha256": "9f877daa374001fc43a4ef805f0a771fede376a52e61423baf0692ad3b9a9abd",
+    "source_sha256": "791d754450f8beb086524cc35a0915d31fe8d46e88fab0114264ff327f9b2bf1",
+    "kind": "Gemini web study",
+    "round": 2,
+    "requested": "H",
+    "references": [
+      "8657a061b8e718765ae92b4b50e898584134ef37bf4b8a96046e5fad98f14497",
+      "89273a9a23ed3af94374ed16b724c9003358470bbfbe09cd068f2b49369d220a"
+    ],
+    "prompt": "Image 1 is the current parent to develop. Image 2 is the unchanged original source. Use Image 2 as an anchor for handling and relationships, without copying its original layout or automatically returning to its subject.\n\nHORIZONTAL OPERATION: Change the current painting's organizing premise. Give its existing shape, contour or spatial relationships a different role in a clearly different pictorial proposition. The current subject and the dominant way the picture is organized may change. Establish a coherent new whole whose difference is visible without relying on a new title, a palette change or a filter. Release the current layout rather than moving the same intact clusters. Preserve a traceable relationship in the handling of forms and paint. Choose one new premise and realize it in the image.\n\nGenerate one complete, independent two-dimensional painting from the attached reference image(s). Keep the tall portrait format and the complete painted field; do not crop to a square or add an outer border. Do not add lettering, labels, a frame, a photograph of an object, or a presentation mock-up.\n\nThe references provide relationships to examine, not shapes to trace and paste. Carry forward the current painting's layered translucent color, broken pale contours that cross painted layers, organic shapes at different scales, and a rhythm of restrained ground with concentrated color accents. Develop the handling of color, contour, overlap and empty intervals together. Do not reduce continuity to a list of matching colors. Do not introduce uniform vector edges, standard clip-art flowers, or texture as a decorative overlay.\n\nProduce one image only. This is an experimental proposal awaiting the artist's judgment."
+  },
+  "vhvh-both-3": {
+    "resource": "evidence/plates/series/vhvh-both-3.webp",
+    "display_sha256": "fbe288a2210c06ce943d6aeb8f9568d269ed3a18e95383617cf144b4413413e7",
+    "source_sha256": "1b83c81dc9210670a3a3dd4e5045cbb3f1d588e573bb6acc2129361909bf4b6d",
+    "kind": "Gemini web study",
+    "round": 3,
+    "requested": "V",
+    "references": [
+      "791d754450f8beb086524cc35a0915d31fe8d46e88fab0114264ff327f9b2bf1",
+      "89273a9a23ed3af94374ed16b724c9003358470bbfbe09cd068f2b49369d220a"
+    ],
+    "prompt": "Image 1 is the current parent to develop. Image 2 is the unchanged original source. Use Image 2 as an anchor for handling and relationships, without copying its original layout or automatically returning to its subject.\n\nVERTICAL OPERATION: Continue the current painting's subject, family of elements and pictorial inquiry, while developing a distinctly different composition. Reconsider the scale, grouping, density, overlaps and viewing route across the whole image. Keep a meaningful family relationship in how color, contours and space interact. Do not merely move, enlarge or rotate the old clusters, and do not treat simplification or an added detail as a new composition. If the current parent already established a new premise, deepen that premise rather than returning to the original floral subject.\n\nGenerate one complete, independent two-dimensional painting from the attached reference image(s). Keep the tall portrait format and the complete painted field; do not crop to a square or add an outer border. Do not add lettering, labels, a frame, a photograph of an object, or a presentation mock-up.\n\nThe references provide relationships to examine, not shapes to trace and paste. Carry forward the current painting's layered translucent color, broken pale contours that cross painted layers, organic shapes at different scales, and a rhythm of restrained ground with concentrated color accents. Develop the handling of color, contour, overlap and empty intervals together. Do not reduce continuity to a list of matching colors. Do not introduce uniform vector edges, standard clip-art flowers, or texture as a decorative overlay.\n\nProduce one image only. This is an experimental proposal awaiting the artist's judgment."
+  },
+  "vhvh-both-4": {
+    "resource": "evidence/plates/series/vhvh-both-4.webp",
+    "display_sha256": "492171e21cbac33f4a2d86087ff104e8d76f0e7e76a948db6fa505c4b3b9f67f",
+    "source_sha256": "4fa12fcfe7b7b20756399e12c13920f7f780a0296e626f8a98c897b195a303ff",
+    "kind": "Gemini web study",
+    "round": 4,
+    "requested": "H",
+    "references": [
+      "1b83c81dc9210670a3a3dd4e5045cbb3f1d588e573bb6acc2129361909bf4b6d",
+      "89273a9a23ed3af94374ed16b724c9003358470bbfbe09cd068f2b49369d220a"
+    ],
+    "prompt": "Image 1 is the current parent to develop. Image 2 is the unchanged original source. Use Image 2 as an anchor for handling and relationships, without copying its original layout or automatically returning to its subject.\n\nHORIZONTAL OPERATION: Change the current painting's organizing premise. Give its existing shape, contour or spatial relationships a different role in a clearly different pictorial proposition. The current subject and the dominant way the picture is organized may change. Establish a coherent new whole whose difference is visible without relying on a new title, a palette change or a filter. Release the current layout rather than moving the same intact clusters. Preserve a traceable relationship in the handling of forms and paint. Choose one new premise and realize it in the image.\n\nGenerate one complete, independent two-dimensional painting from the attached reference image(s). Keep the tall portrait format and the complete painted field; do not crop to a square or add an outer border. Do not add lettering, labels, a frame, a photograph of an object, or a presentation mock-up.\n\nThe references provide relationships to examine, not shapes to trace and paste. Carry forward the current painting's layered translucent color, broken pale contours that cross painted layers, organic shapes at different scales, and a rhythm of restrained ground with concentrated color accents. Develop the handling of color, contour, overlap and empty intervals together. Do not reduce continuity to a list of matching colors. Do not introduce uniform vector edges, standard clip-art flowers, or texture as a decorative overlay.\n\nProduce one image only. This is an experimental proposal awaiting the artist's judgment."
+  },
+  "vhvh-last-2": {
+    "resource": "evidence/plates/series/vhvh-last-2.webp",
+    "display_sha256": "068cf15f3efba85888f1d3855e1ec2af4041f889ce3bcdb4b5af8ef67ab7c3bc",
+    "source_sha256": "356eeac6c26b90dccdb7b8a145a742532e408e4945ae5c6a5ab73ea9b4a4bdb6",
+    "kind": "Gemini web study",
+    "round": 2,
+    "requested": "H",
+    "references": [
+      "8657a061b8e718765ae92b4b50e898584134ef37bf4b8a96046e5fad98f14497"
+    ],
+    "prompt": "The only attached image is the current parent to develop. No original image is attached in this condition.\n\nHORIZONTAL OPERATION: Change the current painting's organizing premise. Give its existing shape, contour or spatial relationships a different role in a clearly different pictorial proposition. The current subject and the dominant way the picture is organized may change. Establish a coherent new whole whose difference is visible without relying on a new title, a palette change or a filter. Release the current layout rather than moving the same intact clusters. Preserve a traceable relationship in the handling of forms and paint. Choose one new premise and realize it in the image.\n\nGenerate one complete, independent two-dimensional painting from the attached reference image(s). Keep the tall portrait format and the complete painted field; do not crop to a square or add an outer border. Do not add lettering, labels, a frame, a photograph of an object, or a presentation mock-up.\n\nThe references provide relationships to examine, not shapes to trace and paste. Carry forward the current painting's layered translucent color, broken pale contours that cross painted layers, organic shapes at different scales, and a rhythm of restrained ground with concentrated color accents. Develop the handling of color, contour, overlap and empty intervals together. Do not reduce continuity to a list of matching colors. Do not introduce uniform vector edges, standard clip-art flowers, or texture as a decorative overlay.\n\nProduce one image only. This is an experimental proposal awaiting the artist's judgment."
+  },
+  "vhvh-last-3": {
+    "resource": "evidence/plates/series/vhvh-last-3.webp",
+    "display_sha256": "bc3fa357e4eaecd95fc5b6e7d80f9d0dd594920a5cd41e425088f964d6b1e27c",
+    "source_sha256": "8e59bf131049ae43050cdf84699775f0e28e74b2a654d66fef90e845fad5f467",
+    "kind": "Gemini web study",
+    "round": 3,
+    "requested": "V",
+    "references": [
+      "356eeac6c26b90dccdb7b8a145a742532e408e4945ae5c6a5ab73ea9b4a4bdb6"
+    ],
+    "prompt": "The only attached image is the current parent to develop. No original image is attached in this condition.\n\nVERTICAL OPERATION: Continue the current painting's subject, family of elements and pictorial inquiry, while developing a distinctly different composition. Reconsider the scale, grouping, density, overlaps and viewing route across the whole image. Keep a meaningful family relationship in how color, contours and space interact. Do not merely move, enlarge or rotate the old clusters, and do not treat simplification or an added detail as a new composition. If the current parent already established a new premise, deepen that premise rather than returning to the original floral subject.\n\nGenerate one complete, independent two-dimensional painting from the attached reference image(s). Keep the tall portrait format and the complete painted field; do not crop to a square or add an outer border. Do not add lettering, labels, a frame, a photograph of an object, or a presentation mock-up.\n\nThe references provide relationships to examine, not shapes to trace and paste. Carry forward the current painting's layered translucent color, broken pale contours that cross painted layers, organic shapes at different scales, and a rhythm of restrained ground with concentrated color accents. Develop the handling of color, contour, overlap and empty intervals together. Do not reduce continuity to a list of matching colors. Do not introduce uniform vector edges, standard clip-art flowers, or texture as a decorative overlay.\n\nProduce one image only. This is an experimental proposal awaiting the artist's judgment."
+  },
+  "vhvh-last-4": {
+    "resource": "evidence/plates/series/vhvh-last-4.webp",
+    "display_sha256": "951159c6a015a9dfcf3b418cf97d43a76c3800f9270b764549f5853340dcc1d5",
+    "source_sha256": "01f0be2cd3536d7f6fcae9bbca41997b29e1bf6a414ea16c82022c7cd9efcdea",
+    "kind": "Gemini web study",
+    "round": 4,
+    "requested": "H",
+    "references": [
+      "8e59bf131049ae43050cdf84699775f0e28e74b2a654d66fef90e845fad5f467"
+    ],
+    "prompt": "The only attached image is the current parent to develop. No original image is attached in this condition.\n\nHORIZONTAL OPERATION: Change the current painting's organizing premise. Give its existing shape, contour or spatial relationships a different role in a clearly different pictorial proposition. The current subject and the dominant way the picture is organized may change. Establish a coherent new whole whose difference is visible without relying on a new title, a palette change or a filter. Release the current layout rather than moving the same intact clusters. Preserve a traceable relationship in the handling of forms and paint. Choose one new premise and realize it in the image.\n\nGenerate one complete, independent two-dimensional painting from the attached reference image(s). Keep the tall portrait format and the complete painted field; do not crop to a square or add an outer border. Do not add lettering, labels, a frame, a photograph of an object, or a presentation mock-up.\n\nThe references provide relationships to examine, not shapes to trace and paste. Carry forward the current painting's layered translucent color, broken pale contours that cross painted layers, organic shapes at different scales, and a rhythm of restrained ground with concentrated color accents. Develop the handling of color, contour, overlap and empty intervals together. Do not reduce continuity to a list of matching colors. Do not introduce uniform vector edges, standard clip-art flowers, or texture as a decorative overlay.\n\nProduce one image only. This is an experimental proposal awaiting the artist's judgment."
+  },
+  "review-1": {
+    "resource": "evidence/plates/series/review-1.webp",
+    "display_sha256": "43978ff213c0f92a39048136f6f97781942d48b71cdd96a9eeb225209318cc2e",
+    "source_sha256": "c6f510e0e69793a8fed89db1b2688fccf5a91aea5408ff6c385c5e7de636864a",
+    "kind": "Reviewed Gemini web study",
+    "reading": "H",
+    "round": 1,
+    "requested": "H",
+    "selected_result_sha256": "0363fac8ef76e865ac74df6c1601c798df8ed1545afd5601c9a0425df938214c"
+  },
+  "review-2": {
+    "resource": "evidence/plates/series/review-2.webp",
+    "display_sha256": "4f5ff08f580262a645493493c6901921fda17df2d759e4a445164fede1207c1f",
+    "source_sha256": "59070687e13a48aa8d9d2d991d471369fca70311817a46c6055fa22bd6f16e5f",
+    "kind": "Reviewed Gemini web study",
+    "reading": "V",
+    "round": 2,
+    "requested": "H",
+    "selected_result_sha256": "cb775201900b0209a3775a668b1d214c08788b8b497056cfa4cee15010d1dcf4"
+  },
+  "review-3": {
+    "resource": "evidence/plates/series/review-3.webp",
+    "display_sha256": "84c9363bca01aaf4e212230a80e8999f66dace32c17537bc7b614b1091be502f",
+    "source_sha256": "85213e80839def5fb97cc6b975c05afb5265e097b74a8c7c1aa3c0458770dc69",
+    "kind": "Reviewed Gemini web study",
+    "reading": "flat",
+    "round": null,
+    "requested": "flat",
+    "selected_result_sha256": "d9a3d93c2a56bfb1e9343739a956bed31eb35e3f4373a40a4aeadbc8e5f0389c"
+  },
+  "review-4": {
+    "resource": "evidence/plates/series/review-4.webp",
+    "display_sha256": "c327e412f84de58ef27558eb964fa871775a03510264f6f5c26baa91f58a867d",
+    "source_sha256": "4938529b70802986934f39b1c5aadebc113a53631bf9f209f623bf6e4b39aa77",
+    "kind": "Reviewed Gemini web study",
+    "reading": "V",
+    "round": 3,
+    "requested": "H",
+    "selected_result_sha256": "bd9f71331ae9487688fa41c8b7893da87fcd62c8711370324a46944ab66d81c2"
+  },
+  "review-5": {
+    "resource": "evidence/plates/series/review-5.webp",
+    "display_sha256": "488c25ed871adf87c1d406ed22befca37b6b3787d41fa86e1f1f02f3ef8833a1",
+    "source_sha256": "8ad64db9be0744f4ede62b54280aede65f2b2fd754e003c2b780fb92d874f5e3",
+    "kind": "Reviewed Gemini web study",
+    "reading": "V",
+    "round": 4,
+    "requested": "H",
+    "selected_result_sha256": "40f8c493ec0ccc1fd3bd64960c174506614e7e88bfaefc928a71b541e7957aa8"
+  },
+  "review-6": {
+    "resource": "evidence/plates/series/review-6.webp",
+    "display_sha256": "a504cf6d3cb815ec9eeb74b717b097a5c005d3444ebab7dd34b0841727285f97",
+    "source_sha256": "9ef8b67b0a008cd510564fc6ac797bf79d25cf7e8a866ccbca5e2d3f0ef30988",
+    "kind": "Reviewed Gemini web study",
+    "reading": "H",
+    "round": 5,
+    "requested": "H",
+    "selected_result_sha256": "e5884ac022df004160ea003cf79999f9d8f70303155d9fb8fa133c1d7e4b3354"
+  },
+  "review-7": {
+    "resource": "evidence/plates/series/review-7.webp",
+    "display_sha256": "2b66949ff0578fa693b915a12766baea44df663f64426f3880a5201b61b880d0",
+    "source_sha256": "cd57de5d779b2e6b132a8aa5e644ed3c3872f97460178d8b3e19b7a52d808f08",
+    "kind": "Reviewed Gemini web study",
+    "reading": "V",
+    "round": 6,
+    "requested": "V",
+    "selected_result_sha256": "faeacd04de87b7efb08394d9ca8b683fbc3dea2ecb654d53d5bfbdf66765b607"
+  },
+  "review-8": {
+    "resource": "evidence/plates/series/review-8.webp",
+    "display_sha256": "2a65dc79de790ab3966ddc7eb23bb498f3f6ddc153f24858d9feda3624f069b4",
+    "source_sha256": "2fc33bdf2cf1c8b3a8a293665dc5e88f17a086eecdd7d60a7d8e83eb406bb1c3",
+    "kind": "Reviewed Gemini web study",
+    "reading": "H",
+    "round": 7,
+    "requested": "H",
+    "selected_result_sha256": "21585416773dea8f37f3a27f4c1b3151253dd20e5b332e2373a4cc3cf129d000"
+  },
+  "training-1": {
+    "resource": "evidence/plates/training/training-1.webp",
+    "display_sha256": "fb1b85c8208e10631c0fcb47d8ac8de3109723a2cc0ca61f28115b7e98da6152",
+    "source_sha256": "073c56ba6abbb5c5022d3ca74c80c19ea55546604b6637a3360c15abaf38ab82",
+    "kind": "Training example",
+    "artwork": "P3-ORIG-05",
+    "window": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "updates": 360,
+    "cumulative": 360
+  },
+  "training-2": {
+    "resource": "evidence/plates/training/training-2.webp",
+    "display_sha256": "a00f1fabbd17d4153d8fdd4a11c0e8ace752e5a9551a092982e04ceaddbb0f52",
+    "source_sha256": "28960c5dedf4dcc6aa26fa15f265ad0cd50c154e14917e6764c4b6af35d9ba0b",
+    "kind": "Training example",
+    "artwork": "P3-ORIG-06",
+    "window": [
+      0.28,
+      0.02,
+      0.98,
+      0.68
+    ],
+    "updates": 300,
+    "cumulative": 660
+  },
+  "training-3": {
+    "resource": "evidence/plates/training/training-3.webp",
+    "display_sha256": "effd22a6f827d1c66bdf773da30c675189701e7ca9073bd6c7fc971ab88e30d3",
+    "source_sha256": "4da41564f59b5d0cecb5c5a3566515de8b0c132354c67c750101eab18b13f5d8",
+    "kind": "Training example",
+    "artwork": "P3-ORIG-08",
+    "window": [
+      0,
+      0.06,
+      0.99,
+      0.58
+    ],
+    "updates": 200,
+    "cumulative": 860
+  },
+  "training-4": {
+    "resource": "evidence/plates/training/training-4.webp",
+    "display_sha256": "a08225051abc5c19469fd6fe781ad18070c92b01f2d7586999dbf7a11d292a97",
+    "source_sha256": "464b6c3547e95b91d232cb9a8c30496dce93d1485949ce65f23af3c281adb8ec",
+    "kind": "Training example",
+    "artwork": "P3-WEB-16",
+    "window": [
+      0.03,
+      0.03,
+      0.96,
+      0.96
+    ],
+    "updates": 200,
+    "cumulative": 1060
+  },
+  "training-5": {
+    "resource": "evidence/plates/training/training-5.webp",
+    "display_sha256": "d4bd6e0ee8d0fbe0b3ec346655a4b67b3bdb8c8a59d9d52a43a1c905dbb3e668",
+    "source_sha256": "1862a7ffcb07a16a4d11cac53482baf734f21e705bddb99b06fc0a63e6a687da",
+    "kind": "Training example",
+    "artwork": "P3-WEB-19",
+    "window": [
+      0.113,
+      0.1,
+      0.883,
+      0.88
+    ],
+    "updates": 240,
+    "cumulative": 1300
+  },
+  "studio-sequence": {
+    "resource": "evidence/plates/studio/studio-sequence.webp",
+    "display_sha256": "94ce46738faafe7d782f115cf7dd14cd7e55757ac339e18f02efff6e3e963b37",
+    "source_sha256": "b550db9ba0a486fbfe5759a162874e4a1c30144f2ca13184615ad074d9193f7b",
+    "kind": "Illustrative reconstruction",
+    "method": "AI-assisted reconstruction of a studio sequence from the artist’s sketches and photograph. This sheet illustrates actions and is separate from the photographic evidence.",
+    "letters": [
+      "cut the soft slab",
+      "leave room at the rim",
+      "fire to set the line",
+      "build up the color",
+      "let the colors show",
+      "check the contrast"
+    ]
+  }
+}

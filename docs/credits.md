@@ -35,7 +35,7 @@ I used [Mayco Fundamentals underglaze](https://www.maycocolors.com/color/fired/f
 
 Sophia Yang made the original paintings, selected and revised the compositions, and painted the ceramic surfaces. The project used Gemini for digital translation and later composition proposals. ChatGPT assisted with code and some early layouts, including the bowl. The [workflow record](02-workflow.md) distinguishes these contributions from local rendering in ComfyUI.
 
-The [portfolio index](../evidence/portfolio-files.tsv) points to the portfolio host for three portraits and seven tool and material symbols. Those assets are identified separately from the studio images.
+The [portfolio index](../evidence/portfolio-files.tsv) links to three portraits and seven tool and material symbols on the portfolio host. It also identifies two works reused from my project layout and eight strips of my handwriting originally used in *NOT MINE*. I used an image generation and editing tool to illustrate the [studio sequence](07-ceramics.md) from my sketches and a photograph. That reconstruction has its own label, separate from the photographs of the ceramics.
 
 - [Henri Matisse](https://commons.wikimedia.org/wiki/File:Henri_Matisse,_1913,_photograph_by_Alvin_Langdon_Coburn.jpg), photographed by Alvin Langdon Coburn, 1913. New York Public Library, public domain.
 - [Margaret Boden](https://commons.wikimedia.org/wiki/File:Margaret_Boden_01.JPG), photographed by Bengt Oberger, 2015. The circular monochrome rendition is credited under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).

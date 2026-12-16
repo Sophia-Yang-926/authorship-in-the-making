@@ -59,9 +59,46 @@ def inventories():
         hashes[item] = digest
     needed = table("evidence/portfolio-files.tsv")
     owned = [r for r in needed if r["role"] != "context"]
-    assert len(needed) == 99 and len(owned) == 89
+    assert len(needed) == 137 and len(owned) == 117
     for r in owned:
         assert hashes[r["resource"]] == r["sha256"], r["portfolio"]
+    assert len({item["portfolio"] for item in needed}) == len(needed)
+    assert sum(r["role"] == "illustrative reconstruction" for r in needed) == 1
+    assert all(r["resource"] == "https://jimengyang.com/" + r["portfolio"]
+               for r in needed if r["role"] == "context")
+    series = read("evidence/study-plates.json")
+    assert len(series) == 29
+    local = {r["resource"]: r for r in owned}
+    for entry in series.values():
+        assert local[entry["resource"]]["sha256"] == entry["display_sha256"]
+    # Distinguish compressed public previews from the digests of the actual references.
+    root_hash = series["painting"]["source_sha256"]
+    seen = set()
+    for order in ("hvhv", "vhvh"):
+        first = series[order[0] + "1-shared"]
+        assert first["round"] == 1 and first["references"] == [root_hash]
+        assert first["requested"] == order[0].upper() and first["prompt"].strip()
+        seen.add(first["source_sha256"])
+        for branch in ("last", "both"):
+            parent = first
+            for step in (2, 3, 4):
+                record = series[f"{order}-{branch}-{step}"]
+                expected = [parent["source_sha256"]] + ([root_hash] if branch == "both" else [])
+                assert record["references"] == expected, record["resource"]
+                assert record["round"] == step and record["requested"] == order[step-1].upper()
+                assert record["prompt"].strip()
+                seen.add(record["source_sha256"])
+                parent = record
+    assert len(seen) == 14
+    studies = [series[f"review-{i}"] for i in range(1, 9)]
+    assert [s["reading"] for s in studies] == ["H", "V", "flat", "V", "V", "H", "V", "H"]
+    assert [s["round"] for s in studies if s["requested"] != s["reading"]] == [2, 3, 4]
+    for number, stage in enumerate(read("technical/training/history.json")["runs"], start=1):
+        example = series[f"training-{number}"]
+        assert (example["updates"], example["cumulative"]) == (stage["updates"], stage["total"])
+        assert any(row["id"] == example["artwork"] and row["input_sha256"] == example["source_sha256"]
+                   and (row["crop"] or [0, 0, 1, 1]) == example["window"] for row in stage["examples"])
+    print("Displayed studies    14 web outputs, seven reviews plus a translation, five training windows")
     early = table("evidence/translation/trials.tsv")
     assert len(early) == 13 and sum(r["cohort"] == "eight paintings" for r in early) == 8
     for r in early:
