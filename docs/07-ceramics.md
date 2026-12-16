@@ -2,6 +2,8 @@
 
 [Project overview](../README.md) · [Studio photographs and firing sequences](https://jimengyang.com/#project/authorship/clay)
 
+Changing media gave me another way to identify the visual relationships I wanted to keep. Comparing a selected image, a hand-painted surface and a fired tile distinguishes a new drawing decision from a change I first noticed after firing.
+
 I made sixteen round blanks in the shared WashU ceramics studio. I cut them from a slab, dried them on paper and hand-painted selected compositions. This record contains eight matched pairs of photographs. The number of blanks and the number of documented pairs describe different stages.
 
 | Cutting the clay | Drying the blanks | Painting a disc | Bisque shelf |

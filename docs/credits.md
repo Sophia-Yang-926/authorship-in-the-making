@@ -33,7 +33,7 @@ I used [Mayco Fundamentals underglaze](https://www.maycocolors.com/color/fired/f
 
 ## Images and assistance
 
-Sophia Yang made the original paintings, selected and revised the compositions, and painted the ceramic surfaces. The project used Gemini for digital translation and later composition proposals. ChatGPT assisted with code and some early layouts, including the bowl. The [workflow record](02-workflow.md) distinguishes these contributions from local rendering in ComfyUI.
+Sophia Yang made the original paintings, selected and revised the compositions, and painted the ceramic surfaces. The project used Gemini for digital translation and later composition proposals. AI-assisted programming contributed to the code and to early layout studies, including the bowl outline. The [workflow record](02-workflow.md) distinguishes these contributions from local rendering in ComfyUI.
 
 The [portfolio index](../evidence/portfolio-files.tsv) links to three portraits and seven tool and material symbols on the portfolio host. It also identifies two works reused from my project layout and eight strips of my handwriting originally used in *NOT MINE*. I used an image generation and editing tool to illustrate the [studio sequence](07-ceramics.md) from my sketches and a photograph. That reconstruction has its own label, separate from the photographs of the ceramics.
 

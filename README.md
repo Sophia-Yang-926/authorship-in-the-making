@@ -4,9 +4,9 @@
 
 [Illustrated portfolio](https://jimengyang.com/#project/authorship) · [Workflow](https://jimengyang.com/#project/authorship/directions) · [Evidence index](evidence/README.md) · [Reproduce the checks](docs/verification.md)
 
-An AI proposal can change the direction of a painting. A record of the final selection alone loses the distinction between a form the model introduced, a change I requested and a change I actually made.
+I built a painting workbench to help artists **explore unfamiliar directions and recognize their visual language**. In my studio I asked AI to rearrange the subjects of my paintings or give their visual relationships a new role. The difference between those two kinds of change helped me articulate what I wanted to develop.
 
-I built a workbench that links a proposal to **a particular version, a region of the image, my judgment and the resulting revision**. I use those records to study how my decisions enter the work. I also follow selected compositions onto clay, where the shape of the support and the firing introduce further changes.
+I compared each result with my initial intention, recorded a local observation and checked it against the image. Selected studies became the starting points for ceramic paintings. I trace authorship through **what I pursued, what I revised and what I repainted by hand**.
 
 ## One decision from proposal to fired tile
 
@@ -14,7 +14,7 @@ I built a workbench that links a proposal to **a particular version, a region of
 | :---: | :---: | :---: | :---: | :---: |
 | <img src="results/artworks/new_right-o.jpg" height="145" alt="Pink and violet flowers in a narrow field"> | <img src="evidence/inputs/b2c1680643242568.png" height="145" alt="Line drawing of flowers inside a bowl"> | <img src="evidence/outputs/bowl-035.png" height="145" alt="The bowl on an open pink ground"> | <img src="results/ceramics/painted-05.webp" height="145" alt="Painted round tile before clear glaze"> | <img src="results/ceramics/fired-05.webp" height="145" alt="Darkened leaves and yellow-green center after firing"> |
 
-In this early study, a coding assistant proposed the bowl. I held the prompt, drawing and seed fixed and raised the image reference weight from [0.20](evidence/graphs/bowl-020.json) to [0.35](evidence/graphs/bowl-035.json). I chose the second version for the space around its flowers, then shifted the stems to fit the rim. The darkening of the leaves became apparent only after firing. [Read the studio record](docs/07-ceramics.md).
+An early AI-assisted layout placed the flowers in a bowl. I kept the drawing, text, initial noise and personal LoRA strength (0.60) fixed. I increased the influence of the original painting from [0.20](evidence/graphs/bowl-020.json) to [0.35](evidence/graphs/bowl-035.json). I chose the second version for the space around its flowers, then shifted the stems to fit the rim. The darkening of the leaves became apparent only after firing. [Read the studio record](docs/07-ceramics.md).
 
 ## Research and implementation
 
@@ -32,6 +32,8 @@ The eight sections below follow the portfolio. The work developed through multip
 | [08 · Reflection](docs/08-limits.md) | Identify failed transfers, confounds and the next experiments. | [Recorded measurements](technical/study-record.json) |
 
 ## Findings from my studio
+
+- **Changing the subject helped me read the composition.** I kept both a new arrangement of lotus leaves and a landscape. Both moved contrast away from the center despite using less teal than a rejected study. The [four-image comparison](docs/04-composition.md#comparing-the-four-paintings) separates my reading of each image from measurements of its surface.
 
 - **A closer global match can lose a local relationship.** In *Lotus Leaves*, adjusting the midtones brought the reference closer to the painting. The resulting render lost much of the teal that had carried the eye across the composition. [Color analysis](docs/03-translation.md#checking-the-correction-in-a-render)
 - **A guide improved spatial agreement in four paired comparisons.** I measured both coverage of the proposed drawing and agreement of rendered edges with it. The scores describe placement. I reviewed the images separately for artistic value. [Layout test](docs/05-models.md#the-effect-of-a-guide)
@@ -52,6 +54,6 @@ The checks run offline after installation. They rebuild graph definitions, verif
 
 ## Scope
 
-This is a **single-artist practice study**. Gemini was used through a web browser. I transferred its text and layout data manually. Stable Diffusion 1.5 ran locally through ComfyUI. I trained the personal adapter separately. Feedback records do not automatically update model weights.
+This is a **single-artist practice study**. Gemini was used through a web browser. I transferred its text and layout data manually. Stable Diffusion 1.5 ran locally through ComfyUI. I trained the optional LoRA separately and used it in selected renders. I decide which feedback enters a new brief. Saving a note does not retrain a model.
 
 The [archive](evidence/README.md) includes the public artwork and process files used by the portfolio, selected workbench components, training scripts, inference graphs and measurements. The running service, model weights, full-resolution training corpus and private conversations are excluded. The earlier static prototype remains in the repository for historical context. The [personal portfolio](https://jimengyang.com/#project/authorship) presents the current project.

@@ -2,7 +2,7 @@
 
 [Project overview](../README.md) · [Annotated portfolio comparisons](https://jimengyang.com/#project/authorship/reading)
 
-I first simplify the photographed painting without changing its composition. The working hypothesis is that a flat study makes color relationships easier to inspect. A failed translation can remove the relationship under investigation, so the source stays available throughout the process.
+I translate the photographed painting into a flat color study before asking for a new composition. I want to vary the organization of the picture without requiring the generator to imitate incidental ridges of pigment or lighting. A line that crosses separate washes can be structurally important even when it is faint. I test it against the photograph before accepting the translation. A failed translation can remove the relationship under investigation, so the source stays available throughout the process.
 
 ## Instruction development
 

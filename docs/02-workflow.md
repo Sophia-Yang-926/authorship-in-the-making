@@ -15,7 +15,7 @@ The workflow separates the interpretation of a painting, the generation of alter
 
 ## Development sequence
 
-**Early studies.** I used web-based translations and explored compositions with programming assistance. For *Flowers and a Vessel*, the [flat study](../results/artworks/new_right-c1.jpg) and the reference actually used in the graph have different roles. ComfyUI received the original painting and a separately scripted guide. The position of the umbrellas in an early street study likewise came from a ChatGPT script. Neither example verifies an autonomous layout feature.
+**Early studies.** I used web-based translations and explored compositions with programming assistance. For *Flowers and a Vessel*, the [flat study](../results/artworks/new_right-c1.jpg) and the reference actually used in the graph have different roles. ComfyUI received the original painting and a separately scripted guide. An early street study also relied on a separate script to position its umbrellas. I subsequently incorporated editable layout proposals into the workbench.
 
 **Layout control.** Text alone left positions underspecified. I revised the instructions so the model could propose its own shapes and positions. The workbench saves the returned proposal and accepts editable geometry. [The interface](../technical/workbench/app/web-composition.tsx) and [path serializer](../technical/workbench/vector.mjs) show how those inputs become a drawing. A manual transfer can be checked against a saved file. It cannot authenticate the provider independently.
 

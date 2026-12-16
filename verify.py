@@ -59,7 +59,7 @@ def inventories():
         hashes[item] = digest
     needed = table("evidence/portfolio-files.tsv")
     owned = [r for r in needed if r["role"] != "context"]
-    assert len(needed) == 137 and len(owned) == 117
+    assert len(needed) == 138 and len(owned) == 118
     for r in owned:
         assert hashes[r["resource"]] == r["sha256"], r["portfolio"]
     assert len({item["portfolio"] for item in needed}) == len(needed)
@@ -242,6 +242,27 @@ def layouts():
     print("Layout F1 at 4 px   ", result)
 
 
+def lotus_comparison():
+    rows = read("evidence/lotus-comparison.json")
+    assert [row["id"] for row in rows] == [
+        "original", "04V1layout", "r17-layout-461204", "r31-layout-461204"]
+    for row in rows:
+        image = rgb(ROOT / row["file"])
+        assert image.shape[:2] == (row["height"], row["width"])
+        if row["id"] != "original":
+            assert np.array_equal(image, pixels(row["id"]))
+        result = weight(image)
+        cells = np.rot90(np.array(result["gridPct"]).reshape(3, 3), -1)
+        assert cells.ravel().tolist() == row["grid_pct_display_order"]
+        assert result["centerByScale"] == row["center_by_scale"]
+        _, a, b = np.moveaxis(lab(image), 2, 0)
+        hue = np.degrees(np.arctan2(b, a)) % 360
+        mask = (hue >= 155) & (hue < 230) & (np.hypot(a, b) >= 12)
+        assert int(mask.sum()) == row["teal_pixels"]
+        assert round(100 * int(mask.sum()) / mask.size, 5) == row["teal_pct"]
+    print("Lotus comparison    Four paintings, 36 cells, three scales and full-file teal counts")
+
+
 def revisions():
     leaves = RECORD["lotusLeaves"]
     reference = pixels("04V2layout")
@@ -314,5 +335,6 @@ if __name__ == "__main__":
     training()
     readings()
     layouts()
+    lotus_comparison()
     revisions()
     local_edits()

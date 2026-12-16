@@ -66,11 +66,24 @@ In the [initial renders](../evidence/baselines.tsv), the prompt described the la
 
 In the revised blind comparison I recognized [the new leaf arrangement](../evidence/proposals/r17.json) as vertical and [the landscape](../evidence/proposals/r31.json) as horizontal. I retained both. R31 **reused the geometry of [R16](../evidence/proposals/r16.json)** while revising the words. I count these as two renders of a single layout. The proposals have different histories, so their artistic comparison cannot isolate direction as a causal variable.
 
-## A diagnostic for a heavy center
+## Comparing the four paintings
 
-I measured multiscale contrast to flag compositions worth inspecting. The [calculation](../technical/workbench/measure.py) scales the short side to 192 samples, converts to CIELAB and takes the magnitude of differences between Gaussian smoothings at three scale pairs. It normalizes each map and averages them before summing a 3 × 3 grid.
+I first described my reaction to the images. The loop in the draft I rejected kept drawing my attention back to the center. I asked for a different distribution of emphasis. With the labels hidden, I recognized a vertical change in the rearranged leaves and a horizontal change in the landscape. I then compared two observable properties of the four images.
 
-The center cell accounted for 16.099% in the rejected V1 layout, 9.602% in R17 and 6.847% in R31. [All regional shares](../evidence/contrast.json) are available. These are descriptive comparisons across different compositions. A high-contrast region can matter less to a person than a recognizable object. I have no gaze measurements and do not classify centered compositions as errors.
+| Image | File size in pixels | Center share of contrast | Teal pixels | Teal area |
+| --- | ---: | ---: | ---: | ---: |
+| [Original painting](../evidence/plates/studies/lotus-source.jpg) | 640 × 1200 | 12.15% | 83,497 | 10.87% |
+| [Rejected central loop](../evidence/outputs/04V1layout.png) | 512 × 896 | 16.10% | 21,939 | 4.78% |
+| [Vertical, R17](../evidence/plates/trials/lotus-vertical.png) | 512 × 896 | 9.60% | 18,371 | 4.00% |
+| [Horizontal, R31](../evidence/plates/trials/lotus-horizontal.png) | 512 × 896 | 6.85% | 8,673 | 1.89% |
+
+**Distribution of contrast.** I used the [workbench calculation](../technical/workbench/measure.py) on each recorded file. I scaled the shorter side to 192 samples, converted to CIELAB and compared Gaussian smoothings at three pairs of scales (1 and 5, 3 and 13, 7 and 27). I normalized each difference map by its sum, averaged the three maps and divided the result into nine regions. The displayed maps rotate the cells clockwise with the images. The center held the highest share only in the rejected draft.
+
+**Teal area.** I counted every pixel with a CIELAB hue from 155° inclusive to 230° exclusive and chroma at least 12. The denominator is the pixel count of each linked file. The earlier [calibration test](03-translation.md) uses a different pair and a sampled grid. The dot maps on the portfolio divide each displayed image into 68 columns of nearly square patches. Dot area is proportional to the fraction of teal in a patch. The measurements use the original pixels before display scaling.
+
+**Interpretation.** Both studies I kept distributed contrast away from the center even though each contained less teal than the rejected draft. In one I could still follow the stems. In the other I saw a field of water. I assigned the two directions from the role of the forms. The measurements describe these files and cannot classify a subject, measure gaze or establish why I liked an image. The original is a photograph and the three generated images have different layouts and prompts. This is a retrospective comparison in one artist’s practice.
+
+[Four image records](../evidence/lotus-comparison.json) · [Other regional data](../evidence/contrast.json) · [Recompute the measurements](../verify.py)
 
 ## An unsuccessful change of rule
 

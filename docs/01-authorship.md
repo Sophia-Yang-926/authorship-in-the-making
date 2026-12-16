@@ -2,7 +2,7 @@
 
 [Project overview](../README.md) · [Portfolio chapter](https://jimengyang.com/#project/authorship/language)
 
-My unit of analysis is a **revision**. A model can introduce an idea I did not anticipate. I may reject it, develop one part, or adopt the relationship it suggests while changing the subject. I document both the source of the proposal and the consequences of my response.
+I investigate how artists might use AI to develop unfamiliar compositions while recognizing their own visual language. My unit of analysis is a **revision**. A model can introduce an idea I did not anticipate. I may reject it, develop one part, or adopt the relationship it suggests while changing the subject. I document both the source of the proposal and the consequences of my response.
 
 I distinguish three claims. **Authorship** concerns a contribution to the expression of the work. **Creative agency** concerns my ability to challenge a suggestion and act on that challenge. **Copyright** is a separate legal determination. The U.S. Copyright Office’s [report on copyrightability](https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf) (2025) discusses the degree of human control over expressive elements. A workbench log cannot settle the legal status of an image.
 
@@ -10,9 +10,9 @@ I distinguish three claims. **Authorship** concerns a contribution to the expres
 
 | Source | Principle | Consequence for the study |
 | --- | --- | --- |
-| Henri Matisse, *Notes of a Painter*, La Grande Revue, 1908. [English text](https://assets.moma.org/documents/moma_catalogue_1903_300086892.pdf#page=33) | The positions, relative sizes and intervals of forms contribute to expression. | I record relationships between marks even when the object changes. |
-| Margaret A. Boden, [Creativity and Artificial Intelligence](https://www.sciencedirect.com/science/article/pii/S0004370298000551), Artificial Intelligence 103, 1998 | Exploring possibilities within constraints differs from transforming the constraints. | I distinguish rearrangement from a change in the role of a form. Vertical and horizontal are my studio terms. |
-| Lucy A. Suchman, [Plans and Situated Actions](https://assets.cambridge.org/97805213/37397/frontmatter/9780521337397_frontmatter.pdf), Cambridge University Press, 1987 | People revise their actions in response to situated events. | I preserve the original brief and later response, including changes of mind. |
+| Henri Matisse, *Notes of a Painter*, La Grande Revue, 1908. [English text](https://assets.moma.org/documents/moma_catalogue_1903_300086892.pdf#page=33) | The positions, relative sizes and intervals of forms contribute to expression. | I trace where a line crosses a wash and compare the spacing between marks. Those relationships give me something specific to preserve or change. |
+| Margaret A. Boden, [Creativity and Artificial Intelligence](https://www.sciencedirect.com/science/article/pii/S0004370298000551), Artificial Intelligence 103, 1998 | Exploring possibilities within constraints differs from transforming the constraints. | I request a rearrangement within a subject and a change in what a form does. I call these vertical and horizontal exploration. |
+| Lucy A. Suchman, [Plans and Situated Actions](https://assets.cambridge.org/97805213/37397/frontmatter/9780521337397_frontmatter.pdf), Cambridge University Press, 1987 | People revise their actions in response to situated events. | I keep my first request, the image, my response and its revision together. I can compare the direction requested with the direction I saw. |
 | Nono Martínez Alonso, [Suggestive Drawing](https://nono.ma/suggestive-drawing), Harvard GSD, 2017 | A computational tool can respond to an artist’s mark with a suggestion. | I trace the artist’s next intervention and compare its intended and observed effects. |
 
 ## An example of shared initiative

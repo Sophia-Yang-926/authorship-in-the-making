@@ -31,7 +31,11 @@ All four comparisons improved at four pixels. They concern two paintings with re
 
 ## Personal LoRA
 
-I froze the base network and trained rank-4 adapters on the query, key, value and output projections of attention. The pilot updated **797,184 parameters**. Seven paintings were training examples, two supported development and one was held out. The [training record](../technical/training-record.json), [checkpoint comparison](../technical/checkpoint-comparison.json) and [weight conversion](../technical/convert_for_comfy.py) document distinct steps. Incomplete adapter loads were excluded after checking tensor names and scaling.
+A LoRA is a small set of learned adjustments I can switch on or off when I generate an image. I wanted to test whether it could carry my use of a line across a transparent wash into a different composition. My [two bowl studies](07-ceramics.md#flowers-and-a-vessel) both used the early LoRA at strength 0.60. I changed the reference influence between the two studies. The retained *Lotus Leaves* studies R17 and R31 and *Fish* R42 used no personal LoRA.
+
+**During training**, I add noise to an encoded painting and measure the model’s prediction error. One update is a single adjustment to the LoRA using that error. The same example can contribute to many updates. **During generation**, strength determines how strongly those learned adjustments influence a new image. It has a separate control from the influence of the reference painting. **During review**, I hide those settings until after recording a preference.
+
+I kept the original network unchanged and trained rank-4 adapters on the query, key, value and output projections of attention. The first experiment updated **797,184 parameters**. Seven paintings were training examples, two supported development and one was held out. The [training record](../technical/training-record.json), [checkpoint comparison](../technical/checkpoint-comparison.json) and [weight conversion](../technical/convert_for_comfy.py) document distinct steps. Incomplete adapter loads were excluded after checking tensor names and scaling.
 
 | Base | 40 updates | 80 updates | 120 updates |
 | --- | --- | --- | --- |
@@ -49,7 +53,7 @@ I rendered the same prompt at seed 806412. Changes in the length of the fruit sh
 | Broader range of paintings | 200 | 1,060 | [Additional paintings](../technical/training/more-paintings.py) |
 | Overlapping forms | 240 | 1,300 | [Overlap trainer](../technical/training/overlap.py) |
 
-The [five-stage record](../technical/training/history.json) contains 17 distinct paintings and 44 distinct image and crop combinations. Crops share a source. The pilot and separate duration tests are excluded from the cumulative count. *Colored Stones* was available during development. It is unsuitable as an independent test of generalization even when excluded from gradient updates.
+The [five-stage record](../technical/training/history.json) contains 17 distinct paintings and 44 distinct image and crop combinations. Crops share a source. The first experiment and separate duration tests are excluded from the cumulative count. *Colored Stones* was available during development. It is unsuitable as an independent test of generalization even when excluded from gradient updates.
 
 ### Matching the displayed examples to the training data
 
