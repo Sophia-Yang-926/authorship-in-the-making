@@ -1,17 +1,28 @@
 # 02 · Co-creation workflow
 
-[Project overview](../README.md) · [Six-stage visual guide](https://jimengyang.com/#project/authorship/directions)
+[Project overview](../README.md) · [Six-stage visual guide](https://jimengyang.com/#project/authorship/archive)
 
 The workflow separates the interpretation of a painting, the generation of alternatives and the evaluation of a specific revision. An artist can return to a previous version whenever a proposed change erases a relationship they want to keep.
 
 | Stage | Artist’s input and decision | Technical operation | Result available for review |
 | --- | --- | --- | --- |
-| 1. Photograph and translate | Supply a painting and approve, revise or reject the translation. | Gemini receives a photograph and written instructions in the web interface. | [Original previews and adopted flat studies](../evidence/translation/adopted.tsv) |
-| 2. Read line and color | Locate a mark and decide whether it is structurally important. | Compare its endpoints, spacing, lightness, overlap and neighboring colors. Look for another occurrence or exception. | [Image analysis](../technical/workbench/lib/visual-reading.ts) and [recorded samples](../evidence/readings.json) |
-| 3. Propose a composition | Set the scope of change and review a proposal before rendering. | Gemini proposes the arrangement. I manually transfer its words and coordinates. The workbench validates them. | [Web instructions](../technical/workbench/lib/web-composition.ts), [path validation](../technical/workbench/lib/spatial-plan.mjs) and [proposals](../evidence/proposals/) |
-| 4. Render locally | Choose the reference, review the guide and set the edit boundary. | Python builds a ComfyUI graph for Stable Diffusion 1.5, with optional image, edge and mask inputs. | [Graph builder](../technical/workbench/generation_engine.py), [recipes](../evidence/recipes.json) and [saved outputs](../evidence/runs.tsv) |
-| 5. Compare and revise | Describe a choice before inspecting measurements. Decide how far the observation should carry. | The review tool associates a file fingerprint, region, comment and measurements. A selected observation can inform a new brief. | [Decision logic](../technical/workbench/ledger.mjs), [revision instructions](../technical/workbench/revision-brief.mjs) and [comparison tool](../technical/workbench/review.html) |
-| 6. Repaint on clay | Recompose by hand, mix colors and choose when to fire. | Photograph underglaze and the fired surface separately. | [Paired photographs](07-ceramics.md) |
+| [Photograph and translate](https://jimengyang.com/#project/authorship/reading) | Supply a painting and approve, revise or reject the translation. | Gemini receives a photograph and written instructions in the web interface. | [Original previews and adopted flat studies](../evidence/translation/adopted.tsv) |
+| [Analyze](https://jimengyang.com/#project/authorship/line-color) | Locate a mark and decide whether it is structurally important. | Compare its endpoints, spacing, lightness, overlap and neighboring colors. Look for another occurrence or exception. | [Image analysis](../technical/workbench/lib/visual-reading.ts) and [recorded samples](../evidence/readings.json) |
+| [Compose](https://jimengyang.com/#project/authorship/tools) | Set the scope of change and review a proposal before rendering. | Gemini proposes the arrangement. I manually transfer its words and coordinates. The workbench validates them. | [Web instructions](../technical/workbench/lib/web-composition.ts), [path validation](../technical/workbench/lib/spatial-plan.mjs) and [proposals](../evidence/proposals/) |
+| [Render](https://jimengyang.com/#project/authorship/models) | Choose the reference, review the guide and set the edit boundary. | Python builds a ComfyUI graph for Stable Diffusion 1.5, with optional image, edge and mask inputs. | [Graph builder](../technical/workbench/generation_engine.py), [recipes](../evidence/recipes.json) and [saved outputs](../evidence/runs.tsv) |
+| [Revise](https://jimengyang.com/#project/authorship/workbench) | Describe a choice before inspecting measurements. Decide how far the observation should carry. | The review tool associates a file fingerprint, region, comment and measurements. A selected observation can inform a new brief. | [Decision logic](../technical/workbench/ledger.mjs), [revision instructions](../technical/workbench/revision-brief.mjs) and [comparison tool](../technical/workbench/review.html) |
+| [Repaint and fire](https://jimengyang.com/#project/authorship/clay) | Recompose by hand, mix colors and choose when to fire. | Photograph underglaze and the fired surface separately. | [Paired photographs](07-ceramics.md) |
+
+## Inside the review tool
+
+In [Colored Stones](https://jimengyang.com/#project/authorship/stones) I compared two proposals and wrote down my first impression. I then enlarged corresponding regions and asked whether edge contrast explained my choice. The three views come from my Chinese-language workbench.
+
+| [Observe](../evidence/plates/workbench/observe.jpg) | [Interpret](../evidence/plates/workbench/compare.jpg) | [Respond](../evidence/plates/workbench/respond.jpg) |
+| --- | --- | --- |
+| ![Original, selected R32 and rejected R34](../evidence/plates/workbench/observe.jpg) | ![Registered details from the same area](../evidence/plates/workbench/compare.jpg) | ![Reference, R34 and the technical revision R39](../evidence/plates/workbench/respond.jpg) |
+| I preferred how the planes and diagonals held together in R32. | The share of adjacent pairs differing by at least 12 lightness units was higher in R34. | I tested the criticism on R34. R39 remained unrated. |
+
+The images in the third view have different roles from those in the first two. [The measurements](06-feedback.md#counterexamples) distinguish my selection from the subsequent technical test.
 
 ## Development sequence
 

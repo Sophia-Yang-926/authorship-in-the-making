@@ -6,9 +6,25 @@ I can prefer the background of one version and the contours of another. A single
 
 The [review ledger](../technical/workbench/ledger.mjs) stores the file identity, first response, selected region and later readings. The [measurement module](../technical/workbench/lens.mjs) describes color, contrast and spatial distribution. These values help me formulate an interpretation that I can reject. A confirmed observation can be used in a [subsequent brief](../technical/workbench/revision-brief.mjs). The artist decides whether it applies. Automatic preference learning across artists has not been tested.
 
+## Trying one judgment on a new work
+
+My original notes remain bound to the image I reviewed. In the local workbench I can now select a reason from a comparison, including one in which I rejected both drafts. I can write a new instruction that applies to a different painting. It has three parts.
+
+| Condition | Intended relationship | Exception |
+| --- | --- | --- |
+| Where two translucent shapes overlap | Preserve a boundary that helps me see which form is closer | Let the edge disappear where I intend the forms to merge |
+
+This example illustrates the interface. It is not a participant quotation.
+
+1. The artist previews the exact instruction, selects a different work and identifies one target draft. The source record stays unchanged.
+2. The first reading of the new work contains no instruction. If the artist confirms again, the second question asks Gemini to locate evidence and exceptions before using it in either a vertical or horizontal proposal. The artist handles the web exchange manually.
+3. The local handoff checks the source record, latest reading, file fingerprints and wording. A deleted or changed source requires a fresh decision. The browser handoff expires after 30 minutes. The local service records the use with the proposal and blocks a second proposal under the same approval.
+
+[Source](../technical/workbench/judgment.mjs) and [tests](../technical/workbench/tests/judgment.test.mjs) cover the transfer checks. The browser and server integration runs in the local studio. I checked that path with synthetic notes and a local prompt, without submitting it to an image model. Whether this helps the painter is a [separate experiment](08-limits.md#tests-i-would-run-next).
+
 ## Lotus Leaves and the placement of accents
 
-My initial note asked for touches of pale yellow and orange. I preferred the second revision because the color varied, returned across the image and made one passage more intricate. The [reference](../evidence/plates/trials/lotus-reference.png) is the guided second proposal from the [composition study](04-composition.md).
+[Compare three linked details](https://jimengyang.com/#project/authorship/revision) in the landscape view. My initial note asked for touches of pale yellow and orange. I preferred the second revision because the color varied, returned across the image and made one passage more intricate. The [reference](../evidence/plates/trials/lotus-reference.png) is the guided second proposal from the [composition study](04-composition.md).
 
 | Revision | Direct input | Left | Middle | Right | Total changed |
 | --- | --- | ---: | ---: | ---: | ---: |
@@ -43,7 +59,7 @@ Each pixel is compared with the target assigned to its region. [The computation]
 
 ## Revising a silhouette
 
-I wanted the turquoise water in [R35](../evidence/plates/trials/fish-a.png), but the enclosed shapes no longer read as separate fish. Another draft had a more legible creature and an overly sparse background. I kept the background judgment separate from the subject judgment.
+[Compare the water, the mask and both drawings](https://jimengyang.com/#project/authorship/fish). I wanted the turquoise water in [R35](../evidence/plates/trials/fish-a.png), but the enclosed shapes no longer read as separate fish. Another draft had a more legible creature and an overly sparse background. I kept the background judgment separate from the subject judgment.
 
 I returned the problem to Gemini. [R41](../evidence/proposals/r41.json) still enclosed the bodies in one outline. After reviewing that render, Gemini returned a different [prompt and paths for R42](../evidence/proposals/r42.json). I ran both on the R35 image. R41 was evidence for the feedback, while R35 remained the pixel source for R42. The shared seed was 112916, the denoise setting 0.86, the image weight 0.60 and edge strength 0.50. Personal LoRA was disabled.
 

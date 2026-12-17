@@ -2,7 +2,7 @@
 
 **Sophia Yang** · Painting, human–AI interaction and ceramics · 2026–present
 
-[Illustrated portfolio](https://jimengyang.com/#project/authorship) · [Workflow](https://jimengyang.com/#project/authorship/directions) · [Evidence index](evidence/README.md) · [Reproduce the checks](docs/verification.md)
+[Illustrated portfolio](https://jimengyang.com/#project/authorship) · [Six-stage guide](https://jimengyang.com/#project/authorship/archive) · [Evidence index](evidence/README.md) · [Reproduce the checks](docs/verification.md)
 
 I built a painting workbench to help artists **explore unfamiliar directions and recognize their visual language**. In my studio I asked AI to rearrange the subjects of my paintings or give their visual relationships a new role. The difference between those two kinds of change helped me articulate what I wanted to develop.
 
@@ -18,18 +18,18 @@ An early AI-assisted layout placed the flowers in a bowl. I kept the drawing, te
 
 ## Research and implementation
 
-The eight sections below follow the portfolio. The work developed through multiple iterations. The ceramic studies and the later software tests belong to different stages of that development.
+The portfolio has eight chapters. The [six steps of the studio workflow](docs/02-workflow.md) span chapters 03 to 07. Chapter 03 includes both translation and visual analysis. The work developed through multiple iterations. The ceramic studies and the later software tests belong to different stages of that development.
 
 | Section | Research focus | Inspect the evidence |
 | --- | --- | --- |
 | [01 · Authorship](docs/01-authorship.md) | Attribute the proposal, the artist’s response and its visible consequences separately. | [Decision records](evidence/decisions.tsv) |
-| [02 · Co-creation workflow](docs/02-workflow.md) | Move between a painting, a model proposal, a local render and a studio decision. | [Workbench source](technical/workbench/) |
+| [02 · Co-creation workflow](docs/02-workflow.md) | Compare the original, the selected study and a new test of a rejected draft. | [Inside the workbench](https://jimengyang.com/#project/authorship/stones) and [source guide](technical/workbench/) |
 | [03 · Visual language](docs/03-translation.md) | Distinguish hatching from texture and test color across overlapping washes. | [Four instruction sets](technical/skills/) and [ten adopted translations](evidence/translation/adopted.tsv) |
 | [04 · Composition](docs/04-composition.md) | Rearrange a subject or give a familiar relationship a new function. | [Repeated transformations](docs/04-composition.md#repeated-transformation-on-the-gemini-website), [proposals](evidence/proposals/) and [layout records](evidence/guides.json) |
 | [05 · Rendering and training](docs/05-models.md) | Separate reference guidance, geometry and learned weights in paired tests. | [Training history](technical/training/history.json) and [twelve-image review](evidence/stones-screen.tsv) |
-| [06 · Feedback and revision](docs/06-feedback.md) | Bind feedback to its source image and verify the scope of a local edit. | [Review logic](technical/workbench/ledger.mjs) and [masked revision](technical/workbench/structure.py) |
+| [06 · Feedback and revision](docs/06-feedback.md) | Bind feedback to its source image and verify the scope of a local edit. | [Fish revisions](https://jimengyang.com/#project/authorship/fish), [Lotus details](https://jimengyang.com/#project/authorship/revision) and [decision records](technical/workbench/ledger.mjs) |
 | [07 · Ceramic transfer](docs/07-ceramics.md) | Trace decisions made at the rim and changes observed after firing. | [Eight before-and-after pairs](results/ceramics/) |
-| [08 · Reflection](docs/08-limits.md) | Identify failed transfers, confounds and the next experiments. | [Recorded measurements](technical/study-record.json) |
+| [08 · Reflection](docs/08-limits.md) | Examine which aspects of the method transferred to other artists. | [Four facilitated sessions](https://jimengyang.com/#project/authorship/study) and [one-use instruction](technical/workbench/judgment.mjs) |
 
 ## Findings from my studio
 
@@ -39,6 +39,12 @@ The eight sections below follow the portfolio. The work developed through multip
 - **A guide improved spatial agreement in four paired comparisons.** I measured both coverage of the proposed drawing and agreement of rendered edges with it. The scores describe placement. I reviewed the images separately for artistic value. [Layout test](docs/05-models.md#the-effect-of-a-guide)
 - **An edit can respect a boundary and still miss its target.** Seven masked *Fish* renders preserved every exterior pixel. In a separate color experiment, 98.33% of selected pixels moved closer to their targets and 44.09% reached my tolerance. [Local tests](docs/06-feedback.md)
 - **Personal LoRA remains experimental.** In a review with settings hidden, the study I singled out used both guidance inputs with the personal adapter disabled. Repeated training has yet to establish transfer of my decisions to a new painting. [Adapter experiments](docs/05-models.md#personal-lora)
+
+## What changed after four artist sessions
+
+I operated the workbench in four individual sessions. Three artists and I could compare a proposal with the artist’s response. One session stopped before an image was available. The [anonymized findings](docs/08-limits.md#four-individual-sessions) show why the same method of tracking decisions needs different criteria for each artist.
+
+I added an [artist-approved instruction for a new painting](docs/06-feedback.md#trying-one-judgment-on-a-new-work). Even a declined draft can help an artist identify a relationship, a condition and an exception. I verified the handoff with synthetic notes. Its effect on later paintings remains untested.
 
 ## Running the audit
 
@@ -54,6 +60,6 @@ The checks run offline after installation. They rebuild graph definitions, verif
 
 ## Scope
 
-This is a **single-artist practice study**. Gemini was used through a web browser. I transferred its text and layout data manually. Stable Diffusion 1.5 ran locally through ComfyUI. I trained the optional LoRA separately and used it in selected renders. I decide which feedback enters a new brief. Saving a note does not retrain a model.
+The image experiments document **my own studio practice**. The facilitated sessions extend the qualitative inquiry. The measurements below each experiment refer to my work. Gemini was used through a web browser. I transferred its text and layout data manually. Stable Diffusion 1.5 ran locally through ComfyUI. I trained the optional LoRA separately and used it in selected renders. I decide which feedback enters a new brief. Saving a note does not retrain a model.
 
 The [archive](evidence/README.md) includes the public artwork and process files used by the portfolio, selected workbench components, training scripts, inference graphs and measurements. The running service, model weights, full-resolution training corpus and private conversations are excluded. The earlier static prototype remains in the repository for historical context. The [personal portfolio](https://jimengyang.com/#project/authorship) presents the current project.

@@ -1,6 +1,6 @@
 # Workbench source guide
 
-[Research overview](../../README.md) · [Six stages in the portfolio](https://jimengyang.com/#project/authorship/directions) · [Verification instructions](../../docs/verification.md)
+[Research overview](../../README.md) · [Six stages in the portfolio](https://jimengyang.com/#project/authorship/archive) · [Verification instructions](../../docs/verification.md)
 
 The workbench keeps three kinds of evidence separate. The proposal records the change requested. The graph records what the renderer received. The review records what I saw in the resulting image. Keeping the three together makes a mistaken interpretation visible.
 
@@ -14,12 +14,16 @@ The page opens with no sample answers. It computes locally, stores the review in
 
 | Stage | Source | What to inspect |
 | --- | --- | --- |
-| 1. Photograph and translate | [Instructions](../skills/) · [Preflight](preflight.py) · [Calibration](calibrate.cjs) | Record the source and the translation as separate versions. Check a tonal correction against a subsequent render. |
-| 2. Read line and color | [Reading brief](lib/reading-brief.ts) · [Visual evidence](lib/visual-evidence.ts) · [Reading session](lib/reading-session.ts) | Associate an observation with a location in the image. Preserve uncertainty and counterexamples alongside the reading. |
-| 3. Propose a composition | [Web handoff](lib/web-composition.ts) · [Path validation](lib/spatial-plan.mjs) · [Vector serialization](vector.mjs) | Inspect the suggested relationship and retain the geometry returned by the proposal. Check that the paths can be parsed before using them. |
-| 4. Render locally | [Base graph](generation_engine.py) · [Color graph](palette.py) · [Structural edit](structure.py) | Trace the reference, drawing, seed and mask to the corresponding nodes in a saved ComfyUI graph. |
-| 5. Compare and revise | [Review ledger](ledger.mjs) · [Measurements](lens.mjs) · [Revision brief](revision-brief.mjs) | Separate the first response from the measurements. Match a comment to the version that prompted it before it informs a new brief. |
-| 6. Repaint on clay | [Studio account](../../docs/07-ceramics.md) · [Paired photographs](../../results/ceramics/) | Follow the choice of a render into a hand-painted revision. The material decisions have a photographic record. |
+| [Photograph and translate](https://jimengyang.com/#project/authorship/reading) | [Instructions](../skills/) · [Preflight](preflight.py) · [Calibration](calibrate.cjs) | Record the source and the translation as separate versions. Check a tonal correction against a subsequent render. |
+| [Analyze](https://jimengyang.com/#project/authorship/line-color) | [Reading brief](lib/reading-brief.ts) · [Visual evidence](lib/visual-evidence.ts) · [Reading session](lib/reading-session.ts) | Associate an observation with a location in the image. Preserve uncertainty and counterexamples alongside the reading. |
+| [Compose](https://jimengyang.com/#project/authorship/tools) | [Web handoff](lib/web-composition.ts) · [Path validation](lib/spatial-plan.mjs) · [Vector serialization](vector.mjs) | Inspect the suggested relationship and retain the geometry returned by the proposal. Check that the paths can be parsed before using them. |
+| [Render](https://jimengyang.com/#project/authorship/models) | [Base graph](generation_engine.py) · [Color graph](palette.py) · [Structural edit](structure.py) | Trace the reference, drawing, seed and mask to the corresponding nodes in a saved ComfyUI graph. |
+| [Revise](https://jimengyang.com/#project/authorship/workbench) | [Review ledger](ledger.mjs) · [Measurements](lens.mjs) · [Revision brief](revision-brief.mjs) | Separate the first response from the measurements. Match a comment to the version that prompted it before it informs a new brief. |
+| [Repaint and fire](https://jimengyang.com/#project/authorship/clay) | [Studio account](../../docs/07-ceramics.md) · [Paired photographs](../../results/ceramics/) | Follow the choice of a render into a hand-painted revision. The material decisions have a photographic record. |
+
+## A judgment from another painting
+
+The local studio has a separate [transfer module](judgment.mjs). A review can supply a reason even if the artist declined both images. The artist selects a reason, writes a new instruction and chooses a different work. The module checks the source revision, the target files and the exact wording before the second question. The original comment and artwork stay out of that question. The [tests](tests/judgment.test.mjs) use synthetic records. This source excerpt contains the checks and prompt wording. The standalone review page above remains a separate browser tool.
 
 ## A reproducible example
 

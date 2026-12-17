@@ -59,7 +59,11 @@ def inventories():
         hashes[item] = digest
     needed = table("evidence/portfolio-files.tsv")
     owned = [r for r in needed if r["role"] != "context"]
-    assert len(needed) == 138 and len(owned) == 118
+    assert len(needed) == 145 and len(owned) == 121
+    assert sum(r["chapters"] == "Support" for r in needed) == 3
+    assert {r["portfolio"] for r in owned if r["portfolio"].startswith("assets/authorship/workbench/")} == {
+        f"assets/authorship/workbench/{name}.jpg" for name in ("observe", "compare", "respond")
+    }
     for r in owned:
         assert hashes[r["resource"]] == r["sha256"], r["portfolio"]
     assert len({item["portfolio"] for item in needed}) == len(needed)
