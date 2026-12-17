@@ -15,9 +15,9 @@ The workflow separates the interpretation of a painting, the generation of alter
 
 ## Inside the review tool
 
-In [Colored Stones](https://jimengyang.com/#project/authorship/stones) I compared two proposals and wrote down my first impression. I then enlarged corresponding regions and asked whether edge contrast explained my choice. The three views come from my Chinese-language workbench.
+In [Colored Stones](https://jimengyang.com/#project/authorship/stones) I compared two proposals and wrote down my first impression. I then enlarged corresponding regions and asked whether edge contrast explained my choice. The English portfolio presents this saved review using the original painting and the three studies. The images below document the Chinese interface I used in the studio.
 
-| [Observe](../evidence/plates/workbench/observe.jpg) | [Interpret](../evidence/plates/workbench/compare.jpg) | [Respond](../evidence/plates/workbench/respond.jpg) |
+| [Compare](../evidence/plates/workbench/observe.jpg) | [Inspect](../evidence/plates/workbench/compare.jpg) | [Revise](../evidence/plates/workbench/respond.jpg) |
 | --- | --- | --- |
 | ![Original, selected R32 and rejected R34](../evidence/plates/workbench/observe.jpg) | ![Registered details from the same area](../evidence/plates/workbench/compare.jpg) | ![Reference, R34 and the technical revision R39](../evidence/plates/workbench/respond.jpg) |
 | I preferred how the planes and diagonals held together in R32. | The share of adjacent pairs differing by at least 12 lightness units was higher in R34. | I tested the criticism on R34. R39 remained unrated. |
