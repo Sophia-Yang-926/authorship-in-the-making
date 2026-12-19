@@ -6,18 +6,39 @@ I began by trying to teach a model how I paint. Comparing its proposals helped m
 
 ## Four individual sessions
 
-I met separately with four artists starting in October. Each brought their own work. I operated the workbench and we interpreted the material together. These are anonymized paraphrases from my notes, shared with permission. [The portfolio](https://jimengyang.com/#project/authorship/study) pairs each account with a proposed test.
+I wanted to see which parts of my method for tracing authorship would carry across practices. Four artists each brought three of their own paintings. We met individually from October through late November 2026. I explained the study, obtained signed consent and gave a short demonstration.
 
-**I could trace a proposal, the artist’s response and the reason for it in three sessions. The criteria for visual language varied.** I could recognize my own lines after exchanging swans for theater seats. Another painter needed a plausible everyday subject before the proposal felt like their work.
+### Observation and discussion
+
+| Typical sequence | My role | What I could trace |
+| --- | --- | --- |
+| First trial, about 60 minutes | I facilitated the workflow, observed and took handwritten notes without directing the artistic choices. | What the artist attended to before hearing my interpretation. |
+| Image-based discussion, about 30 minutes | I asked which elements the artist would keep, change or reject and why. I then shared my own reading. | A reason for a decision, including disagreements between us. |
+| Second trial, about 60 minutes, followed by feedback | We revisited the issues raised in discussion and reviewed what the artist wanted to carry forward. | How an idea developed after a conversation that I took part in. |
+
+The times describe the usual sequence. One trial ended in mid-October during generation of a new composition. The number of proposals varied with each artist’s pace and the time the model took to respond. I compared decisions within each case. A single draft could contribute an idea even when the artist set the whole image aside.
+
+### Four accounts
+
+I reconstructed these accounts in English from my notes. The artists agreed to anonymous summaries. Their original photographs and signed forms remain private. The [portfolio](https://jimengyang.com/#project/authorship/study) uses approved AI variations derived from their work as visual identifiers. These same variations served as references for separate technical checks in December.
 
 | What the artist kept or set aside | What I learned | Proposed test |
 | --- | --- | --- |
 | The palette felt familiar. The scenes did not. The images could prompt a new direction, though the artist declined them as painting references. | Choosing a subject from daily life can be part of a visual language. | With palette and seed fixed, compare scenes proposed with and without an everyday constraint. Have the artist judge plausibility and surprise separately before identifying the condition. |
 | The artist declined the generated image. Describing where swirls should give way to precise edges revealed an intuitive habit of adjusting abstraction to the subject. | A decision can remain useful after the image is discarded. | Before revealing suggestions, ask the artist to mark edges in a new painting. Compare those marks with paired trials using and omitting an approved instruction. Ask which changes matter and which exceptions were missed. |
 | The artist welcomed the reading of translucent paint. A large composition could not simply shrink to fit the available clay surface. | Size and brush clearance change the initial layout problem. | Compare a direct reduction and a recomposition at actual tile size. Record closed gaps and whether the chosen overlaps remain legible. |
-| Repeated errors with sensitive content interrupted one session. No image was available to judge. The artist raised concerns about privacy and access. | A missing proposal provides no preference evidence. The cause of the errors remains uncertain. | Test the stop, private-note and failure paths with neutral examples. Verify what stays local, what can be discarded and that no rejection is inferred. |
+| The artist reviewed a flat study, refined the color relationships and rewrote the prompt for a specific subject. Some attempts involving sensitive content triggered explicit restrictions. Other errors had no clear cause. No new composition was available. | I could still trace the color edits. The missing output tells me nothing about how the artist would have judged a new composition. The artist also raised concerns about access and privacy. | Preserve earlier edits across a restriction, an error or a voluntary stop. Verify that only a decision about an available draft can register as a rejection. |
 
-These joint reviews cannot establish that others begin with composition, share my concern about local and global relationships, or independently reconstruct who contributed a particular mark. I did not count the interrupted session as a rejection or infer that the other three artists repainted a final image.
+### What transfers
+
+I could trace what an artist wanted to retain, where a suggestion diverged from that intention and what the artist chose to do next. **The method traveled across practices. The criteria came from each artist.** Subject matter, the degree of abstraction and the scale of a surface each changed the meaning of a successful translation. The interrupted trial revealed how counting only completed images would exclude decisions made at earlier stages.
+
+### What this design leaves open
+
+- **Influence of the discussion.** My interpretation may have shaped the second trial. A change after discussion cannot, on its own, demonstrate model learning.
+- **Participation.** Everyone had agreed to try AI. These accounts cannot describe artists who declined. Even those willing to participate wanted control over the use of their work. I would separate permissions for generating an image, training a model and publishing the work.
+- **Independent recall.** We discussed versions together. I have yet to test whether artists can independently reconstruct the AI suggestion, their response and the outcome. The records also leave open whether others start by reading composition as I do.
+- **Reconstruction.** The December checks isolate technical questions raised by the sessions. The artists did not judge those outputs. A simulated missing result tests how the system logs failure. It cannot identify why an earlier request failed.
 
 ## Limits of the present evidence
 

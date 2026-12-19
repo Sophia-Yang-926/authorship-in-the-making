@@ -42,7 +42,7 @@ The portfolio has eight chapters. The [six steps of the studio workflow](docs/02
 
 ## What changed after four artist sessions
 
-I operated the workbench in four individual sessions. Three artists and I could compare a proposal with the artist’s response. One session stopped before an image was available. The [anonymized findings](docs/08-limits.md#four-individual-sessions) show why the same method of tracking decisions needs different criteria for each artist.
+I met with four artists individually between October and late November 2026. Each brought three paintings. Three artists reviewed new compositions. The fourth revised the flat color study and the prompt, but no new composition came back. **Recording a decision at the point it happens preserves the artist’s contribution even when generation stops.** The [study method and anonymized findings](docs/08-limits.md#four-individual-sessions) distinguish decisions made during the trials from later technical checks.
 
 I added an [artist-approved instruction for a new painting](docs/06-feedback.md#trying-one-judgment-on-a-new-work). Even a declined draft can help an artist identify a relationship, a condition and an exception. I verified the handoff with synthetic notes. Its effect on later paintings remains untested.
 
