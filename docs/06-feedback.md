@@ -1,4 +1,4 @@
-# 06 · Artist feedback and local revision
+# 06 · Judgment and revision
 
 [Project overview](../README.md) · [Interactive comparisons](https://jimengyang.com/#project/authorship/workbench) · [Blank offline review tool](../technical/workbench/review.html)
 
@@ -20,11 +20,11 @@ This example illustrates the interface. It is not a participant quotation.
 2. The first reading of the new work contains no instruction. If the artist confirms again, the second question asks Gemini to locate evidence and exceptions before using it in either a vertical or horizontal proposal. The artist handles the web exchange manually.
 3. The local handoff checks the source record, latest reading, file fingerprints and wording. A deleted or changed source requires a fresh decision. The browser handoff expires after 30 minutes. The local service records the use with the proposal and blocks a second proposal under the same approval.
 
-[Source](../technical/workbench/judgment.mjs) and [tests](../technical/workbench/tests/judgment.test.mjs) cover the transfer checks. The browser and server integration runs in the local studio. I checked that path with synthetic notes and a local prompt, without submitting it to an image model. Whether this helps the painter is a [separate experiment](08-limits.md#tests-i-would-run-next).
+[Source](../technical/workbench/judgment.mjs) and [tests](../technical/workbench/tests/judgment.test.mjs) cover the transfer checks. The browser and server integration runs in the local studio. I checked that path with synthetic notes and a local prompt, without submitting it to an image model. Whether this helps the painter is a [separate experiment](09-reflection.md#tests-i-would-run-next).
 
-## Lotus Leaves and the placement of accents
+## Withered Lotus and the placement of accents
 
-[Compare three linked details](https://jimengyang.com/#project/authorship/revision) in the landscape view. My initial note asked for touches of pale yellow and orange. I preferred the second revision because the color varied, returned across the image and made one passage more intricate. The [reference](../evidence/plates/trials/lotus-reference.png) is the guided second proposal from the [composition study](04-composition.md).
+[Compare three linked details](https://jimengyang.com/#project/authorship/revision) in the landscape view. My initial note asked for touches of pale yellow and orange. I preferred the second revision for its range of warm hues, the recurrence of accents above and below, and the finer detail in the lower cluster. The [reference](../evidence/plates/trials/lotus-reference.png) is the guided second proposal from the [composition study](04-composition.md).
 
 | Revision | Direct input | Left | Middle | Right | Total changed |
 | --- | --- | ---: | ---: | ---: | ---: |
@@ -33,7 +33,7 @@ This example illustrates the interface. It is not a participant quotation.
 
 I counted positions where at least one RGB channel differs from the **same reference**. The table follows the landscape display, rotated clockwise from the stored raster. The [record](../technical/study-record.json) retains native top, middle and bottom counts. R23 changed fewer positions but distributed them more widely. Its direct parent differs from R22. The comparison suggests a preference to test with color area held constant. It cannot isolate distribution from complexity or hue.
 
-## Fish and the limits of a global color statistic
+## Koi and the limits of a global color statistic
 
 In an early test I changed the description of the water. The bodies changed too. The source painting had 15.4156% dark pixels. I preferred V3 even though V4 came closer to that global figure.
 
@@ -50,10 +50,10 @@ Gemini proposed target colors and locations. The local [region analysis](../tech
 
 | Work | Seed | Selected pixels | Moved closer | Within ΔE76 ≤ 12 | Changes outside |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Colored Stones | 806423 | 38,505 | 96.82% | 65.35% | 0 |
-| Colored Stones | 806424 | 38,505 | 98.71% | 88.12% | 0 |
-| Fish | 112916 | 6,709 | 98.33% | 44.09% | 0 |
-| Fish | 112917 | 6,709 | 95.25% | 48.28% | 0 |
+| Cliff Face | 806423 | 38,505 | 96.82% | 65.35% | 0 |
+| Cliff Face | 806424 | 38,505 | 98.71% | 88.12% | 0 |
+| Koi | 112916 | 6,709 | 98.33% | 44.09% | 0 |
+| Koi | 112917 | 6,709 | 95.25% | 48.28% | 0 |
 
 Each pixel is compared with the target assigned to its region. [The computation](../technical/workbench/stability.py) uses Euclidean distance in CIELAB. Twelve units is my study tolerance. The result depends on the threshold. A pixel can move closer and remain outside it. The [wording-only graph](../evidence/graphs/r38-text-112916.json) and [swatch graph](../evidence/graphs/r38-anchor-112916.json) preserve the two conditions.
 
@@ -69,7 +69,20 @@ The [structure code](../technical/workbench/structure.py) restricts latent sampl
 
 ## Counterexamples
 
-- In *Fish*, chromatic dispersion in the outer 15% was larger for R35 at seed 112916. The order reversed at 112917 and 112918. Only the first pair received the initial artist review. The [record](../technical/study-record.json) uses root mean squared distance from the region’s mean a* and b* coordinates.
-- In *Colored Stones*, I preferred the fuller [R32](../evidence/plates/trials/stones-a.png). [R34](../evidence/plates/trials/stones-b.png) felt fragmented. The share of adjacent pairs differing by at least 12 lightness units was 3.94% and 5.82%. A [technical revision](../evidence/plates/trials/stones-test.png) reached 3.79%. I did not rate that revision. A lower number cannot stand in for approval.
+### Koi across three seeds
 
-[Next section · Repainting on clay](07-ceramics.md)
+At seed 112916, I preferred the turquoise water in [R35](../evidence/plates/trials/fish-a.png) and the figure in [R33](../evidence/plates/trials/fish-b.png). I then tested whether the greater color variation at the edges of R35 persisted when I changed the starting noise. I made an artistic judgment only on the first pair.
+
+| Seed | R35 | R33 |
+| --- | ---: | ---: |
+| 112916 | [**20.30**](../evidence/plates/trials/fish-a.png) | [17.16](../evidence/plates/trials/fish-b.png) |
+| 112917 | [13.03](../evidence/outputs/r35-layout-112917.png) | [**24.31**](../evidence/outputs/r33-layout-112917.png) |
+| 112918 | [13.43](../evidence/outputs/r35-layout-112918.png) | [**14.15**](../evidence/outputs/r33-layout-112918.png) |
+
+Each value links to its render. I measured the root mean square distance from the mean CIELAB a\* and b\* coordinates in a band extending 15% inward from each edge. **The ranking reversed at both additional seeds.** The first run alone could not establish a consistent difference between layouts. The [measurement record](../technical/study-record.json) reports the values to four decimal places.
+
+### Cliff Face and edge contrast
+
+In *Cliff Face*, I preferred the fuller [R32](../evidence/plates/trials/stones-a.png). [R34](../evidence/plates/trials/stones-b.png) felt fragmented. The share of adjacent pairs differing by at least 12 lightness units was 3.94% and 5.82%. A [technical revision](../evidence/plates/trials/stones-test.png) reached 3.79%. I did not rate that revision. A lower number cannot stand in for approval.
+
+[Next section · Selective translation to clay](07-ceramics.md)

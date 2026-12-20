@@ -27,7 +27,7 @@ The local studio has a separate [transfer module](judgment.mjs). A review can su
 
 ## A reproducible example
 
-In [Fish R42](../../evidence/proposals/r42.json), the image reviewed for feedback and the image supplying the preserved pixels were different. Compare the [R41 result](../../evidence/plates/trials/fish-first-pass.png) with the [R35 parent](../../evidence/plates/trials/fish-a.png). In the [R42 graph](../../evidence/graphs/r42-bounded-112916.json), follow the image and mask branches to the final composite. The [verification script](../../verify.py) checks the exterior against R35. [Measurement](measure.py), [regional sampling](segment.py) and [stability analysis](stability.py) document the numerical comparisons.
+In [Koi R42](../../evidence/proposals/r42.json), the image reviewed for feedback and the image supplying the preserved pixels were different. Compare the [R41 result](../../evidence/plates/trials/fish-first-pass.png) with the [R35 parent](../../evidence/plates/trials/fish-a.png). In the [R42 graph](../../evidence/graphs/r42-bounded-112916.json), follow the image and mask branches to the final composite. The [verification script](../../verify.py) checks the exterior against R35. [Measurement](measure.py), [regional sampling](segment.py) and [stability analysis](stability.py) document the numerical comparisons.
 
 ## Software boundaries
 

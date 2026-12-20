@@ -18,26 +18,39 @@ An early AI-assisted layout placed the flowers in a bowl. I kept the drawing, te
 
 ## Research and implementation
 
-The portfolio has eight chapters. The [six steps of the studio workflow](docs/02-workflow.md) span chapters 03 to 07. Chapter 03 includes both translation and visual analysis. The work developed through multiple iterations. The ceramic studies and the later software tests belong to different stages of that development.
+The portfolio has nine chapters. Chapters 01 and 02 introduce authorship and the [six-stage workflow](docs/02-workflow.md). Chapters 03–07 trace the process from a painting to fired clay. Chapter 08 reports four artists’ experiences. Chapter 09 reflects on the evidence and proposes further tests. The ceramic studies preceded some of the software experiments.
 
 | Section | Research focus | Inspect the evidence |
 | --- | --- | --- |
-| [01 · Authorship](docs/01-authorship.md) | Attribute the proposal, the artist’s response and its visible consequences separately. | [Decision records](evidence/decisions.tsv) |
-| [02 · Co-creation workflow](docs/02-workflow.md) | Compare the original, the selected study and a new test of a rejected draft. | [Inside the workbench](https://jimengyang.com/#project/authorship/stones) and [source guide](technical/workbench/) |
-| [03 · Visual language](docs/03-translation.md) | Distinguish hatching from texture and test color across overlapping washes. | [Four instruction sets](technical/skills/) and [ten adopted translations](evidence/translation/adopted.tsv) |
-| [04 · Composition](docs/04-composition.md) | Rearrange a subject or give a familiar relationship a new function. | [Repeated transformations](docs/04-composition.md#repeated-transformation-on-the-gemini-website), [proposals](evidence/proposals/) and [layout records](evidence/guides.json) |
-| [05 · Rendering and training](docs/05-models.md) | Separate reference guidance, geometry and learned weights in paired tests. | [Training history](technical/training/history.json) and [twelve-image review](evidence/stones-screen.tsv) |
-| [06 · Feedback and revision](docs/06-feedback.md) | Bind feedback to its source image and verify the scope of a local edit. | [Fish revisions](https://jimengyang.com/#project/authorship/fish), [Lotus details](https://jimengyang.com/#project/authorship/revision) and [decision records](technical/workbench/ledger.mjs) |
-| [07 · Ceramic transfer](docs/07-ceramics.md) | Trace decisions made at the rim and changes observed after firing. | [Eight before-and-after pairs](results/ceramics/) |
-| [08 · Reflection](docs/08-limits.md) | Examine which aspects of the method transferred to other artists. | [Four facilitated sessions](https://jimengyang.com/#project/authorship/study) and [one-use instruction](technical/workbench/judgment.mjs) |
+| [01 · Authorship in AI-assisted painting](docs/01-authorship.md) | Attribute the proposal, the artist’s response and its visible consequences separately. | [Decision records](evidence/decisions.tsv) |
+| [02 · The co-creation workflow](docs/02-workflow.md) | Compare the original, the selected study and a new test of a rejected draft. | [Inside the workbench](https://jimengyang.com/#project/authorship/stones) and [source guide](technical/workbench/) |
+| [03 · Defining a visual language](docs/03-translation.md) | Distinguish hatching from texture and test color across overlapping washes. | [Four instruction sets](technical/skills/) and [ten adopted translations](evidence/translation/adopted.tsv) |
+| [04 · From observation to prompt](docs/04-composition.md) | Rearrange a subject or give a familiar relationship a new function. | [Repeated transformations](docs/04-composition.md#repeated-transformation-on-the-gemini-website), [proposals](evidence/proposals/) and [layout records](evidence/guides.json) |
+| [05 · Controlling image generation](docs/05-models.md) | Separate reference guidance, geometry and learned weights in paired tests. | [Training history](technical/training/history.json) and [twelve-image review](evidence/stones-screen.tsv) |
+| [06 · Judgment and revision](docs/06-feedback.md) | Compare my judgment with image measurements and verify the extent of a local edit. | [Koi revisions](https://jimengyang.com/#project/authorship/fish), [seed comparison](docs/06-feedback.md#counterexamples), [Withered Lotus details](https://jimengyang.com/#project/authorship/revision) and [decision records](technical/workbench/ledger.mjs) |
+| [07 · Selective translation to clay](docs/07-ceramics.md) | Trace decisions made at the rim and changes observed after firing. | [Eight before-and-after pairs](results/ceramics/) |
+| [08 · Artist feedback](docs/08-limits.md) | Trace which choices each artist made and where a system restriction interrupted the process. | [Facilitated sessions](https://jimengyang.com/#project/authorship/study) |
+| [09 · Reflection](docs/09-reflection.md) | Distinguish deliberate changes from unexpected results I chose to keep. Identify what the study leaves open. | [Decisions and consequences](https://jimengyang.com/#project/authorship/reflection) and [proposed tests](docs/09-reflection.md#tests-i-would-run-next) |
+
+### Artwork titles in the archive
+
+The chapters use the portfolio titles. The original labels remain in the [study records](evidence/decisions.tsv) and [translation files](evidence/translation/adopted.tsv) so each result can be traced to its source. The numbers below refer to *After Sophia Yang*.
+
+| Portfolio title | Earlier label in the records | Evidence |
+| --- | --- | --- |
+| *Koi* · No. 03 | Fish | [Two layouts across three seeds](docs/06-feedback.md#counterexamples) |
+| *Cliff Face* · No. 04 | Colored Stones | [Guide comparison](docs/05-models.md#the-effect-of-a-guide) |
+| *Mondrian’s Garden* · No. 06 | White Blossoms | [White marks on clay](docs/07-ceramics.md#mondrians-garden) |
+| *Swan Lake* · No. 08 | Swan | [Line samples](docs/03-translation.md#two-samples-in-swan-lake) |
+| *Withered Lotus* · No. 09 | Lotus Leaves | [Color accents](docs/06-feedback.md#withered-lotus-and-the-placement-of-accents) |
+| *Study for a Floral Diptych* | Flowers and a Vessel, Flowers and Vessel | [Bowl studies](docs/07-ceramics.md#study-for-a-floral-diptych) |
 
 ## Findings from my studio
 
 - **Changing the subject helped me read the composition.** I kept both a new arrangement of lotus leaves and a landscape. Both moved contrast away from the center despite using less teal than a rejected study. The [four-image comparison](docs/04-composition.md#comparing-the-four-paintings) separates my reading of each image from measurements of its surface.
-
-- **A closer global match can lose a local relationship.** In *Lotus Leaves*, adjusting the midtones brought the reference closer to the painting. The resulting render lost much of the teal that had carried the eye across the composition. [Color analysis](docs/03-translation.md#checking-the-correction-in-a-render)
+- **A closer global match can lose a local relationship.** In *Withered Lotus*, adjusting the midtones brought the reference closer to the painting. The resulting render lost much of the teal that had carried the eye across the composition. [Color analysis](docs/03-translation.md#checking-the-correction-in-a-render)
 - **A guide improved spatial agreement in four paired comparisons.** I measured both coverage of the proposed drawing and agreement of rendered edges with it. The scores describe placement. I reviewed the images separately for artistic value. [Layout test](docs/05-models.md#the-effect-of-a-guide)
-- **An edit can respect a boundary and still miss its target.** Seven masked *Fish* renders preserved every exterior pixel. In a separate color experiment, 98.33% of selected pixels moved closer to their targets and 44.09% reached my tolerance. [Local tests](docs/06-feedback.md)
+- **An edit can respect a boundary and still miss its target.** Seven masked *Koi* renders preserved every exterior pixel. In a separate color experiment, 98.33% of selected pixels moved closer to their targets and 44.09% reached my tolerance. [Local tests](docs/06-feedback.md)
 - **Personal LoRA remains experimental.** In a review with settings hidden, the study I singled out used both guidance inputs with the personal adapter disabled. Repeated training has yet to establish transfer of my decisions to a new painting. [Adapter experiments](docs/05-models.md#personal-lora)
 
 ## What changed after four artist sessions

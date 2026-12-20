@@ -4,7 +4,8 @@
 
 ## Locate a study
 
-- [Portfolio file index](portfolio-files.tsv) maps every image path in the eight project chapters and cover to its counterpart, hash, orientation, image description and use. Of 145 paths, 120 lead to archived art or process records, including the [workbench screens](plates/workbench/). One leads to the AI-assisted ceramic storyboard. The other 24 reference the portfolio host for portraits, illustrations, symbols, lettering and animation data. The 142 displayed assets include the opening loop, gallery views and the drawing behind the chapter menu (`Navigation`). The three `Support` rows preserve the original Chinese workbench screens. Chapter 02 uses the source painting and saved studies for its English comparison. [Attribution](../docs/credits.md) is separate from the artist’s work.
+- The [portfolio file index](portfolio-files.tsv) maps archived studies to their paths, chapter references, digests and display orientations. It covers 121 art or process records, one illustrated studio reconstruction and 24 contextual assets. The three `Support` entries preserve the original Chinese workbench screens. The [title index](../README.md#artwork-titles-in-the-archive) connects the current titles to the labels used in the experimental data.
+- [08 · Artist feedback](../docs/08-limits.md) documents the sessions and approved uses of the images. [09 · Reflection](../docs/09-reflection.md) separates my interpretation from the participants’ decisions. The index covers selected assets and excludes the artists’ private photographs and signed forms.
 - [Study plates](study-plates.json) link the [composition series](../docs/04-composition.md), [training windows](../docs/05-models.md) and [studio sequence](../docs/07-ceramics.md) to the displayed images. Each `display_sha256` checks the archived preview. Each `source_sha256` identifies the source before display conversion. For the reviewed series, `selected_result_sha256` identifies the selected output behind its presentation image. The raw generations and training originals remain outside this display archive.
 - [Decision index](decisions.tsv) links 22 observations to the relevant output, graph and follow-up. File paths in the tables start at the repository root. The text is an edited research summary. It does not contain private conversations.
 - [Translation trials](translation/trials.tsv) separate the eight-work test cohort, a separate retry and the targeted line tests. [Adopted studies](translation/adopted.tsv) record a later set of ten. [Reading measurements](readings.json) identify the source size, native samples and thresholds described in the [method](../docs/03-translation.md).
@@ -16,13 +17,13 @@ This release contains 117 recorded graph–output pairs. The total includes cont
 
 | Index | Entries | Purpose |
 | --- | ---: | --- |
-| [Reference baselines](baselines.tsv) · [JSON](baselines.json) | 10 | Initial image-conditioned renders without an explicit drawing. Includes the first two vertical requests for *Lotus Leaves*. |
-| [Workbench trials](runs.tsv) · [JSON](runs.json) | 60 | 12 repeated-seed renders and 31 follow-up tests on *Fish* and *Colored Stones*, nine silhouette tests and eight *Lotus Leaves* studies. |
+| [Reference baselines](baselines.tsv) · [JSON](baselines.json) | 10 | Initial image-conditioned renders without an explicit drawing. Includes the first two vertical requests for *Withered Lotus*. |
+| [Workbench trials](runs.tsv) · [JSON](runs.json) | 60 | 12 repeated-seed renders and 31 follow-up tests on *Koi* and *Cliff Face*, nine silhouette tests and eight *Withered Lotus* studies. |
 | [Model comparisons](comparisons.tsv) · [JSON](comparisons.json) | 47 | 12 hidden-setting trials, two strength tests, six continuation tests, two isolated controls, 11 follow-up comparisons around fresh training, two water studies, two value corrections, eight pilot renders and two vessel studies. |
 
 ## Trace a result
 
-For *Fish* R42, read the [manual proposal](proposals/r42.json), the [guide record](guides.json), the [saved workflow](graphs/r42-bounded-112916.json) and the [output](plates/trials/fish-revised.png). The parent for pixel comparison is [R35](plates/trials/fish-a.png). [R41](plates/trials/fish-first-pass.png) was reviewed to inform R42.
+For *Koi* R42, read the [manual proposal](proposals/r42.json), the [guide record](guides.json), the [saved workflow](graphs/r42-bounded-112916.json) and the [output](plates/trials/fish-revised.png). The parent for pixel comparison is [R35](plates/trials/fish-a.png). [R41](plates/trials/fish-first-pass.png) was reviewed to inform R42.
 
 | Field or file | Meaning |
 | --- | --- |
@@ -40,4 +41,4 @@ For *Fish* R42, read the [manual proposal](proposals/r42.json), the [guide recor
 
 ## Orientation and interpretation
 
-Pixel coordinates refer to the stored raster, with the origin at upper left. For the artist’s intended presentation, the website rotates *Fish* counterclockwise and *Lotus Leaves* clockwise where indicated in the portfolio file index. The website uses the original files for the comparison views. An image made for a technical check is not automatically a work the artist endorsed.
+Pixel coordinates refer to the stored raster, with the origin at upper left. For the artist’s intended presentation, the website rotates *Koi* counterclockwise and *Withered Lotus* clockwise where indicated in the portfolio file index. The website uses the original files for the comparison views. An image made for a technical check is not automatically a work the artist endorsed.

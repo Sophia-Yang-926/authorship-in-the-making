@@ -1,4 +1,4 @@
-# 02 · Co-creation workflow
+# 02 · The co-creation workflow
 
 [Project overview](../README.md) · [Six-stage visual guide](https://jimengyang.com/#project/authorship/archive)
 
@@ -15,7 +15,7 @@ The workflow separates the interpretation of a painting, the generation of alter
 
 ## Inside the review tool
 
-In [Colored Stones](https://jimengyang.com/#project/authorship/stones) I compared two proposals and wrote down my first impression. I then enlarged corresponding regions and asked whether edge contrast explained my choice. The English portfolio presents this saved review using the original painting and the three studies. The images below document the Chinese interface I used in the studio.
+In [Cliff Face](https://jimengyang.com/#project/authorship/stones) I compared two proposals and wrote down my first impression. I then enlarged corresponding regions and asked whether edge contrast explained my choice. The English portfolio presents this saved review using the original painting and the three studies. The images below document the Chinese interface I used in the studio.
 
 | [Compare](../evidence/plates/workbench/observe.jpg) | [Inspect](../evidence/plates/workbench/compare.jpg) | [Revise](../evidence/plates/workbench/respond.jpg) |
 | --- | --- | --- |
@@ -26,12 +26,12 @@ The images in the third view have different roles from those in the first two. [
 
 ## Development sequence
 
-**Early studies.** I used web-based translations and explored compositions with programming assistance. For *Flowers and a Vessel*, the [flat study](../results/artworks/new_right-c1.jpg) and the reference actually used in the graph have different roles. ComfyUI received the original painting and a separately scripted guide. An early street study also relied on a separate script to position its umbrellas. I subsequently incorporated editable layout proposals into the workbench.
+**Early studies.** I used web-based translations and explored compositions with programming assistance. For *Study for a Floral Diptych*, the [flat study](../results/artworks/new_right-c1.jpg) and the reference actually used in the graph have different roles. ComfyUI received the original painting and a separately scripted guide. An early street study also relied on a separate script to position its umbrellas. I subsequently incorporated editable layout proposals into the workbench.
 
 **Layout control.** Text alone left positions underspecified. I revised the instructions so the model could propose its own shapes and positions. The workbench saves the returned proposal and accepts editable geometry. [The interface](../technical/workbench/app/web-composition.tsx) and [path serializer](../technical/workbench/vector.mjs) show how those inputs become a drawing. A manual transfer can be checked against a saved file. It cannot authenticate the provider independently.
 
-**Feedback.** Whole-image approval obscured local disagreement. In *Fish*, I wanted to keep the water while changing the bodies. I separated [color targets](../technical/workbench/palette.py) from [structural edits](../technical/workbench/structure.py) and tested the output against the selected parent.
+**Feedback.** Whole-image approval obscured local disagreement. In *Koi*, I wanted to keep the water while changing the bodies. I separated [color targets](../technical/workbench/palette.py) from [structural edits](../technical/workbench/structure.py) and tested the output against the selected parent.
 
 **Material work.** I repainted the available digital studies while the software was developing. Later revisions illustrate improvements to the method. They were not retroactively used as sources for the earlier tiles.
 
-[Next section · Photograph and translate](03-translation.md)
+[Next section · Defining a visual language](03-translation.md)

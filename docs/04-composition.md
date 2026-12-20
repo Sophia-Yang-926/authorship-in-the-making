@@ -1,4 +1,4 @@
-# 04 · Composition and visual weight
+# 04 · From observation to prompt
 
 [Project overview](../README.md) · [Landscape-oriented portfolio plates](https://jimengyang.com/#project/authorship/tools)
 
@@ -48,7 +48,7 @@ Selection, revision and changes of reference interrupt this sequence. The row or
 
 [Plate records](../evidence/study-plates.json) include the exact prompt and ordered input digests for each of the 14 branch outputs. The independent review series distinguishes the selected result from its presentation preview. The [portfolio](https://jimengyang.com/#project/authorship/tools) lets readers switch rounds and enlarge details.
 
-## Reclassifying Lotus Leaves
+## Reclassifying Withered Lotus
 
 | Initial proposal | Reference alone | With a layout | My reading of the results |
 | --- | --- | --- | --- |
@@ -81,7 +81,7 @@ I first described my reaction to the images. The loop in the draft I rejected ke
 
 **Teal area.** I counted every pixel with a CIELAB hue from 155° inclusive to 230° exclusive and chroma at least 12. The denominator is the pixel count of each linked file. The earlier [calibration test](03-translation.md) uses a different pair and a sampled grid. The dot maps on the portfolio divide each displayed image into 68 columns of nearly square patches. Dot area is proportional to the fraction of teal in a patch. The measurements use the original pixels before display scaling.
 
-**Interpretation.** Both studies I kept distributed contrast away from the center even though each contained less teal than the rejected draft. In one I could still follow the stems. In the other I saw a field of water. I assigned the two directions from the role of the forms. The measurements describe these files and cannot classify a subject, measure gaze or establish why I liked an image. The original is a photograph and the three generated images have different layouts and prompts. This is a retrospective comparison in one artist’s practice.
+**Interpretation.** Both studies I kept distributed contrast away from the center even though each contained less teal than the rejected draft. In one I could still follow the stems. In the other I saw a field of water. I assigned the two directions from the role of the forms. I used the maps to check my initial assessment of visual weight across the composition. The original is a photograph and the three generated images have different layouts and prompts. This is a retrospective comparison in one artist’s practice.
 
 [Four image records](../evidence/lotus-comparison.json) · [Other regional data](../evidence/contrast.json) · [Recompute the measurements](../verify.py)
 
@@ -89,4 +89,4 @@ I first described my reaction to the images. The loop in the draft I rejected ke
 
 In an earlier flower study I asked for lines to determine the boundaries of the color fields. In [one proposal](../evidence/plates/decisions/fragments.png) the stem broke up. In [another](../evidence/plates/decisions/intervals.png) the flowers moved. The lines still connected the flowers. A new arrangement alone did not satisfy my criterion.
 
-[Next section · Rendering and training](05-models.md)
+[Next section · Controlling image generation](05-models.md)

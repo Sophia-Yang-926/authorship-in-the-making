@@ -1,4 +1,4 @@
-# 05 · Local rendering and personal LoRA
+# 05 · Controlling image generation
 
 [Project overview](../README.md) · [Portfolio experiments](https://jimengyang.com/#project/authorship/models)
 
@@ -20,10 +20,10 @@ For each proposal I held the positive and negative text, reference image, seed a
 
 | Work and proposal | Seed | Without guide | With guide |
 | --- | ---: | ---: | ---: |
-| Colored Stones R32 | 806423 | 0.26345 | 0.71115 |
-| Fish R33 | 112916 | 0.18932 | 0.41963 |
-| Colored Stones R34 | 806423 | 0.32485 | 0.56331 |
-| Fish R35 | 112916 | 0.11979 | 0.54857 |
+| Cliff Face R32 | 806423 | 0.26345 | 0.71115 |
+| Koi R33 | 112916 | 0.18932 | 0.41963 |
+| Cliff Face R34 | 806423 | 0.32485 | 0.56331 |
+| Koi R35 | 112916 | 0.11979 | 0.54857 |
 
 The [edge calculation](../technical/workbench/measure.py) uses a Sobel magnitude threshold of 0.15 and excludes a two-pixel boundary. Precision is the fraction of rendered edges near a guide edge. Recall is the fraction of guide edges recovered. F1 is their harmonic mean. The table uses four pixels of tolerance. [Two- and eight-pixel results](../technical/study-record.json) are preserved as sensitivity checks.
 
@@ -31,7 +31,7 @@ All four comparisons improved at four pixels. They concern two paintings with re
 
 ## Personal LoRA
 
-A LoRA is a small set of learned adjustments I can switch on or off when I generate an image. I wanted to test whether it could carry my use of a line across a transparent wash into a different composition. My [two bowl studies](07-ceramics.md#flowers-and-a-vessel) both used the early LoRA at strength 0.60. I changed the reference influence between the two studies. The retained *Lotus Leaves* studies R17 and R31 and *Fish* R42 used no personal LoRA.
+A LoRA is a small set of learned adjustments I can switch on or off when I generate an image. I wanted to test whether it could carry my use of a line across a transparent wash into a different composition. My [two bowl studies](07-ceramics.md#study-for-a-floral-diptych) both used the early LoRA at strength 0.60. I changed the reference influence between the two studies. The retained *Withered Lotus* studies R17 and R31 and *Koi* R42 used no personal LoRA.
 
 **During training**, I add noise to an encoded painting and measure the model’s prediction error. One update is a single adjustment to the LoRA using that error. The same example can contribute to many updates. **During generation**, strength determines how strongly those learned adjustments influence a new image. It has a separate control from the influence of the reference painting. **During review**, I hide those settings until after recording a preference.
 
@@ -53,7 +53,7 @@ I rendered the same prompt at seed 806412. Changes in the length of the fruit sh
 | Broader range of paintings | 200 | 1,060 | [Additional paintings](../technical/training/more-paintings.py) |
 | Overlapping forms | 240 | 1,300 | [Overlap trainer](../technical/training/overlap.py) |
 
-The [five-stage record](../technical/training/history.json) contains 17 distinct paintings and 44 distinct image and crop combinations. Crops share a source. The first experiment and separate duration tests are excluded from the cumulative count. *Colored Stones* was available during development. It is unsuitable as an independent test of generalization even when excluded from gradient updates.
+The [five-stage record](../technical/training/history.json) contains 17 distinct paintings and 44 distinct image and crop combinations. Crops share a source. The first experiment and separate duration tests are excluded from the cumulative count. *Cliff Face* was available during development. It is unsuitable as an independent test of generalization even when excluded from gradient updates.
 
 ### Matching the displayed examples to the training data
 
@@ -82,4 +82,4 @@ In [twelve trials](../evidence/stones-screen.tsv) I singled out [image 09](../ev
 
 At seed 806423 I also compared [edges alone](../evidence/plates/studies/stones-control.png), [reference alone](../evidence/plates/studies/stones-ip.png), and LoRA strengths [0.65](../evidence/plates/trials/stones-weight-low.png) and [1.85](../evidence/plates/trials/stones-weight-high.png). Stronger adaptation softened the diagonals I wanted to preserve. The result motivated a feedback record that identifies the specific region at issue.
 
-[Next section · Feedback and revision](06-feedback.md)
+[Next section · Judgment and revision](06-feedback.md)

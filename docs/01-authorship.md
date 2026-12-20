@@ -1,4 +1,4 @@
-# 01 · Authorship in human–AI collaboration
+# 01 · Authorship in AI-assisted painting
 
 [Project overview](../README.md) · [Portfolio chapter](https://jimengyang.com/#project/authorship/language)
 
@@ -25,4 +25,4 @@ I asked to retain the curves and pink against blue-gray. The fragmented petals s
 
 The [decision index](../evidence/decisions.tsv) contains editorial summaries of artist judgments and engineering tests. A technical pass does not imply that I selected the image. A translation accepted for further study does not become a finished work by default.
 
-[Next section · Co-creation workflow](02-workflow.md)
+[Next section · The co-creation workflow](02-workflow.md)

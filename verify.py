@@ -59,7 +59,7 @@ def inventories():
         hashes[item] = digest
     needed = table("evidence/portfolio-files.tsv")
     owned = [r for r in needed if r["role"] != "context"]
-    assert len(needed) == 145 and len(owned) == 121
+    assert len(needed) == 146 and len(owned) == 122
     assert sum(r["chapters"] == "Support" for r in needed) == 3
     assert {r["portfolio"] for r in owned if r["portfolio"].startswith("assets/authorship/workbench/")} == {
         f"assets/authorship/workbench/{name}.jpg" for name in ("observe", "compare", "respond")
@@ -73,6 +73,10 @@ def inventories():
     series = read("evidence/study-plates.json")
     assert len(series) == 29
     local = {r["resource"]: r for r in owned}
+    for layout, plate in ((35, "fish-a.png"), (33, "fish-b.png")):
+        row = local[RUNS[f"r{layout}-layout-112916"]["output"]]
+        assert row["portfolio"] == f"assets/authorship/studio/{plate}"
+        assert row["display_rotation"] == "ccw" and "06" in row["chapters"].split()
     for entry in series.values():
         assert local[entry["resource"]]["sha256"] == entry["display_sha256"]
     # Distinguish compressed public previews from the digests of the actual references.

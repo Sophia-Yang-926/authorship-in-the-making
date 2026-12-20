@@ -1,4 +1,4 @@
-# 07 · Repainting on clay
+# 07 · Selective translation to clay
 
 [Project overview](../README.md) · [Studio photographs and firing sequences](https://jimengyang.com/#project/authorship/clay)
 
@@ -10,13 +10,13 @@ I made sixteen round blanks in the shared WashU ceramics studio. I cut them from
 | --- | --- | --- | --- |
 | ![Circle cutter in a clay slab](../evidence/plates/studio/slab.jpg) | ![Two boards of clay discs](../evidence/plates/studio/circles.jpg) | ![Brushes beside a painted disc](../evidence/plates/studio/p3-painting-clay.webp) | ![The studio shelf](../evidence/plates/studio/bisque.jpg) |
 
-## White Blossoms
+## Mondrian’s Garden
 
 The [photograph](../evidence/plates/studio/p3-wall-original.webp) became a [flat study](../evidence/plates/studio/p3-wall-color-blocks.webp). In one proposal the [flowers gathered together](../evidence/plates/studio/p3-wall-vertical.webp). In the other, white marks punctuated [bands of color](../evidence/plates/studio/p3-wall-horizontal.webp). I chose the spacing of the white marks, moved them apart and extended the bands to meet the circular edge.
 
 I completed the underglaze on unfired clay, sent the tile for a cone 04 bisque firing, dipped it in the studio clear glaze and had it fired to cone 6. The [painted stage](../evidence/plates/studio/p3-wall-underglaze.webp) preserves the intervals I had chosen. In the [fired tile](../evidence/plates/studio/p3-wall-fired.webp), the cooler bands shifted toward ochre and olive.
 
-## Flowers and a Vessel
+## Study for a Floral Diptych
 
 The [first render](../evidence/outputs/bowl-020.png) and [selected render](../evidence/outputs/bowl-035.png) used the original painting, a scripted line guide, seed 112916, ControlNet strength 0.65 and a pilot LoRA at strength 0.60. The image reference weight changed from 0.20 to 0.35. The [graphs](../evidence/comparisons.json) preserve the inputs. Later Gemini layout proposals belong to a different iteration.
 
@@ -26,7 +26,7 @@ The matte [Mayco Fundamentals underglaze](https://www.maycocolors.com/color/fire
 
 ### Illustrated studio sequence
 
-The [six-panel storyboard](../evidence/plates/studio/studio-sequence.webp) illustrates the route I used for *Flowers and a Vessel*. I cut a disc from the slab, drew on the clay, bisque-fired the outline, built up the underglaze and had the disc bisque-fired again. I dipped it in clear glaze and examined the fired surface. The sequence for *White Blossoms* used one bisque firing.
+The [six-panel storyboard](../evidence/plates/studio/studio-sequence.webp) illustrates the route I used for *Study for a Floral Diptych*. I cut a disc from the slab, drew on the clay, bisque-fired the outline, built up the underglaze and had the disc bisque-fired again. I dipped it in clear glaze and examined the fired surface. The sequence for *Mondrian’s Garden* used one bisque firing.
 
 I used AI to reconstruct the scenes from my own drawings and a studio photograph. On the [portfolio page](https://jimengyang.com/#project/authorship/firing), each note uses letterforms from my handwritten annotations for *NOT MINE*. The [plate record](../evidence/study-plates.json) preserves the six phrases in reading order. I use the paired photographs below to assess visible changes in the actual work.
 
@@ -45,4 +45,4 @@ I used AI to reconstruct the scenes from my own drawings and a studio photograph
 
 The photographs document appearances at two stages. A controlled glaze test would require matched samples, firing conditions and photography.
 
-[Next section · Limitations and next experiments](08-limits.md)
+[Next section · Artist feedback](08-limits.md)
