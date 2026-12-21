@@ -8,11 +8,11 @@ The [review ledger](../technical/workbench/ledger.mjs) stores the file identity,
 
 ## Trying one judgment on a new work
 
-My original notes remain bound to the image I reviewed. In the local workbench I can now select a reason from a comparison, including one in which I rejected both drafts. I can write a new instruction that applies to a different painting. It has three parts.
+The workbench uses a file fingerprint (SHA-256) to link each note and selected region to the exact image I reviewed. Even if I reject both drafts, I can restate my reasoning as a **three-part instruction** for a new painting. Saving the note does not retrain the model.
 
 | Condition | Intended relationship | Exception |
 | --- | --- | --- |
-| Where two translucent shapes overlap | Preserve a boundary that helps me see which form is closer | Let the edge disappear where I intend the forms to merge |
+| Two translucent washes overlap. | Keep the boundary visible so I can tell which shape is in front. | Let the edge disappear where I intend the two shapes to merge. |
 
 This example illustrates the interface. It is not a participant quotation.
 
@@ -33,6 +33,10 @@ This example illustrates the interface. It is not a participant quotation.
 
 I counted positions where at least one RGB channel differs from the **same reference**. The table follows the landscape display, rotated clockwise from the stored raster. The [record](../technical/study-record.json) retains native top, middle and bottom counts. R23 changed fewer positions but distributed them more widely. Its direct parent differs from R22. The comparison suggests a preference to test with color area held constant. It cannot isolate distribution from complexity or hue.
 
+## Choosing a check for a revision
+
+I select a check based on the intended change. The four comparisons in the [portfolio](https://jimengyang.com/#project/authorship/workbench) are independent. I measure [local contrast](#koi-and-the-limits-of-a-global-color-statistic) or [color error](#swatch-control), inspect the [lines outside an edit](#revising-a-silhouette), or [vary the initial noise](#koi-across-three-seeds) to test whether a result persists.
+
 ## Koi and the limits of a global color statistic
 
 In an early test I changed the description of the water. The bodies changed too. The source painting had 15.4156% dark pixels. I preferred V3 even though V4 came closer to that global figure.
@@ -46,16 +50,31 @@ In an early test I changed the description of the water. The bodies changed too.
 
 ## Swatch control
 
-Gemini proposed target colors and locations. The local [region analysis](../technical/workbench/segment.py) and [color graph](../technical/workbench/palette.py) keep the editable regions explicit. I ran a wording-only control and a swatch-guided variant. The following values compare each **swatch-guided output with its own parent**. A direct comparison between the two variants would answer a different question.
+For *Koi*, Gemini proposed three target colors. I compared two ways to specify them in the same 6,709 pixels. Within each pair, I held the initial draft, prompt, masks and seed fixed. The [text condition](../evidence/graphs/r38-text-112916.json) named the colors in the prompt. The [swatch condition](../evidence/graphs/r38-anchor-112916.json) also placed the target colors inside the masks before encoding the image.
 
-| Work | Seed | Selected pixels | Moved closer | Within ΔE76 ≤ 12 | Changes outside |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| Cliff Face | 806423 | 38,505 | 96.82% | 65.35% | 0 |
-| Cliff Face | 806424 | 38,505 | 98.71% | 88.12% | 0 |
-| Koi | 112916 | 6,709 | 98.33% | 44.09% | 0 |
-| Koi | 112917 | 6,709 | 95.25% | 48.28% | 0 |
+### Share of selected pixels within tolerance
 
-Each pixel is compared with the target assigned to its region. [The computation](../technical/workbench/stability.py) uses Euclidean distance in CIELAB. Twelve units is my study tolerance. The result depends on the threshold. A pixel can move closer and remain outside it. The [wording-only graph](../evidence/graphs/r38-text-112916.json) and [swatch graph](../evidence/graphs/r38-anchor-112916.json) preserve the two conditions.
+I measured [CIELAB color distance](../technical/workbench/stability.py) from each pixel to the target for its region. I set the tolerance at ΔE76 ≤ 12 for this study. Each percentage links to its source render.
+
+| Koi seed | Text only | Text and swatches |
+| --- | ---: | ---: |
+| `112916` | [0%](../evidence/plates/trials/fish-color-text.png) | [44.09%](../evidence/plates/trials/fish-color-target.png) |
+| `112917` | [0%](../evidence/outputs/r38-text-112917.png) | [48.28%](../evidence/outputs/r38-anchor-112917.png) |
+
+Adding swatches increased the share within tolerance at both seeds. **Fewer than half the selected pixels met the criterion in either swatch-guided render.** All four renders preserved the 452,043 pixels outside the masks. I judged separately whether the orange accented the dark shape or obscured it.
+
+### Change relative to the initial draft
+
+A pixel can move closer to its target and still fall outside the tolerance. At seed 112916, 98.33% of selected pixels in the swatch-guided *Koi* render moved closer, while 44.09% fell within tolerance. The [region analysis](../technical/workbench/segment.py) and [color graph](../technical/workbench/palette.py) define the editable areas. The [measurement record](../technical/study-record.json) includes the results for both *Koi* conditions.
+
+| Work | Seed | Color specification | Selected pixels | Moved closer | Within ΔE76 ≤ 12 | Changes outside |
+| --- | ---: | --- | ---: | ---: | ---: | ---: |
+| Cliff Face | 806423 | Text and swatches | 38,505 | 96.82% | 65.35% | 0 |
+| Cliff Face | 806424 | Text and swatches | 38,505 | 98.71% | 88.12% | 0 |
+| Koi | 112916 | Text only | 6,709 | 13.03% | 0% | 0 |
+| Koi | 112916 | Text and swatches | 6,709 | 98.33% | 44.09% | 0 |
+| Koi | 112917 | Text only | 6,709 | 49.69% | 0% | 0 |
+| Koi | 112917 | Text and swatches | 6,709 | 95.25% | 48.28% | 0 |
 
 ## Revising a silhouette
 

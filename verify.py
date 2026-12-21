@@ -303,6 +303,7 @@ def revisions():
 
 
 def local_edits():
+    checked_controls = set()
     for row in RECORD["colorTests"]["rows"]:
         n = 36 if row["study"] == "Colored Stones" else 38
         name = f"r{n}-anchor-{row['seed']}"
@@ -313,7 +314,18 @@ def local_edits():
                 shutil.copyfile(named(name, f"mask{i}"), path)
             settings = dict(files=[sha(p) for p in paths], swatches=targets)
             _, m = measure_distance(pixels(name, "parent"), pixels(name), Path(tmp), settings)
+            if n == 38:
+                control = f"r38-text-{row['seed']}"
+                assert RUNS[control]["seed"] == RUNS[name]["seed"] == row["seed"]
+                assert RUNS[control]["mask_targets"] == targets
+                assert RECIPES[control]["files"] == RECIPES[name]["files"]
+                assert RUNS[control]["inputs"] == RUNS[name]["inputs"]
+                _, text = measure_distance(pixels(control, "parent"), pixels(control), Path(tmp), settings)
+                assert all(text[k] == row[k] for k in ("edited", "outside")), control
+                assert all(text[k] == row["textOnly"][k] for k in ("outsideChanged", "closer", "close12")), control
+                checked_controls.add(row["seed"])
         assert all(m[k] == row[k] for k in ("edited", "outside", "outsideChanged", "closer", "close12")), (name, m)
+    assert checked_controls == {112916, 112917}
 
     original = pixels("r35-layout-112916")
     mask = pixels("r42-bounded-112916", "mask0")[:, :, 0]
@@ -334,7 +346,7 @@ def local_edits():
         assert record in shape_tests, (name, record)
         seen.add(shape_tests.index(record))
     assert len(seen) == len(shape_tests) == 9
-    print("Regional checks      four color tests, seven masked Fish renders and two unmasked controls")
+    print("Regional checks      four swatch renders, two matched text controls, seven masked Fish renders and two unmasked controls")
 
 
 if __name__ == "__main__":

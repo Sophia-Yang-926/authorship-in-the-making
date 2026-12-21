@@ -353,7 +353,7 @@
     "choice": "A"
   },
   "colorTests": {
-    "method": "Each selected region has its own target swatch. Closer and close12 report percentages closer than before and at CIE76 distance <= 12 respectively.",
+    "method": "Each row reports a swatch-guided render. Fish rows also include the matching textOnly control. For each render, closer is the percentage of selected pixels closer to their regional target than in the initial draft. close12 is the percentage within CIE76 distance <= 12.",
     "rows": [
       {
         "study": "Colored Stones",
@@ -380,7 +380,12 @@
         "outside": 452043,
         "outsideChanged": 0,
         "closer": 98.3306,
-        "close12": 44.09
+        "close12": 44.09,
+        "textOnly": {
+          "closer": 13.0273,
+          "close12": 0,
+          "outsideChanged": 0
+        }
       },
       {
         "study": "Fish",
@@ -389,7 +394,12 @@
         "outside": 452043,
         "outsideChanged": 0,
         "closer": 95.2452,
-        "close12": 48.2784
+        "close12": 48.2784,
+        "textOnly": {
+          "closer": 49.6944,
+          "close12": 0,
+          "outsideChanged": 0
+        }
       }
     ]
   }
