@@ -18,7 +18,7 @@ The times describe the usual sequence. One trial ended in mid-October during gen
 
 ### Four accounts
 
-I reconstructed these accounts in English from my notes. The artists agreed to anonymous summaries. Their original photographs and signed forms remain private. The [portfolio](https://jimengyang.com/#project/authorship/study) uses approved AI variations derived from their work as visual identifiers. The visual studies I made after the sessions illustrate issues the artists raised. The artists have not evaluated those studies.
+I reconstructed these accounts in English from my notes. The artists agreed to anonymous summaries. Their original photographs and signed forms remain private. The visual studies I made after the sessions illustrate issues the artists raised. The artists have not evaluated those studies.
 
 | What the artist kept or set aside | What I learned | Proposed test |
 | --- | --- | --- |
