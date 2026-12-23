@@ -2,11 +2,11 @@
 
 **Sophia Yang** · Painting, human–AI interaction and ceramics · 2026–present
 
-[Illustrated portfolio](https://jimengyang.com/#project/authorship) · [Six-stage guide](https://jimengyang.com/#project/authorship/archive) · [Evidence index](evidence/README.md) · [Reproduce the checks](docs/verification.md)
+[Illustrated portfolio](https://jimengyang.com/#project/authorship) · [Gemini instructions](docs/03-translation.md#instruction-development) · [Workbench source](technical/workbench/) · [Evidence index](evidence/README.md) · [Run the checks](docs/verification.md)
 
-I built a painting workbench to help artists **explore unfamiliar directions and recognize their visual language**. In my studio I asked AI to rearrange the subjects of my paintings or give their visual relationships a new role. The difference between those two kinds of change helped me articulate what I wanted to develop.
+What remains of my visual language when a model suggests a subject I have never painted? I asked Gemini to explore two directions. In a **vertical exploration**, it rearranged a subject while retaining the roles of its forms. In a **horizontal exploration**, a familiar form could take on a new role. A curve that described a flower, for instance, could become the ridge of a hill.
 
-I compared each result with my initial intention, recorded a local observation and checked it against the image. Selected studies became the starting points for ceramic paintings. I trace authorship through **what I pursued, what I revised and what I repainted by hand**.
+I built a [research workbench](https://jimengyang.com/#project/authorship/archive) to trace my decisions across these changes. I transferred the prompt and coordinates from Gemini by hand, edited the line drawing and rendered alternatives locally in ComfyUI. I recorded what I kept, revised or rejected and why. Comparing those records with what I painted on clay helped me identify where my choices shaped the work.
 
 ## One decision from proposal to fired tile
 
@@ -14,11 +14,11 @@ I compared each result with my initial intention, recorded a local observation a
 | :---: | :---: | :---: | :---: | :---: |
 | <img src="results/artworks/new_right-o.jpg" height="145" alt="Pink and violet flowers in a narrow field"> | <img src="evidence/inputs/b2c1680643242568.png" height="145" alt="Line drawing of flowers inside a bowl"> | <img src="evidence/outputs/bowl-035.png" height="145" alt="The bowl on an open pink ground"> | <img src="results/ceramics/painted-05.webp" height="145" alt="Painted round tile before clear glaze"> | <img src="results/ceramics/fired-05.webp" height="145" alt="Darkened leaves and yellow-green center after firing"> |
 
-An early AI-assisted layout placed the flowers in a bowl. I kept the drawing, text, initial noise and personal LoRA strength (0.60) fixed. I increased the influence of the original painting from [0.20](evidence/graphs/bowl-020.json) to [0.35](evidence/graphs/bowl-035.json). I chose the second version for the space around its flowers, then shifted the stems to fit the rim. The darkening of the leaves became apparent only after firing. [Read the studio record](docs/07-ceramics.md).
+An early AI-assisted layout placed the flowers in a bowl. I kept the drawing, text, initial noise and personal LoRA strength (0.60) fixed. I increased the influence of the original painting from [0.20](evidence/graphs/bowl-020.json) to [0.35](evidence/graphs/bowl-035.json). I chose the second version for the space around its flowers, then shifted the stems to fit the rim. The greens and blues darkened during firing. I accepted the shift because the resulting contrast kept the pot and plant in focus. [Read the studio record](docs/07-ceramics.md).
 
 ## Research and implementation
 
-The portfolio has nine chapters. Chapters 01 and 02 introduce authorship and the [six-stage workflow](docs/02-workflow.md). Chapters 03–07 trace the process from a painting to fired clay. Chapter 08 reports four artists’ experiences. Chapter 09 reflects on the evidence and proposes further tests. The ceramic studies preceded some of the software experiments.
+The chapters follow the [studio workflow](docs/02-workflow.md). Some ceramic studies preceded the software experiments that revisited them. The [ComfyUI graph builder](technical/workbench/generation_engine.py) shows how a drawing, an image reference and optional LoRA weights enter a render.
 
 | Section | Research focus | Inspect the evidence |
 | --- | --- | --- |
@@ -34,13 +34,13 @@ The portfolio has nine chapters. Chapters 01 and 02 introduce authorship and the
 
 ### Artwork titles in the archive
 
-The chapters use the portfolio titles. The original labels remain in the [study records](evidence/decisions.tsv) and [translation files](evidence/translation/adopted.tsv) so each result can be traced to its source. The numbers below refer to *After Sophia Yang*.
+The titles below identify the source paintings and sketches. The original labels remain in the [study records](evidence/decisions.tsv) and [translation files](evidence/translation/adopted.tsv) so each result can be traced to its source. The numbers below refer to *After Sophia Yang*.
 
 | Portfolio title | Earlier label in the records | Evidence |
 | --- | --- | --- |
 | *Koi* · No. 03 | Fish | [Two layouts across three seeds](docs/06-feedback.md#counterexamples) |
 | *Cliff Face* · No. 04 | Colored Stones | [Guide comparison](docs/05-models.md#the-effect-of-a-guide) |
-| *Mondrian’s Garden* · No. 06 | White Blossoms | [White marks on clay](docs/07-ceramics.md#mondrians-garden) |
+| *Mondrian’s Garden* · No. 06 | White Blossoms | [White flowers on clay](docs/07-ceramics.md#mondrians-garden) |
 | *Swan Lake* · No. 08 | Swan | [Line samples](docs/03-translation.md#two-samples-in-swan-lake) |
 | *Withered Lotus* · No. 09 | Lotus Leaves | [Color accents](docs/06-feedback.md#withered-lotus-and-the-placement-of-accents) |
 | *Study for a Floral Diptych* | Flowers and a Vessel, Flowers and Vessel | [Bowl studies](docs/07-ceramics.md#study-for-a-floral-diptych) |
@@ -53,9 +53,9 @@ The chapters use the portfolio titles. The original labels remain in the [study 
 - **An edit can respect a boundary and still miss its target.** Seven masked *Koi* renders preserved every exterior pixel. In a separate color experiment, no selected pixels fell within tolerance when the prompt alone specified the colors. Adding swatches raised that share to 44.09% and 48.28% at the two seeds tested. [Local tests](docs/06-feedback.md#swatch-control)
 - **Personal LoRA remains experimental.** In a review with settings hidden, the study I singled out used both guidance inputs with the personal adapter disabled. Repeated training has yet to establish transfer of my decisions to a new painting. [Adapter experiments](docs/05-models.md#personal-lora)
 
-## What changed after four artist sessions
+## What I learned from four artists
 
-I met with four artists individually between October and late November 2026. Each brought three paintings. Three artists reviewed new compositions. The fourth revised the flat color study and the prompt, but no new composition came back. **Recording a decision at the point it happens preserves the artist’s contribution even when generation stops.** The [study method and anonymized findings](docs/08-limits.md#four-individual-sessions) distinguish decisions made during the trials from later technical checks.
+From October through late November 2026, I guided [four artists](docs/08-limits.md#four-individual-sessions) through the workflow individually. Each brought three of their own paintings. Their responses suggested ways to elicit the theme of a series, distinguish brushwork across regions and plan detail for the intended canvas size. One session also raised questions about control over private images and how to preserve an artist’s decisions when a subject restriction interrupts generation.
 
 I added an [artist-approved instruction for a new painting](docs/06-feedback.md#trying-one-judgment-on-a-new-work). Even a declined draft can help an artist identify a relationship, a condition and an exception. I verified the handoff with synthetic notes. Its effect on later paintings remains untested.
 

@@ -27,11 +27,11 @@ For each proposal I held the positive and negative text, reference image, seed a
 
 The [edge calculation](../technical/workbench/measure.py) uses a Sobel magnitude threshold of 0.15 and excludes a two-pixel boundary. Precision is the fraction of rendered edges near a guide edge. Recall is the fraction of guide edges recovered. F1 is their harmonic mean. The table uses four pixels of tolerance. [Two- and eight-pixel results](../technical/study-record.json) are preserved as sensitivity checks.
 
-All four comparisons improved at four pixels. They concern two paintings with repeated seeds. This evidence supports spatial control for these inputs. It does not establish generalization, aesthetic quality or a change of artistic intention.
+The guide improved alignment at a four-pixel tolerance in all four comparisons. For *Cliff Face*, I chose [R32](../evidence/plates/trials/stones-a.png) over [R34](../evidence/plates/trials/stones-b.png) before scoring. I wanted the diagonals to connect neighboring color planes. The scores tell me how closely each render follows its own drawing. My preference concerns the relationship between the planes.
 
 ## Personal LoRA
 
-A LoRA is a small set of learned adjustments I can switch on or off when I generate an image. I wanted to test whether it could carry my use of a line across a transparent wash into a different composition. My [two bowl studies](07-ceramics.md#study-for-a-floral-diptych) both used the early LoRA at strength 0.60. I changed the reference influence between the two studies. The retained *Withered Lotus* studies R17 and R31 and *Koi* R42 used no personal LoRA.
+For each new subject I had to choose references and describe recurring relationships again. I trained a LoRA, a small set of adjustable weights for a frozen base model, to see which of those relationships I could reuse across compositions. One test concerned the continuity of a line across a translucent wash. My [two bowl studies](07-ceramics.md#study-for-a-floral-diptych) both used the early LoRA at strength 0.60. I changed the reference influence between the two studies. The retained *Withered Lotus* studies R17 and R31 and *Koi* R42 used no personal LoRA.
 
 **During training**, I add noise to an encoded painting and measure the model’s prediction error. One update is a single adjustment to the LoRA using that error. The same example can contribute to many updates. **During generation**, strength determines how strongly those learned adjustments influence a new image. It has a separate control from the influence of the reference painting. **During review**, I hide those settings until after recording a preference.
 

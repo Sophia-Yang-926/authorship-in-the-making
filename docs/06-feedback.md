@@ -24,14 +24,14 @@ This example illustrates the interface. It is not a participant quotation.
 
 ## Withered Lotus and the placement of accents
 
-[Compare three linked details](https://jimengyang.com/#project/authorship/revision) in the landscape view. My initial note asked for touches of pale yellow and orange. I preferred the second revision for its range of warm hues, the recurrence of accents above and below, and the finer detail in the lower cluster. The [reference](../evidence/plates/trials/lotus-reference.png) is the guided second proposal from the [composition study](04-composition.md).
+[Compare three linked details](https://jimengyang.com/#project/authorship/revision) in the landscape view. My initial note asked for touches of pale yellow and orange. I chose R23 because the small yellow mark on the right echoes the denser cluster on the left. The [reference](../evidence/plates/trials/lotus-reference.png) is the guided second proposal from the [composition study](04-composition.md).
 
-| Revision | Direct input | Left | Middle | Right | Total changed |
+| Revision | Direct input | Left | Middle | Right | Pixels changed vs. reference |
 | --- | --- | ---: | ---: | ---: | ---: |
-| [R22](../evidence/plates/trials/lotus-a.png) | Reference | 11,646 | 0 | 0 | 11,646 |
-| [R23](../evidence/plates/trials/lotus-b.png) | [R11](../evidence/outputs/r11-anchor-461204.png), with a restoration from the reference | 6,651 | 527 | 1,308 | 8,486 |
+| [R22](../evidence/plates/trials/lotus-a.png) | Reference | 11,646 | 0 | 0 | 11,646 (2.54%) |
+| [R23](../evidence/plates/trials/lotus-b.png) | [R11](../evidence/outputs/r11-anchor-461204.png), with a restoration from the reference | 6,651 | 527 | 1,308 | 8,486 (1.85%) |
 
-I counted positions where at least one RGB channel differs from the **same reference**. The table follows the landscape display, rotated clockwise from the stored raster. The [record](../technical/study-record.json) retains native top, middle and bottom counts. R23 changed fewer positions but distributed them more widely. Its direct parent differs from R22. The comparison suggests a preference to test with color area held constant. It cannot isolate distribution from complexity or hue.
+I compared both revisions with the **same reference**, even though R23 started from R11. Each percentage is the share of the 458,752 pixels where at least one RGB channel changed. The table follows the landscape display, rotated clockwise from the stored raster. The [record](../technical/study-record.json) retains native top, middle and bottom counts. R23 changed fewer positions but distributed them more widely. Its direct parent differs from R22. The comparison suggests a preference to test with color area held constant. It cannot isolate distribution from complexity or hue.
 
 ## Choosing a check for a revision
 

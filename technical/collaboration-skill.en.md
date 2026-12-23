@@ -1,6 +1,6 @@
-# Painting collaboration protocol
+# Painting collaboration protocol · archived English excerpt
 
-English reading edition of selected rules from `painting-cocreation`, P3-PROTOCOL-0.30 (16 November 2026). This is a documented extract for readers, not a claim that these instructions train the image model's weights.
+This excerpt covers selected rules from version 0.30, dated 16 November 2026. For the flat color studies, see [version 0.33](skills/painting-cocreation-0.33.md). The [portfolio](https://jimengyang.com/#project/authorship/directions) presents the four instruction sets alongside their English readings.
 
 ## Begin with this painting
 

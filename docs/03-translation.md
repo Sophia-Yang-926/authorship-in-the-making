@@ -6,6 +6,8 @@ I translate the photographed painting into a flat color study before asking for 
 
 ## Instruction development
 
+I wrote and tested the first three instructions as I simplified the paintings. The fourth asks Gemini to interpret the result and propose compositions. The [portfolio viewer](https://jimengyang.com/#project/authorship/directions) pairs the original texts with English readings. The [earlier English excerpt](../technical/collaboration-skill.en.md) documents version 0.30.
+
 | Document | Purpose | Evidence |
 | --- | --- | --- |
 | [Painting protocol 0.33](../technical/skills/painting-cocreation-0.33.md) | Preserve placement, gaps and occlusion while simplifying surface marks. Return one study for review. | Eight paintings in the initial test cohort and a separate retry on a ninth work. |

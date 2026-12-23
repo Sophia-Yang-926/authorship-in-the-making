@@ -15,6 +15,18 @@ python3 -m venv .venv
 node --test technical/workbench/tests/*.test.mjs
 ```
 
+The inventory check also compares the training scripts and ComfyUI graphs with their archived [source manifest](../technical/source-manifest.json).
+
+### Compare the published Gemini instructions
+
+Save the [portfolio’s instruction file](https://jimengyang.com/assets/authorship/gemini-instructions.json) outside the checkout. Pass its local path to run the same checks and compare each original instruction with the [files used in the studio](../technical/skills/).
+
+```sh
+.venv/bin/python -B verify.py --gemini-instructions ../gemini-instructions.json
+```
+
+The comparison uses the filename and original text. It ignores translations and display labels. A missing, extra, repeated or edited instruction causes the check to fail.
+
 The [Python script](../verify.py) uses assertions. Leave optimization disabled. The Node tests use built-in modules, including Node’s TypeScript support. They require no package installation. Network access is unnecessary once the Python dependencies are present.
 
 ## Expected checks

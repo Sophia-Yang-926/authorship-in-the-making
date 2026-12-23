@@ -15,6 +15,12 @@ I distinguish three claims. **Authorship** concerns a contribution to the expres
 | Lucy A. Suchman, [Plans and Situated Actions](https://assets.cambridge.org/97805213/37397/frontmatter/9780521337397_frontmatter.pdf), Cambridge University Press, 1987 | People revise their actions in response to situated events. | I keep my first request, the image, my response and its revision together. I can compare the direction requested with the direction I saw. |
 | Nono Martínez Alonso, [Suggestive Drawing](https://nono.ma/suggestive-drawing), Harvard GSD, 2017 | A computational tool can respond to an artist’s mark with a suggestion. | I trace the artist’s next intervention and compare its intended and observed effects. |
 
+## How the research shaped the workbench
+
+[Shneiderman’s work on creativity support tools](https://doi.org/10.1145/1323688.1323689) informed my decision to keep the painting, proposals, revisions and fired surfaces together. I wanted to revisit choices made at different stages. [Lubart’s account of the computer as a coach](https://doi.org/10.1016/j.ijhcs.2005.04.002) helped me define the role of feedback. A recurring choice can become a suggestion. I decide whether to carry it into the next brief.
+
+I drew on [Deterding and colleagues’ mixed-initiative interfaces](https://doi.org/10.1145/3027063.3027072) to let either participant propose a change. I could redraw a guide, ask for another interpretation or stop. Following [Zimmerman, Forlizzi and Evenson’s research through design](https://doi.org/10.1145/1240624.1240704), I used the prototype to examine how a painter’s decisions could be documented as the work changed.
+
 ## An example of shared initiative
 
 | Painting | Generated abstraction | Landscape proposal |

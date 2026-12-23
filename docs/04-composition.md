@@ -31,7 +31,9 @@ I observed one continuation per branch at each step. The web interface exposed n
 
 ### Revising the direction during review
 
-I gave the seven selected works their labels after looking at them. **In rounds 2, 3 and 4 I requested a horizontal move and judged the selected result vertical.** The intermediate flat study let me reconsider the opening between green and dark red without introducing another object.
+My readings of the seven works were **1 · 0 · 0 · 0 · 1 · 0 · 1**. I used 0 for vertical development and 1 for a horizontal change in the role of a form. These labels describe my reading of each result. The table also preserves the original requests and the intermediate flat study, which I excluded from the count.
+
+Some later works felt closer to the source painting than earlier ones. The sequence records local choices, so counting changes of direction tells me little about the resemblance of the final image to the first. Over a longer sequence, which relationships might recur even after the forms that first carried them have disappeared?
 
 | Study | Request | My reading | Selected view |
 | --- | --- | --- | --- |

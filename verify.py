@@ -1,5 +1,6 @@
 """Rebuild archived graphs and check observed results. No generation or network access."""
 from pathlib import Path
+import argparse
 import csv
 import hashlib
 import json
@@ -50,6 +51,25 @@ def pixels(name, slot=None):
     return rgb(named(name, slot))
 
 
+def check_gemini_instructions(snapshot):
+    """Compare the portfolio's original instructions with the archived source files."""
+    folder = ROOT / "technical" / "skills"
+    local = {p.name: p for p in folder.iterdir() if p.suffix in {".md", ".txt"} and p.is_file()}
+    published = json.loads(snapshot.read_text(encoding="utf-8"))
+    originals = {}
+    for entry in published:
+        name = entry["file"]
+        if name in originals:
+            raise ValueError(f"Duplicate Gemini instruction file: {name}")
+        originals[name] = "\n".join(entry["original"])
+    if local.keys() != originals.keys():
+        raise ValueError(f"Gemini file list differs: {sorted(local.keys() ^ originals.keys())}")
+    for name, path in local.items():
+        if originals[name] != path.read_text(encoding="utf-8"):
+            raise ValueError(f"Gemini instructions differ: {name}")
+    print(f"Gemini instructions  {len(local)} originals match the portfolio snapshot")
+
+
 def inventories():
     listing = (ROOT / "SHA256SUMS").read_text().splitlines()
     hashes = {}
@@ -57,6 +77,9 @@ def inventories():
         digest, item = line.split("  ", 1)
         assert item not in hashes and sha(ROOT / item) == digest, item
         hashes[item] = digest
+    for entry in read("technical/source-manifest.json")["files"]:
+        path = "technical/" + entry["file"]
+        assert hashes[path] == entry["sha256"], path
     needed = table("evidence/portfolio-files.tsv")
     owned = [r for r in needed if r["role"] != "context"]
     assert len(needed) == 146 and len(owned) == 122
@@ -350,7 +373,13 @@ def local_edits():
 
 
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--gemini-instructions", type=Path, metavar="FILE",
+                        help="compare a local copy of gemini-instructions.json with technical/skills")
+    args = parser.parse_args()
     inventories()
+    if args.gemini_instructions is not None:
+        check_gemini_instructions(args.gemini_instructions)
     graphs()
     training()
     readings()

@@ -4,11 +4,11 @@
 
 ## What the record revealed
 
-I traced authorship by separating the source of a change from my reason for retaining it. In *Withered Lotus*, I initially asked for pale yellow and orange accents. I chose the [distributed version](06-feedback.md#withered-lotus-and-the-placement-of-accents) for its wider range of warm hues. Comparing the drafts helped me recognize how repetitions across the upper and lower areas and finer detail below shaped the rhythm I preferred. The changed area describes the extent of each edit. It cannot explain that preference.
+I tracked who initiated a change and why I chose to keep it. In *Withered Lotus*, I asked for touches of pale yellow and orange. I chose the [distributed version](06-feedback.md#withered-lotus-and-the-placement-of-accents) because a small yellow accent on the right echoed the dense cluster on the left. It changed less of the reference image, yet the repetition reached farther across the composition.
 
 In *Koi*, I selected the water in R35 while revising the fish. The [comparison across seeds](06-feedback.md#counterexamples) showed why a measurement from that pair alone was insufficient to predict how the two compositions would compare in another run.
 
-On clay, I deliberately widened the intervals between white marks in [*Mondrian’s Garden*](07-ceramics.md#mondrians-garden). In [*Study for a Floral Diptych*](07-ceramics.md#study-for-a-floral-diptych), I accepted an unexpected darkening of the leaves after firing because the light–dark contrast maintained the emphasis on the bowl’s center.
+The two tiles illustrate a distinction between intention and acceptance. When I adapted [*Mondrian’s Garden*](07-ceramics.md#mondrians-garden), I deliberately enlarged the small white flowers and spaced them farther apart to keep the contours legible. In the tile based on [*Study for a Floral Diptych*](07-ceramics.md#study-for-a-floral-diptych), the greens and blues darkened in the kiln. My decision came afterward. I accepted the shift because the contrast kept the pot and plant in focus.
 
 ## Whose criteria should the workbench learn?
 
@@ -41,8 +41,10 @@ In [four facilitated sessions](08-limits.md#four-individual-sessions), the same 
 
 **Test the personal adapter on unseen work.** Reserve entire paintings before selecting crops. Keep every crop of a work in the same split. Compare the same guide and image reference with and without the adapter over multiple seeds. Record both whole-image preferences and the local relationships an artist asks to preserve.
 
-**Test creative independence.** Have artists with different working methods select their own regions and criteria on the same image. Ask each to accept, correct or discard a proposed pattern. In a later session, remove the suggestions and observe what each participant independently notices and changes in a new work. The benefit to other creators remains a hypothesis.
+**Independent use.** I plan to give artists written instructions and observe where they need technical help. A private record of their choices would let them describe a draft before hearing my interpretation.
 
-**Return a fired color to the workbench.** Prepare paired samples with the same clay and underglaze, vary clear glaze coverage, and record kiln conditions and lighting. I would compare the resulting swatches with a later painting before treating any shift as predictable.
+**Artistic preferences.** Invite artists to state what matters for the next work, including intentions their earlier paintings may not reveal. Compare drafts with and without those preferences before disclosing which brief produced each one.
+
+**Scale and materials.** Compare the same composition at different sizes and in media beyond ceramics. Document which intervals and details the artist chooses to reinterpret for each surface.
 
 [Verification procedure](verification.md) · [Evidence index](../evidence/README.md)
