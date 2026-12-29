@@ -1,0 +1,58 @@
+/* Keep the working image at its true aspect ratio and the controls independent of its size. */
+dialog.pathEditor {
+  width:min(96vw,1310px); max-width:none; max-height:96dvh;
+  padding:clamp(18px,2.4vw,36px); font-size:1.125rem;
+}
+.pathEditor .pe-heading,.pathEditor .pe-row {
+  display:flex; align-items:center; flex-wrap:wrap; gap:4px clamp(18px,2vw,32px);
+}
+.pathEditor .pe-heading {justify-content:space-between; margin-bottom:1.1em}
+.pathEditor h2 {margin:0; font-size:clamp(1.6rem,2.5vw,2.25rem)}
+.pathEditor .pe-body {
+  display:grid; grid-template-columns:minmax(0,1fr) minmax(326px,32%);
+  gap:clamp(20px,3vw,46px);
+}
+.pathEditor .pe-stage {
+  display:grid; place-items:center; background:var(--wash);
+  height:clamp(310px,calc(88dvh - 205px),760px);
+}
+.pathEditor svg {background:white; touch-action:none; max-width:100%; max-height:100%}
+.pathEditor image {pointer-events:none}
+.pathEditor .pe-lines path {cursor:move}
+.pathEditor .pe-handles circle {cursor:grab}
+.pathEditor .pe-draw,.pathEditor .pe-draw .pe-lines path {cursor:crosshair}
+.pathEditor .pe-toolbar {margin:8px 0}
+.pathEditor [role=status] {font-size:1.065rem; color:var(--muted); max-width:65ch}
+.pathEditor :is(button,input,select,label) {font-size:1.125rem}
+.pathEditor button:disabled {opacity:.62}
+.pathEditor label {display:flex; align-items:center; gap:.6rem; font-weight:570}
+.pathEditor select {
+  appearance:auto; padding:3px 6px; flex:1; min-width:0; min-height:40px;
+  background:var(--wash); font-weight:450; color:var(--ink);
+}
+.pathEditor .pe-controls > .pe-row {margin:5px 0 18px; gap:0 19px}
+.pathEditor .pe-controls > .pe-row:last-child {margin-bottom:0}
+.pathEditor .pe-smooth {margin:16px 0}
+.pathEditor .pe-colors {display:flex; align-items:flex-start; gap:18px; margin-bottom:18px}
+.pathEditor .pe-colors label {display:grid; gap:6px}
+.pathEditor .pe-colors input {width:100%; height:40px; min-width:3.7rem; font-weight:400}
+.pathEditor input[type=number] {padding-left:8px; width:5.5rem; background:var(--wash)}
+.pathEditor input[type=color] {cursor:pointer}
+.pathEditor .pe-palette {display:flex; flex-wrap:wrap; gap:8px; margin:0 0 24px}
+.pathEditor .pe-palette button {
+  width:34px; min-height:34px; border:1px solid rgb(34 31 29 / 16%);
+}
+@media(hover:hover) and (prefers-reduced-motion:no-preference) {
+  .pathEditor .pe-palette button:hover {transform:scale(1.07)}
+}
+@media(max-width:820px) {
+  .pathEditor .pe-body {grid-template-columns:minmax(0,1fr)}
+  .pathEditor .pe-stage {height:clamp(240px,42dvh,440px)}
+  .pathEditor .pe-heading {margin-bottom:.55em}
+}
+@media(max-width:430px) {
+  .pathEditor label:has(select) {display:grid; gap:.25em}
+  .pathEditor select {width:100%}
+  .pathEditor .pe-colors {gap:12px}
+  .pathEditor .pe-heading .pe-row {width:100%; justify-content:space-between; gap:0 8px}
+}

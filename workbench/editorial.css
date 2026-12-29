@@ -1,0 +1,878 @@
+/* Regional contrast. The 3 × 3 buttons and the selected outline have the same bounds. */
+.spread:is(.review,.analysis) {grid-template-columns:59.5% 34.65%}
+.panels {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:var(--space) 4.58%}
+.mat {display:grid; align-items:end; justify-items:center; height:clamp(240px,33vh,430px)}
+
+.mapBox {
+  aspect-ratio:var(--ar); width:100%; max-height:100%; position:relative; overflow:hidden;
+}
+.panels .mapBox {width:min(100%,calc(clamp(240px,33vh,430px) * var(--ar)))}
+.mapBox img,.tiles {position:absolute; inset:0; width:100%; height:100%; max-width:none}
+.tiles {display:grid; grid-template-columns:repeat(3,1fr); grid-template-rows:repeat(3,1fr)}
+.tiles button {min-height:0; width:100%; position:relative}
+.tiles button:nth-child(3n+2) {border-inline:1px solid rgb(255 252 244 / 55%)}
+.tiles button:nth-child(n+4):nth-child(-n+6) {border-block:1px solid rgb(255 252 244 / 55%)}
+.tiles button:hover {background:rgb(255 255 255 / 18%)}
+.tiles button[aria-pressed="true"] {z-index:1; box-shadow:inset 0 0 0 2px white,inset 0 0 0 3px #292622a6,0 0 0 1px #292622a6}
+.tiles button:focus-visible {outline:3px solid #fdda8a; outline-offset:-6px}
+.quant figcaption {display:flex; gap:clamp(6px,1.6vw,26px); align-items:baseline; margin-top:10px}
+.quant strong {font-size:clamp(1.1875rem,1.65vw,1.5rem)}
+.quant .delta {font-size:var(--small); margin-left:auto; color:#484340}
+.quant .delta,.quant strong {white-space:nowrap}
+.quant .hint {margin-top:1px}
+.analysis .contrast-controls {align-self:stretch;min-width:0}
+.analysis .contrast-controls aside {position:sticky;top:16px}
+@media(max-height:760px), (max-width:980px){
+  .analysis .contrast-controls aside {position:static}
+}
+.fields {margin:clamp(26px,4.2vw,61px) 0 clamp(30px,5vw,72px); display:grid; gap:clamp(22px,4vw,60px)}
+.fields label {display:flex; gap:8px 16px; flex-wrap:wrap; align-items:center; justify-content:space-between}
+.fields select,.opts select {text-align:right; text-align-last:right; margin-left:auto}
+.fields option {text-align:left}
+.attach {margin-bottom:22px}
+.method {margin-top:26px; scroll-margin-block:24px}
+.method p {margin:.8em 0}
+.analysis aside>button {display:flex; margin-top:7px; align-items:center}
+.analysis .contrast-controls .lead {margin-top:16px}
+.analysis .region-result {margin:20px 0 16px}
+.analysis .region-result h3 {font-size:clamp(1.23rem,1.6vw,1.43rem);color:#693f36;font-weight:670;margin:0 0 7px}
+.analysis .region-result .fine {margin-top:12px}
+.analysis .region-versions {max-height:15rem;overflow:auto}
+.analysis .region-versions table {width:100%;font-variant-numeric:tabular-nums}
+.analysis .region-versions :is(th,td) {padding:5px 0 5px 8px;min-width:0;position:static;overflow-wrap:normal}
+.analysis .region-versions :is(th,td):first-child {padding-left:0;overflow-wrap:anywhere}
+.analysis .region-versions thead th {position:sticky;top:0;background:var(--paper);font-weight:625;color:var(--muted)}
+.analysis .region-versions tbody th {font-weight:500}
+.analysis .region-versions :is(td,th):nth-child(2){padding-inline:8px;text-align:center;background:#f6eeea;color:#58372d;font-weight:650}
+.analysis .region-versions td:not(:first-child){white-space:nowrap}
+.analysis .contrast-controls button:is(#show-method,[data-do="csv"]) {font-size:var(--small);font-weight:610;text-align:center;justify-content:center;border:1px solid #ab9389;border-radius:5px;min-height:44px;padding:8px 15px}
+.analysis .contrast-controls button:is(#show-method,[data-do="csv"]):hover {background:var(--wash)}
+.analysis .contrast-controls button#show-method {margin-bottom:12px}
+.analysis .contrast-controls .fields {display:grid;grid-template-columns:minmax(0,1fr);gap:22px;margin:26px 0 20px}
+.analysis .fields .fine {margin-top:6px}
+.analysis .scale-select,.analysis .scale-title,.analysis .fields label:has(.fit-choice) {display:flex;flex-direction:row;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.analysis .scale-title {gap:3px}
+.analysis .fields .fit-choice {position:relative;display:inline-block;max-width:100%;min-width:0;margin-left:auto}
+.analysis .fields .fit-choice :is(span,select) {font-size:var(--label);line-height:1.3;font-weight:530;border:1px solid #b09b93;border-radius:5px;padding:6px 12px;letter-spacing:normal;white-space:nowrap;min-height:42px}
+.analysis .fields .fit-choice span {display:block;visibility:hidden;overflow:hidden}
+.analysis .fields .fit-choice select {position:absolute;inset:0;width:100%;height:100%;margin:0;text-align:center;text-align-last:center}
+.analysis .fields .fit-choice select:focus-visible {outline-offset:2px}
+.analysis .scale-guide {font-size:var(--small);margin:14px 0 0}
+.analysis .scale-guide dt {color:var(--action);font-weight:650}
+.analysis .scale-guide dd {margin:3px 0 14px}
+button.method-info {border:0;border-radius:50%;position:relative;display:grid;place-items:center;min-height:40px;width:40px;height:40px;flex:none;font:600 18px/1 var(--serif);color:var(--action)}
+button.method-info::after {content:"";position:absolute;inset:8px;border:1.45px solid currentColor;border-radius:50%}
+button.method-info:is(:hover,[aria-expanded=true]) {background:var(--wash)}
+.analysis .contrast-controls #show-method {margin-top:16px;line-height:1.35}
+table {border-collapse:collapse; min-width:100%; text-align:right; font-size:var(--small)}
+caption {text-align:left; font-weight:625; padding:12px 0}
+th {font-weight:625}
+th:first-child {text-align:left; position:sticky; left:0; background:var(--paper); z-index:1; min-width:8em}
+th,td {padding:.48em .6em}
+.highlight {background:#f5ece7}
+.entryStats {display:flex; flex-wrap:wrap; gap:6px 22px; margin:18px 0 8px; font-size:var(--small)}
+.entryStats b {width:100%; font-size:inherit}
+.entryStats span {display:block}
+#show-method {margin-top:26px}
+#show-method[aria-expanded=true] {font-weight:625; color:var(--ink)}
+.method {grid-column:1/-1}
+.analysis .calculation {display:block;width:100%;padding:4px 0 22px}
+.analysis .calculation p {width:100%;margin:0 0 12px;line-height:1.5;font-size:var(--small)}
+.analysis .calculation p strong {color:var(--action);font-weight:650}
+@media screen and (max-width:850px) {
+  th:first-child {min-width:6.7em}
+}
+
+/* The continuous rule ends at the two points traced around the painted branch. */
+.archive .artTitle {margin-bottom:34px}
+.register {
+  --sprig:clamp(136px,14.72vw,228px);
+  display:grid; grid-template-columns:25.35% 68.45%; justify-content:space-between; position:relative;
+  border-top:1px solid var(--rule); border-right:1px solid var(--rule);
+  padding:clamp(26px,2.72vw,44px) 3% clamp(30px,3.15vw,51px);
+}
+.register::before,.register::after {content:""; background:var(--rule); position:absolute; z-index:-1}
+.register::before {inset:0 auto calc(var(--sprig)*.967 - 1px) 0; width:1px}
+.register::after {inset:auto -1px 0 calc(var(--sprig)*.79); height:1px}
+.branch {position:absolute; pointer-events:none; left:calc(var(--sprig)*-.2075); bottom:calc(var(--sprig)*-.16); width:var(--sprig); aspect-ratio:212/239}
+.branch img,.branch svg {position:absolute; width:100%; height:100%; object-fit:contain}
+.branch svg {stroke:var(--rule)}
+.branch img {opacity:.68}
+.foundations {padding:5px 0 calc(var(--sprig) * .9); align-self:start}
+.foundations p {margin:9px 0 clamp(22px,3vw,44px)}
+.entries {display:grid; gap:clamp(38px,4vw,66px); align-content:start}
+.entry {display:grid; grid-template-columns:48.2% 45.45%; justify-content:space-between; align-items:start}
+.platesRecord {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8.05%}
+.foundations .platesRecord {gap:6.9%}
+.printArt {width:100%; aspect-ratio:1; cursor:zoom-in; display:block; min-height:0}
+.printArt img,.printArt svg {width:100%; height:100%; object-fit:contain}
+.printArt:not(button) {cursor:default}
+.platesRecord figcaption {margin-top:7px}
+.finding {display:flex; flex-direction:column; min-height:clamp(168px,15.9vw,250px)}
+.finding h2 {font-size:clamp(1.65rem,2.34vw,2.1rem)}
+.finding .hint {margin-top:2px}
+.finding .reason {margin:.85em 0 .35em; text-wrap:pretty; max-width:33ch; white-space:pre-line}
+.note {margin:.8em 0; font-size:var(--small); break-inside:avoid}
+.note+.note {margin-top:0}
+.note p {white-space:pre-line; text-wrap:pretty}
+.finding .technical {margin-top:auto}
+.technical[open] {margin-top:14px}
+.technical h3,.technical .platesRecord,.technical .record {margin:16px 0}
+.entry:has(.technical[open]) {grid-template-rows:auto auto}
+.entry:has(.technical[open]) .finding {display:contents}
+.entry:has(.technical[open]) .platesRecord:first-child {grid-column:1; grid-row:1}
+.entry:has(.technical[open]) .technical {grid-column:1/-1; grid-row:2}
+.entry:has(.technical[open]) .technical .platesRecord {max-width:48.2%}
+.exports {gap:16px min(12vw,180px); margin-top:clamp(38px,3.9vw,65px)}
+.exports button:first-child {margin-right:auto}
+.appendix {margin-top:clamp(50px,6vw,96px)}
+.appendix details[open] {width:100%}
+.proposalIndex>div {display:grid; gap:var(--space); grid-template-columns:repeat(4,minmax(0,1fr)); margin:24px 0}
+.proposalIndex svg {height:116px; width:100%}
+.proposalIndex b {display:block}
+
+
+/* Narrow work areas keep the same order, with a separate row for stage navigation. */
+@media screen and (max-width:1200px) {
+  :root {--side:4.2vw}
+  .spread {grid-template-columns:47% 46%}
+  .spread:is(.review,.analysis) {grid-template-columns:55% 40%}
+  .review .actions {column-gap:15px}
+  .artTitle {margin-bottom:22px}
+  .artTitle .painting {font-size:clamp(2.15rem,3.65vw,2.75rem)}
+  .intro h1 {font-size:6.6vw}
+  .intro .actions {column-gap:3vw; margin-top:2vw}
+  .intro p {margin-top:1.2vw}
+  .fields {gap:27px; margin:32px 0 42px}
+  .fields label {font-size:1.1rem}
+  .mat {height:270px}
+  .panels .mapBox {width:min(100%,calc(270px * var(--ar)))}
+  .published .mat {height:auto}
+  .quant figcaption {column-gap:10px}
+  .review .plates {gap:5%}
+  .entry {grid-template-columns:46% 49%}
+  .finding h2 {font-size:1.65rem}
+  .register {grid-template-columns:26% 70%}
+  .foundations .painting {font-size:2.4rem}
+  .platesRecord figcaption {font-size:1rem}
+  .actions,.studyLinks {column-gap:12px}
+  .studyFrame::before {inset-inline:-4%}
+  .analysis aside {position:static}
+}
+@media screen and (max-width:1030px) {
+  .bar {flex-wrap:wrap; padding:18px 0 0; min-height:0}
+  nav {width:100%; order:3; justify-content:center; gap:6vw; padding-top:6px}
+  .intro {padding-left:4.3%; padding-right:2%}
+  .intro .primary {font-size:1.0625rem}
+  .intro .actions {margin-top:1vw; column-gap:2.4vw}
+  .intro p {font-size:1.0625rem; max-width:96%}
+  .intro h1 {font-size:6.15vw}
+  .slider {grid-template-columns:minmax(0,1fr) 30% 2.6em; gap:8px}
+  .register {grid-template-columns:100%; padding:26px 32px; row-gap:36px}
+  .foundations {display:grid; grid-template-columns:48% 48%; justify-content:space-between; align-items:start; align-content:start; padding:0}
+  .foundations .platesRecord {grid-row:1/3; grid-column:2}
+  .foundations p {align-self:start; margin:0}
+  .entries {margin-bottom:108px}
+  .platesRecord figcaption {font-size:var(--small)}
+  .entry {grid-template-columns:48% 47%}
+  .entry .platesRecord {align-self:start}
+  .fields label {align-items:flex-start; flex-direction:column; gap:0}
+  .fields select {margin:0; text-align-last:left}
+  .panels {gap:24px}
+  .quant figcaption {flex-wrap:wrap; gap:0 20px}
+  .quant figcaption>span:first-child {width:100%}
+  .quant .delta {margin-left:0}
+  .tools {gap:6px 14px}
+}
+@media screen and (max-width:850px) {
+  :root {--side:clamp(20px,5.6vw,48px)}
+  .spread {display:block}
+  .artTitle {min-height:0; margin:0 0 22px}
+  .spread aside {margin-top:36px; padding:0}
+  .spread:not(.analysis) .sheet {margin:auto}
+  .artTitle .painting {font-size:2.5rem}
+  .plates {gap:5%}
+  .plate,.review .plate {max-height:54vh}
+  .imageOptions,.annotation,.tools,.reviewActions {margin-top:16px}
+  .review .artTitle {margin-bottom:18px}
+  .analysis .fields {display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px}
+  .analysis .fields label {font-size:var(--label)}
+  .quant figcaption>span:first-child {width:auto}
+  .quant .delta {margin-left:auto}
+  .studyLinks,.compose aside>.actions,.review aside>.actions {margin-top:26px}
+  .intro p {font-size:1rem; line-height:1.34}
+  .intro .primary {font-size:1rem; min-height:36px}
+  .intro .actions {column-gap:12px}
+  .intro {padding-left:3.5%; padding-right:1%}
+  .intro h1 {font-size:6.05vw; line-height:1.06}
+  .byline {margin-top:24px}
+  .entry {grid-template-columns:44% 50%}
+  .platesRecord figcaption {font-size:1rem}
+  .archive h1 {font-size:2rem}
+  .exports {gap:12px 36px}
+}
+@media screen and (max-width:720px) {
+  .bar {gap:2px 12px; padding-top:14px}
+  .brand {font-size:1.22rem}
+  .connections {gap:20px}
+  .byline,.byline button {font-size:1.0625rem}
+  .frontispiece {margin:0 auto; max-width:510px}
+  .illustration {width:83%; margin:auto}
+  .illustration svg {display:none}
+  .intro {position:relative; inset:auto; padding:0 7% 24px; text-align:center; border:1px solid var(--rule); border-top:0}
+  .intro::before,.intro::after {
+    content:""; position:absolute; bottom:100%; height:clamp(40px,13vw,80px);
+    width:28%; border-top:1px solid var(--rule)
+  }
+  .intro::before {left:-1px; border-left:1px solid var(--rule)}
+  .intro::after {right:-1px; width:53%; border-right:1px solid var(--rule)}
+  .intro h1 {font-size:clamp(2.4rem,7.7vw,3.3rem); margin:4px 0 12px; line-height:1.08; text-wrap:balance}
+  .intro h1 br {display:none}
+  .intro p {font-size:1.125rem; line-height:1.4; margin:0 auto; text-wrap:pretty}
+  .intro .actions {justify-content:center; margin-top:20px; gap:4px 24px}
+  .intro .primary {font-size:1.14rem; min-height:42px}
+  .byline {flex-direction:column; gap:4px; text-align:center}
+  .artTitle {gap:5px 18px}
+  .sheet .artTitle .painting {font-size:clamp(2rem,6.75vw,2.5rem)}
+  .analysis .fields {display:grid; gap:14px}
+  .fields {grid-template-columns:1fr}
+  .fields label {flex-direction:row; align-items:center; gap:2px 15px}
+  .fields select {margin-left:auto; text-align-last:right}
+  .quant figcaption {gap:3px 10px}
+  .quant figcaption>span:first-child {width:100%}
+  .quant .delta {margin-left:0}
+  .published .quant figcaption {justify-content:space-between}
+  .entries {gap:36px}
+  .entry {display:block}
+  .entry:has(.technical[open]) .finding {display:flex}
+  .entry:has(.technical[open]) .technical .platesRecord {max-width:none}
+  .entry .finding {min-height:0; margin-top:14px}
+  .finding .technical {margin-top:4px}
+  .platesRecord {gap:5%}
+  .platesRecord figcaption {font-size:1.0625rem}
+  .foundations {display:block}
+  .foundations p {margin:6px 0 20px}
+  .foundations .painting {font-size:2.05rem}
+  .register {padding:24px; --sprig:110px}
+  .entries {margin-bottom:86px}
+  .exports {column-gap:22px; margin-top:30px}
+  .appendix {margin-top:38px}
+  .proposalIndex>div {grid-template-columns:1fr 1fr}
+}
+@media screen and (max-width:570px) {
+  .bar {justify-content:center}
+  .brand {width:100%; text-align:center}
+  .connections {justify-content:center; gap:30px}
+  nav {gap:0; justify-content:space-between; padding-top:0}
+  nav button {font-size:clamp(.95rem,4.22vw,1.125rem)}
+  #work {padding-top:22px}
+  .artTitle,.review .artTitle,.archive .artTitle {margin-bottom:16px}
+  .sheet .artTitle .painting {font-size:clamp(2rem,8.65vw,2.6rem)}
+  .spread aside {margin-top:28px}
+  .lead {margin:14px 0 22px}
+  .pair {column-gap:12px}
+  .actions,.studyLinks,.tools,.group,.review .group {gap:4px 12px}
+  .tools button,.group button,.review .group button {font-size:clamp(1rem,4.22vw,1.125rem)}
+  .imageOptions {gap:2px 12px}
+  .imageOptions summary {font-size:1.0625rem}
+  .fields label,.fields select,.fields .hint {font-size:1.0625rem}
+  .slider {grid-template-columns:1fr 3em; gap:0 12px; padding-top:8px}
+  .slider input {grid-column:1/-1; grid-row:2}
+  .slider span,.slider output,figcaption {font-size:1.0625rem}
+  .slider output {text-align:right}
+  .register {padding:20px}
+  .archive .exports,.archive .appendix {display:grid; grid-template-columns:100%; gap:2px}
+  .archive .appendix {margin-top:14px}
+  .analysis .panels {gap:21px 12px}
+  .quant .delta,.quant .hint,.quant figcaption {font-size:1rem}
+  .quant strong {font-size:1.13rem}
+  .quant figcaption {line-height:1.25}
+  .panels .mapBox {width:min(100%,calc(48vw * var(--ar)))}
+  .panels:not(.published) .mat {height:48vw}
+  .versions {gap:24px}
+  .version {width:220px}
+  dialog {padding:22px}
+}
+@media screen and (max-width:370px) {
+  :root {--side:16px}
+  .intro .actions {flex-direction:column}
+  .tools {display:grid; grid-template-columns:1fr 1fr}
+  .review .group {display:grid; justify-content:start}
+  .quant .delta {width:100%}
+}
+@media (forced-colors:active) {
+  select,input[type=range] {appearance:auto}
+  button,summary {border:1px solid ButtonText}
+  [aria-current="step"],button[aria-pressed="true"] {outline:3px solid Highlight}
+}
+
+
+/* The cover keeps the painting and its contour together at every width. */
+#start-page {font-weight:550;white-space:nowrap}
+#resume-project {max-width:min(42vw,360px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#credit {font-size:clamp(1.5rem,1.9vw,1.82rem);font-variation-settings:"opsz" 28;font-weight:485}
+#welcome {margin-inline:auto;container-type:inline-size}
+.explore .sample-instruction {color:var(--muted);font-size:var(--small);margin-bottom:1.05em}
+.explore aside:has(.sample-instruction) .direction+.direction {margin-top:clamp(26px,3vw,50px)}
+.explore aside:has(.sample-instruction) .primary {margin-top:clamp(24px,2.6vw,42px)}
+@media screen and (min-width:901px) {
+  body:has(#welcome:not([hidden])) {--max-width:clamp(960px,calc(185dvh - 300px),1390px)}
+}
+@media screen and (max-width:360px) {
+  .explore .direction h2 {font-size:1.68rem}
+}
+#welcome h1 {outline:none}
+#welcome h1 span {display:block}
+#welcome em {font:italic 510 1em/1.1 var(--serif)}
+#welcome button {transition:color .16s ease}
+#welcome button span {display:block}
+#welcome button small {font-weight:410;line-height:1.32;margin-top:.28em;text-wrap:pretty}
+#welcome .intro {justify-content:center}
+#welcome .intro .actions {display:grid;width:100%;grid-template-columns:1fr 1fr;gap:1.45em;align-items:start}
+#welcome .intro .actions button {display:block;line-height:1.26;min-height:46px;font-weight:615}
+#welcome .byline button {font-weight:560}
+#welcome .byline small {font-size:clamp(1rem,1.26vw,1.17rem)}
+@media screen and (min-width:901px) {
+  #welcome .intro {padding:1.2cqw 2.35cqw 1.4cqw 5.2cqw}
+  #welcome .intro h1 {font-size:clamp(2.8rem,6.43cqw,5.85rem);line-height:1.035;font-weight:475;letter-spacing:-.034em}
+  #welcome .intro p {font-size:clamp(1.1rem,1.69cqw,1.4rem);margin-top:1.55cqw;max-width:38ch;line-height:1.38}
+  #welcome .intro .actions {margin-top:2.05cqw;gap:1.55cqw}
+  #welcome .intro .actions button {font-size:clamp(1.085rem,1.78cqw,1.49rem)}
+  #welcome .intro .actions small {font-size:clamp(.995rem,1.4cqw,1.14rem)}
+  #welcome .byline button {font-size:clamp(1.11rem,1.6cqw,1.3rem)}
+}
+@media screen and (min-width:901px) and (max-width:1080px) {
+  #welcome .intro {padding:0 1.7cqw 0 4.1cqw}
+  #welcome .intro h1 {font-size:5.7cqw}
+  #welcome .intro p {font-size:1.04rem;margin-top:1.1cqw;max-width:100%}
+  #welcome .intro .actions {margin-top:1.55cqw;gap:1.4cqw}
+  #welcome .intro .actions button {font-size:1.04rem}
+}
+@media screen and (min-width:901px) and (min-aspect-ratio:8/5) {
+  #welcome .frontispiece {margin-top:-1.45vw}
+  #welcome .byline {margin-top:.6vw;padding-bottom:18px}
+}
+@media screen and (max-width:900px) {
+  #welcome {max-width:645px;margin:auto;padding-bottom:20px}
+  #welcome .frontispiece {margin:auto;max-width:100%}
+  #welcome .illustration {width:min(67%,300px);margin:auto}
+  #welcome .illustration svg {display:none}
+  #welcome .intro {
+    position:relative;left:auto;top:auto;right:auto;bottom:auto;padding:0 5% 1.6em;
+    text-align:center;border:1px solid var(--rule);border-top:0
+  }
+  #welcome .intro::before,#welcome .intro::after {
+    content:"";position:absolute;bottom:100%;height:min(11cqw,54px);width:calc(50% - min(15cqw,68px));
+    border-top:1px solid var(--rule)
+  }
+  #welcome .intro::before {left:-1px;border-left:1px solid var(--rule)}
+  #welcome .intro::after {right:-1px;width:calc(50% + min(1cqw,5px));border-right:1px solid var(--rule)}
+  #welcome .intro h1 {font-size:clamp(2.46rem,11.4cqw,3.95rem);line-height:1.02;margin:7px 0 14px}
+  #welcome .intro p {max-width:40ch;margin:0 auto;font-size:clamp(1.04rem,3.7cqw,1.2rem);line-height:1.4}
+  #welcome .intro .actions {margin-top:22px;gap:16px}
+  #welcome .intro .actions button {text-align:center;font-size:1.16rem}
+  #welcome .intro small {font-size:1rem}
+  #welcome .byline {justify-content:center;margin:25px 0 0}
+  #welcome .byline button {font-size:1.12rem;text-align:center}
+}
+@media screen and (max-width:600px) {
+  #welcome .intro .actions {grid-template-columns:100%;gap:16px}
+  #welcome .intro .actions button {width:100%}
+  #welcome .intro {padding:0 5% 22px}
+  #welcome .intro h1 {font-size:clamp(2.26rem,12.25cqw,3rem)}
+  #welcome .byline {padding-bottom:8px}
+  #credit {width:auto;font-size:1.32rem}
+  .bar {justify-content:space-between;gap:2px 10px;padding-top:8px}
+  .connections {gap:16px}
+  .connections button,#start-page {font-size:1.045rem}
+  #resume-project {order:3;max-width:100%;width:100%;text-align:center}
+  nav {padding-top:0;justify-content:space-between;gap:0}
+}
+@media screen and (max-width:375px) {
+  .connections {gap:12px}
+  .connections button,#start-page {font-size:1rem}
+  #welcome .intro p {font-size:1rem}
+}
+@media (prefers-reduced-motion:reduce) {#welcome button {transition:none}}
+
+/* A full original at the center, with only the adjacent paintings cropped. */
+body:has(.sample-gallery) {display:flex;flex-direction:column;min-height:100svh}
+main:has(.sample-gallery),#work:has(>.sample-gallery) {
+  display:flex;flex-direction:column;flex:auto;width:100%;max-width:none;margin:0;padding:0;
+}
+#work>.sample-gallery {
+  display:flex;flex-direction:column;align-items:center;justify-content:center;flex:auto;
+  text-align:center;padding:5px 0 clamp(22px,4.3svh,58px);
+}
+.sample-gallery h1 {outline:none;font-size:clamp(2.06rem,3.25vw,3.3rem);font-weight:480;letter-spacing:-.024em}
+#sample-guide {font-size:var(--small);color:var(--muted);margin:7px auto 0;text-wrap:balance}
+.sample-stage {
+  position:relative;flex:auto;width:100%;min-height:195px;max-height:min(57vw,800px);
+  margin-top:clamp(20px,3.4svh,40px);
+}
+.sample-list {
+  position:absolute;inset:0;container-type:size;isolation:isolate;
+  margin:auto;width:100%;max-width:clamp(540px,calc(268svh - 760px),1920px);height:auto;
+  overflow:hidden;overflow:clip;touch-action:pan-y pinch-zoom;
+  user-select:none;-webkit-user-select:none;cursor:grab;
+}
+.sample-list button {
+  --fit:52cqw;--step:calc(41cqw + 22%);--scale:calc(1 - var(--distance) * .19);
+  --full:min(100cqh * var(--ratio),var(--fit));
+  --preview:calc(min(100cqh,var(--fit) / 1.065) * var(--ratio));
+  position:absolute;top:50%;left:50%;display:block;min-height:0;
+  width:calc(var(--full) + (var(--preview) - var(--full)) * var(--distance));
+  transform:translate3d(calc(-50% + var(--place) * var(--step)),-50%,0) scale(var(--scale));
+  opacity:calc(1 - var(--distance) * .69);
+  transition:transform .42s cubic-bezier(.22,.7,.2,1),width .42s cubic-bezier(.22,.7,.2,1),opacity .36s ease;
+}
+.sample-list button[aria-current=true] {z-index:1}
+.sample-list button:focus-visible {outline:2px solid var(--action);outline-offset:-3px}
+.sample-list button:focus-visible:not([aria-current=true]) {opacity:.57}
+.sample-list img {width:100%;height:auto;pointer-events:none}
+.sample-list.dragging,.sample-list.dragging button {cursor:grabbing}
+.sample-list.dragging button,.sample-list button.reposition {transition:none}
+.sample-gallery em {font:italic 510 1em/1.18 var(--serif);color:inherit;white-space:nowrap}
+.sample-caption {
+  color:var(--ink);font-size:clamp(1.65rem,2.4vw,2.35rem);line-height:1.21;
+  margin:clamp(15px,2.5svh,32px) auto 0;white-space:nowrap;
+}
+.sample-position {position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%)}
+.sample-gallery>.primary {display:block;margin:6px auto 0;font-weight:600}
+.sample-gallery>.text {display:block;margin:10px auto 0;text-align:center;font-size:var(--small)}
+@media (hover:hover) {
+ .sample-list:not(.dragging) button[aria-current=false]:hover {opacity:.47}
+}
+@media (max-width:1030px) {
+  #work>.sample-gallery {padding-top:16px}
+  .sample-stage {max-height:63vw}
+  .sample-list button {--fit:57cqw;--step:calc(43cqw + 24%)}
+}
+@media (max-width:720px) {
+  #work>.sample-gallery {padding-top:clamp(14px,3svh,30px)}
+  #sample-guide {max-width:30ch;font-size:1.0625rem}
+  .sample-stage {max-height:85vw}
+  .sample-list button {--fit:68cqw;--step:calc(44cqw + 29%)}
+  .sample-caption {font-size:clamp(1.42rem,6.5vw,1.85rem)}
+}
+@media (max-width:480px) {
+  .sample-stage {max-height:92vw}
+  .sample-gallery h1 {font-size:clamp(1.85rem,8vw,2.25rem)}
+}
+@media (max-height:690px) {
+  #work>.sample-gallery {padding-block:6px 16px}
+  .sample-gallery h1 {font-size:1.92rem}
+  #sample-guide {font-size:1rem;margin-top:4px}
+  .sample-stage {margin-top:14px}
+  .sample-caption {margin-top:10px;font-size:1.5rem}
+  .sample-gallery>.primary {margin-top:2px}
+}
+@media (prefers-reduced-motion:reduce) {
+ .sample-list button {transition:none}
+}
+
+/* A printed record keeps the prompts, guides and decisions, including collapsed sections. */
+/* Group the study tools in one disclosure. The palette sets the top edge
+   of the existing frame, with a single next action below the instructions. */
+.study {padding-bottom:clamp(32px,5vh,75px)}
+.study .lead {margin:clamp(14px,1.45vw,24px) 0 clamp(24px,2.2vw,36px);max-width:52ch}
+.study .priorities {padding-block:clamp(24px,2.6vw,44px) clamp(22px,2vw,34px)}
+.study .priorities .pair {gap:3px 14px;align-items:baseline}
+.study .priorities p {margin:9px 0 17px;font-size:var(--small)}
+.study .priorities #intent-status {margin:12px 0 0;color:var(--action)}
+.study #intent-status.note {color:#783a30}
+.study .priorities .primary {display:block;width:fit-content;min-height:46px;padding:11px 22px;background:#f4ebe6;color:var(--strong);font-weight:635}
+.study .priorities>button,.study .method .actions {margin-top:20px}
+.study .method .actions {justify-content:flex-start;gap:14px 24px}
+.study #study-advanced {margin-top:19px;scroll-margin-block:22px}
+.study #study-advanced>summary,.study-options .earlier-proposals>summary {
+  display:flex;min-height:42px;width:fit-content;font-weight:610;
+  padding:7px 16px;color:var(--action);background:var(--wash);border-radius:4px;
+}
+.study #study-advanced[open]>summary,.study-options .earlier-proposals[open]>summary {
+  background:#ecded7;color:var(--strong);margin-bottom:0;
+}
+.study .study-options {
+  display:grid;grid-template-columns:minmax(0,1fr);align-items:start;
+  background:#fbf8f5;padding:9px clamp(9px,1vw,17px);container-type:inline-size;
+}
+.study-options .study-tool {
+  display:grid;grid-template-columns:minmax(0,1fr) 6.25em;
+  gap:2px 15px;align-items:center;min-width:0;width:100%;padding:12px 9px;
+  color:var(--ink);font-size:var(--small);line-height:1.32;cursor:pointer;
+  text-align:left;white-space:normal;overflow-wrap:anywhere;
+}
+.study-options .study-tool-name {font-weight:610;font-size:var(--label)}
+.study-options .study-tool-info {grid-column:1;color:var(--muted);font-weight:400}
+.study-options .study-tool-action,.study-options .historyPicker select {
+  grid-column:2;grid-row:1/3;align-self:center;min-height:42px;
+  border:1px solid #bda59c;border-radius:4px;
+  background:#fffefd;color:var(--action);font-weight:600;font-size:var(--small);
+  padding:7px 9px;text-align:center;text-align-last:center;line-height:1.28;
+}
+.study-options .study-tool-action {display:grid;place-items:center}
+.study-options .historyPicker select {text-align:start;text-align-last:start}
+.study-options .earlier-proposals {padding:10px 9px}
+.study-options .lineOption {font-weight:600;min-height:42px}
+@media(hover:hover){
+  .study #study-advanced>summary:hover,.study-options .earlier-proposals>summary:hover {background:#eddcd5}
+  .study-options .study-tool:hover .study-tool-action,
+  .study-options .historyPicker select:hover {border-color:#926459;background:#f2e6e0;color:var(--strong)}
+}
+.study-options .study-tool:active .study-tool-action {background:#68473f;color:white}
+.study-options .study-tool:focus-visible {outline:none}
+.study-options .study-tool:focus-visible .study-tool-action {outline:2px solid #875046;outline-offset:3px}
+@container (max-width: 365px) {
+  .study-options .study-tool {gap:5px 8px;padding:10px 4px;grid-template-columns:minmax(0,1fr) 5.8em}
+  .study-options .study-tool-info {grid-column:1/-1;grid-row:2}
+  .study-options .study-tool-action {grid-row:1;min-height:42px;padding-inline:4px}
+}
+.study-options .hint {margin-top:2px}
+.study-options .studyTargets {margin-top:12px}
+.study-options .historyPicker {margin:0}
+.sketch-summary {margin-top:22px;max-width:56ch}
+.sketch-summary p+p {margin-top:6px}
+.sketch-summary .pair {justify-content:start;gap:2px 18px;margin-bottom:5px;align-items:baseline}
+@media screen and (min-width:851px) and (min-height:600px) {
+ .spread.study .sheet {position:sticky;top:18px}
+}
+.sketch-summary button {margin-top:4px;font-size:var(--small)}
+.sketch-summary+.annotation {margin-top:4px}
+#welcome .byline {justify-content:space-between;align-items:flex-start}
+#resume-actions {display:flex;flex-direction:column;align-items:flex-end;max-width:50%}
+#resume-actions button {text-align:right}
+#welcome #resume-project {max-width:100%;font-size:var(--small);font-weight:465;min-height:36px}
+@media (hover:hover) {
+ .study .priorities .primary:not(:disabled):hover {background:#efdfda;color:#713543}
+}
+@media screen and (min-width:851px) and (max-height:790px) {
+ .study .lead {margin:14px 0 21px}
+ .study .priorities {padding-block:22px}
+ .study .priorities>button,.study .method .actions {margin-top:15px}
+ .study #study-advanced {margin-top:12px}
+}
+@media screen and (max-width:850px) {
+ .study .sheet,.spread.study aside {max-width:620px;margin-inline:auto}
+ .study .lead {margin:12px 0 20px}
+ .study #study-advanced {margin-top:14px}
+ #welcome .byline {align-items:center}
+}
+@media screen and (max-width:720px){
+ #welcome .byline {flex-direction:column;align-items:center;gap:24px}
+ #resume-actions {max-width:100%;align-items:center}
+ #welcome #resume-actions button {text-align:center}
+ .study .priorities .primary {padding-inline:17px}
+ .study .priorities label {font-size:1.13rem}
+}
+
+@media print {
+  @page {margin:14mm}
+  :root {--label:11pt; --small:10pt; --side:0px; --space:12pt; color:black; background:white}
+  body {font-size:11pt; line-height:1.34; print-color-adjust:exact; -webkit-print-color-adjust:exact}
+  header,#alert,#trail,.branch,.exports,.archive button:not(.printArt),.register::before,.register::after {display:none!important}
+  #work,#work>.archive {padding:0}
+  .archive {display:flex; flex-direction:column}
+  .archive .artTitle {margin:0 0 20pt; min-height:0}
+  .archive h1 {font-size:24pt}
+  .register {display:contents}
+  .foundations {padding:0; width:100%}
+  .foundations .painting {font-size:20pt}
+  .foundations p {margin:8pt 0 12pt}
+  .platesRecord {gap:10pt; max-width:100%; break-inside:avoid}
+  .platesRecord figcaption {text-align:center; font-size:10pt}
+  .printArt {height:105pt; aspect-ratio:auto}
+  .foundations .printArt {height:142pt}
+  .entries {order:3; display:block}
+  .entries .entry {display:block; break-before:page}
+  .entry:has(.technical[open]) .finding,.entry .finding {display:block; min-height:0; margin:12pt 0}
+  .finding h2 {font-size:16pt}
+  .finding .reason {max-width:none; margin-top:6pt}
+  .note,.technical h3,.technical .platesRecord,.technical .record,.technical[open],.entryStats {margin:6pt 0}
+  .technical .platesRecord,.entry:has(.technical[open]) .technical .platesRecord {max-width:100%}
+  .technical .printArt {height:75pt}
+  details[open]>summary {font-size:13pt; min-height:0; margin:10pt 0 5pt; break-after:avoid}
+  .note b, .note p {display:inline; font-size:10pt; white-space:pre-line}
+  .note b {margin-inline-end:7pt}
+  .appendix {display:block; margin:15pt 0 0}
+  .proposalIndex>div {margin:12pt 0}
+  .proposalIndex svg {height:75pt}
+  .proposalIndex {break-inside:avoid}
+  .record,.entryStats {break-inside:avoid; gap:4pt 14pt}
+}
+/* One original before consent, followed by the measured study comparison. */
+.spread.study.original-only .plates {grid-template-columns:minmax(0,1fr)}
+.spread.study.original-only .plates figure {grid-column:1 / -1;justify-self:center;width:min(100%,calc(var(--ratio) * min(61vh,640px)))}
+.spread.study.original-only .plates .plate {max-height:min(61vh,640px)}
+.spread.study.original-only .plates .plate img {max-height:min(61vh,640px);object-fit:contain}
+.spread.study.original-only aside {align-self:center}
+.spread.study.original-only .priorities {padding:0}
+.spread.study.original-only .priorities p {max-width:46ch}
+.spread.study.original-only .priorities .hint {margin:15px 0 0}
+#trial-status:not([hidden]) {line-height:1.5;max-width:72ch;margin:1rem auto;padding:0 1rem}
+@media (max-width:760px) {
+ .spread.study.original-only .plates .plate img {max-height:38svh}
+ .spread.study.original-only .plates figure {width:min(100%,calc(var(--ratio) * 34svh))}
+ .spread.study.original-only .plates .plate {max-height:34svh}
+ .spread.study.original-only aside {justify-self:stretch;width:100%}
+ .spread.study.original-only .lead {margin:9px 0 14px}
+ .spread.study.original-only .priorities p {margin:6px 0}
+ .spread.study.original-only .priorities .primary {margin-top:11px}
+}
+
+/* Artist instructions, render guides and decisions share one reading order. */
+.spread .decision-notes summary,.spread .guide-tools h3 {display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px}
+.spread .muted {font-weight:400}
+.study .study-actions .study-action {margin-top:20px}
+.study .study-actions .study-action .primary,.spread :is(.explore-action,.render-actions,.revision-inputs) .primary {min-height:44px;padding:10px 18px;text-align:left;background:#f4ebe6;color:var(--strong)}
+.study .study-actions .study-action .primary:disabled {background:#f6f3f0;color:#786f6b;opacity:1}
+.study .study-actions .study-action :is(p,#intent-status) {color:var(--muted);margin:6px 0 0;font-size:var(--small)}
+.study .study-actions #intent-status.note {color:var(--strong)}
+.spread .earlier-proposals {margin-top:18px}
+.spread .earlier-proposals .historyPicker {margin-top:12px}
+.spread :is(#previousRound,#previousStudy) {min-width:0;width:100%;overflow:hidden;text-overflow:ellipsis}
+.study .studyFrame .historyPicker {margin:18px 0 6px;display:grid;gap:6px}
+.explore .proposal-intro p,.review aside>.lead {margin:10px 0 0;font-size:var(--small);line-height:1.45}
+.explore .direction,.explore .direction+.direction {margin-top:clamp(20px,2vw,32px)}
+.explore .direction p {font-size:var(--small);margin:5px 0 9px}
+.explore .direction .plan {padding:7px 8px 7px 16px}
+.explore .direction .plan+.plan {margin-top:4px}
+.explore .direction .plan span,.explore .direction .plan small {display:block}
+.explore .direction .plan[aria-pressed="true"] span {font-weight:665}
+.explore .direction .plan[aria-pressed="true"]::before {inset:8px auto 8px 0;width:2px}
+.explore .direction .plan[aria-pressed="false"] small {color:var(--muted)}
+.explore .guide-key,.guide-tools {margin-top:24px}
+.explore .guide-key p,.guide-tools .hint {margin:6px 0 0;font-size:var(--small);line-height:1.47}
+.explore .annotation {margin-top:14px}
+.explore aside>.primary {margin-top:22px;padding:10px 18px;background:#f4ebe6}
+.guide-tools .tools,.guideHelp .tools {margin-top:8px;gap:4px 20px}
+.guide-status {margin-top:12px;color:var(--strong);font-size:var(--small);line-height:1.43}
+.guide-tools .tools [aria-pressed="true"],.review button[aria-pressed="true"] {background:#f4ebe6;color:var(--strong);font-weight:655}
+.review aside .field,.review aside .field+.field:has(textarea),.review aside .decision-notes {margin-top:22px}
+.review aside .field textarea {margin-top:7px}
+.review aside .fine {margin-top:5px}
+.review aside .fine b {font-size:inherit}
+.review .decision-notes .field {margin-top:14px}
+.review aside .revision-inputs .primary {margin:10px 0 3px}
+.review aside .revision-inputs h3 {margin:18px 0 5px}
+.review aside .revision-inputs .actions {margin-top:0}
+.review aside>.actions {margin-top:22px}
+.review .review-more details {width:100%;margin-top:12px}
+.review .review-more .inspect-measurements {margin:12px 0}
+.review .review-more .actions {gap:5px 18px}
+@media (hover:hover) {
+ .study .study-actions .study-action .primary:not(:disabled):hover,.explore aside>.primary:hover,.spread :is(.render-actions,.revision-inputs) .primary:hover {background:#eddeda;color:#713543}
+}
+@media screen and (min-width:901px) and (min-height:680px) {
+ .spread.explore .sheet {position:sticky;top:16px}
+}
+@media screen and (max-width:900px) {
+ .spread.explore aside,.spread.compose aside,.spread.review aside,.spread.analysis .contrast-controls aside {max-width:640px;margin-inline:auto}
+ .spread .guide-tools .tools {display:flex;gap:6px 15px;flex-wrap:wrap}
+ .review aside .group {display:flex;flex-wrap:wrap;gap:4px 12px}
+}
+
+.explore .narrow-jump {display:none}
+.explore .direction .plan small {margin-top:1px}
+.review .decision-notes>summary {color:var(--action);font-weight:600}
+.guide-tools [data-do="guidance-setting"] {font-size:var(--small);margin-top:4px}
+#advanced .control-explanation {margin:0 0 16px}
+.study .studyFrame .study-version-note {margin-top:4px;line-height:1.45}
+.study .studyFrame .study-version-note summary {font-size:var(--small)}
+.spread .proposal-intro,.spread .plates {scroll-margin-top:14px}
+@media screen and (max-width:850px){
+ .spread.explore {display:flex;flex-direction:column}
+ .spread.explore .sheet,.spread.explore aside {display:contents}
+ .spread.explore :is(.plates,.proposal-intro,.guide-key,.direction,.earlier-proposals,.proposal-actions,.artTitle,.annotation,.sketch-summary) {width:100%;max-width:640px;margin-inline:auto}
+ .spread.explore .artTitle {order:-4}
+ .spread.explore .proposal-intro {order:-3;margin:0 auto 18px}
+ .spread.explore .plates {order:-2}
+ .spread.explore .guide-key {order:-1}
+ .spread.explore h2 {font-size:1.52rem}
+ .spread.explore .proposal-intro p {margin-top:6px}
+ .spread.explore :is(.annotation,.sketch-summary) {order:2;margin-top:18px}
+ .explore .narrow-jump {display:block;font-size:var(--small)}
+}
+@media (hover:hover) {
+}
+
+/* The interpretation, editable instruction and artist's record are different
+   jobs. Use typography and space to distinguish them, including on mobile. */
+/* Pair each source with its text. Keep the editable instruction a separate step. */
+dialog.processDialog.study-review {width:min(820px,95vw);padding:clamp(20px,3vw,34px);color:#372f2c}
+.study-review :is(h2,h3,p,label,textarea) {overflow-wrap:anywhere}
+.study-review h2 {font-size:clamp(1.65rem,3vw,2rem);line-height:1.16;margin:0 0 24px;outline:none}
+.study-review .revision-reading {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 36px;align-items:start}
+.study-review .revision-reading section {display:grid;gap:7px}
+.study-review :is(h3,label[for="study-instruction"]) {display:block;font:650 1.08rem/1.28 "Source Sans 3",sans-serif;letter-spacing:normal;margin:0;color:#76483d}
+dialog.study-review :is(.revision-reading,.revision-question) p {font-size:1.045rem;line-height:1.46;margin:0;white-space:pre-line}
+dialog.study-review p.revision-reason {margin:20px 0 0;font-size:1.02rem;line-height:1.4;color:#463b37;background:#f8f4f0;padding:12px 16px}
+dialog.study-review .revision-question {margin:22px 0 0}
+dialog.study-review .revision-question p {margin-top:7px}
+.study-review [data-values] {margin-top:10px}
+dialog.study-review .instruction-heading {display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px;margin:28px 0 8px}
+.study-review #study-count {margin-left:auto;color:#675d59;font-size:.94rem}
+.study-review #study-instruction {display:block;font-size:1.06rem;line-height:1.45;width:100%;resize:vertical;background:white;color:#342d2b;box-sizing:border-box;min-height:calc(4lh + 22px);padding:10px 13px;border:1px solid #ab9690;border-radius:4px}
+.study-review #study-replace-help {margin:10px 0 0;line-height:1.38;color:#5c514c;font-size:.98rem}
+.study-review .review-choices {display:flex;align-items:stretch;flex-wrap:wrap;gap:12px;margin:10px 0 0}
+.study-review .review-choices button {font-size:1.02rem}
+dialog.study-review p#study-consent {margin:24px 0 0;font-size:.98rem;line-height:1.4;color:#625551}
+.study-review [role=alert]:empty {display:none}
+.study-trace{margin:.8em 0 1em;font-size:1rem;text-align:left}
+.study-trace>div{break-inside:avoid;margin:0 0 .95em}
+.study-trace dt{font-weight:650;line-height:1.3;color:#75453c;margin-bottom:3px}
+.study-trace dd{margin:0;line-height:1.46;overflow-wrap:anywhere;white-space:pre-line}
+@media print{.study-trace{font-size:inherit}}
+@media(max-width:610px) {
+ dialog.processDialog.study-review {width:95vw;padding:20px}
+ .study-review .revision-reading {grid-template-columns:1fr;gap:22px}
+ .study-review .review-choices {display:grid;grid-template-columns:1fr;gap:10px}
+ .study-review #study-instruction {min-height:calc(7lh + 22px)}
+
+}
+
+/* Proposal selection, artist instructions and the optional edge view share
+   the same reference. The image itself stays at its original aspect ratio. */
+.spread.explore {grid-template-columns:47% 45%}
+@media screen and (min-width:851px) and (max-height:930px){
+ #work:has(>.spread.explore) {padding-top:clamp(6px,1.5vh,14px)}
+ .spread.explore .direction,.spread.explore .direction+.direction {margin-top:16px}
+ .spread.explore .direction p {margin:4px 0 7px}
+ .spread.explore .direction .plan+.plan {margin-top:1px}
+ .spread.explore .proposal-inputs {margin-top:17px}
+ .spread.explore .proposal-inputs .fine {margin-top:10px}
+}
+.explore .plates {grid-template-columns:minmax(0,1fr);justify-items:center;gap:0}
+.explore #proposal-art {width:100%;min-width:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5%;align-items:end}
+.explore #proposal-art figure {min-width:0;width:100%}
+.explore #proposal-art .plate {max-height:min(44vh,490px);align-items:center}
+.explore #proposal-art img {object-position:center}
+.explore #proposal-art figcaption {margin-top:6px;min-height:40px;display:flex;align-items:center;justify-content:center;text-align:center;line-height:1.3;font-size:var(--small)}
+.explore .sketch-actions {width:100%;margin-top:20px}
+.explore .sketch-choices {display:flex;align-items:center;gap:10px 14px;flex-wrap:wrap}
+.explore .sketch-option {display:flex;align-items:center;min-width:0;gap:2px}
+.explore .sketch-action {background:#fffdfb;box-shadow:inset 0 0 0 1px #b89e90;border-radius:4px;padding:10px 15px;color:var(--action);font-weight:610;font-size:var(--small);min-height:44px;line-height:1.35}
+.explore .sketch-action[data-do="choose"] {background:#f4ebe6;box-shadow:none;color:var(--strong)}
+.explore .sketch-action:hover {background:#eee2da}
+.spread .method-info {padding:0;margin:0;min-width:40px;align-self:center}
+.spread .method-info:focus-visible,.sketch-action:focus-visible {outline:2px solid var(--action);outline-offset:2px}
+.explore :is(.sketch-actions,.plates) .instruction-help {width:100%;margin:12px 0 0}
+.explore #sketch-help {min-width:0;overflow-wrap:anywhere}
+.explore .artTitle {margin-bottom:22px;gap:6px 18px}
+.explore .artTitle .text {font-size:var(--small);padding:7px 0}
+.explore .guide-key {margin-top:20px}
+.explore .guide-key h3 {font-family:var(--serif);font-size:clamp(1.35rem,1.8vw,1.7rem);font-weight:535}
+.proposal-goal {margin:10px 0 0;font-size:var(--small);line-height:1.4;display:grid;gap:5px}
+.proposal-goal>div {display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:8px}
+.proposal-goal dt {color:var(--muted);font-weight:580}
+.proposal-goal dd {margin:0}
+.explore .direction,.explore .direction+.direction {margin-top:clamp(19px,1.6vw,26px)}
+.explore .direction .plan {padding-block:5px}
+.explore .direction .plan span {font-weight:575}
+.explore .direction .plan[aria-pressed=true] span {color:var(--strong);font-weight:690}
+.explore .direction .plan[aria-pressed=true]::before {inset:6px auto 6px 0}
+.explore .direction .plan small {margin-top:0;line-height:1.32}
+.explore .proposal-inputs {margin-top:clamp(21px,2.1vw,35px)}
+.instruction-heading {display:flex;align-items:center;flex-wrap:wrap;gap:0 2px}
+.instruction-heading label {margin:0;line-height:1.35}
+.instruction-heading .method-info {padding:0;margin:0;min-width:40px}
+.instruction-heading .method-info:focus-visible {outline:2px solid var(--action);outline-offset:1px}
+.instruction-help {margin:6px 0 14px;background:var(--wash);padding:14px 16px;color:var(--ink);font-size:var(--small)}
+.instruction-help p {margin:0;line-height:1.45}
+.instruction-help p+p {margin-top:10px}
+.instruction-help b {font-weight:650}
+.proposal-inputs em {font:525 1.01em/1.35 var(--serif);font-style:italic}
+.explore .proposal-inputs textarea {margin:9px 0 0;min-height:3.9em;padding:9px 12px;line-height:1.38;background:#fcfaf7;outline:1px solid #e3d7cf;outline-offset:-1px}
+.explore .proposal-inputs textarea:focus-visible {outline:2px solid #875046;outline-offset:2px}
+.explore .proposal-inputs textarea::placeholder {color:#756d66}
+.proposal-inputs .fine,.compose .proposal-feedback .fine {margin-top:6px;line-height:1.38}
+.spread.explore .annotation,.spread.explore .sketch-summary {margin-top:15px}
+.spread.explore .annotation p {font-size:var(--small)}
+.explore :is(.guide-key,.plan,.proposal-inputs,.artTitle,.direction,.annotation,.sketch-summary) {overflow-wrap:anywhere}
+.compose #drawing [data-contour] {cursor:grab}
+.compose #drawing[data-pen] [data-contour] {cursor:crosshair}
+.compose #drawing [data-contour]:active {cursor:grabbing}
+.compose .guide-tools .guide-weights {display:flex;gap:5px 20px;align-items:baseline;flex-wrap:wrap}
+.compose .guide-weights button {font-size:var(--small);margin-top:4px}
+.compose .guide-tools #path-name:not(:empty) {margin-top:7px}
+.compose .guide-tools .tools button {min-height:40px}
+.compose .proposal-feedback {margin-top:18px}
+.compose .proposal-feedback textarea {min-height:4em}
+
+/* The checked drawing is a proposal. Only an explicit selection changes
+   the working composition. Keep text and controls out of the artwork. */
+.processDialog.reviewed-guide {width:min(920px,95vw)}
+@media(min-width:621px) and (max-height:810px){.reviewed-guide .layout-pair :is(svg,img){height:min(36vh,320px)}}
+.reviewed-guide .guide-comparison{margin-block:1.2rem .6rem;display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.45rem 1.5rem}
+.guide-comparison>div{flex:1 1 310px}
+.guide-comparison p,.guide-inspection p{line-height:1.5;margin:0 0 .45rem}
+.guide-comparison [data-compare]{font:inherit;font-size:var(--small);margin:0;padding:0;color:var(--accent,#186962);line-height:1.5}
+.reviewed-guide .guide-inspection{margin:.25rem 0 1rem;font-size:var(--small);overflow-wrap:anywhere}
+.guide-inspection[open] summary{margin-bottom:.5rem}
+@media (max-width:620px){.processDialog.reviewed-guide{padding:18px;max-height:94dvh}.reviewed-guide .layout-pair{gap:10px}.reviewed-guide .layout-pair figcaption{line-height:1.3;font-size:var(--small)}}
+
+.processDialog.layout-review {width:min(880px,95vw);padding:clamp(18px,3vw,36px)}
+.layout-review .layout-pair {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,2vw,32px);margin-top:18px}
+.layout-pair figure {display:grid;grid-template-rows:minmax(0,1fr) auto;align-items:center;justify-items:center}
+.layout-pair :is(svg,img) {display:block;object-fit:contain;width:100%;height:min(42vh,395px);max-width:100%}
+.layout-pair figcaption {text-align:center}
+.layout-review .layout-note {font-size:var(--small)}
+.layout-review .layout-note b {margin-inline-end:.45em}
+.layout-review [role=alert]:empty {display:none}
+.processDialog.layout-review .actions {margin-top:14px;flex-wrap:wrap}
+.processDialog.layout-review .primary {background:#f4ebe6;color:var(--strong);padding:10px 16px}
+@media screen and (max-width:850px){
+ .spread.explore .proposal-inputs {width:100%;max-width:640px;margin-inline:auto;order:1}
+ .spread.explore .earlier-proposals {order:3}
+ .spread.explore .artTitle {margin-bottom:16px}
+ .spread.explore .guide-key {order:0;margin-top:18px}
+ .spread.explore .direction {order:-2}
+ .spread.explore .plates {order:-1;margin-top:20px}
+ .spread.explore .sketch-actions {max-width:640px;margin:16px auto 0;order:2}
+ .spread.explore :is(.annotation,.sketch-summary) {order:3}
+ .spread.explore .earlier-proposals {order:4}
+ .spread.explore #proposal-art .plate {max-height:38svh}
+ .explore .direction .plan {padding-block:7px}
+ .explore .artTitle .text {min-height:40px}
+ .spread.explore :is(.guide-key,.direction) {min-width:0}
+ .spread.explore .proposal-intro {margin-bottom:14px}
+ .layout-pair :is(svg,img) {height:min(33vh,52vw)}
+}
+@media screen and (max-width:540px) {
+ .explore .sketch-choices {display:grid;grid-template-columns:1fr}
+ .explore .sketch-action {width:100%}
+ .explore #proposal-art figcaption {font-size:.96rem}
+ .proposal-goal>div {grid-template-columns:minmax(0,1fr);gap:0}
+ .proposal-goal {gap:8px}
+ .spread.explore .direction .plan {padding-left:12px}
+}
+
+/* Keep the decision visible even when notes or the method are expanded.
+   Scroll the comparison only. Never shrink artwork text to fit. */
+.processDialog.reviewed-guide[open] {
+ display:grid;grid-template-rows:auto minmax(0,1fr) auto auto;
+ max-height:94dvh;overflow:hidden;min-width:0;gap:0;
+ padding:clamp(18px,2.2vw,30px)
+}
+.processDialog.reviewed-guide h2 {margin:0;overflow-wrap:anywhere;max-height:16dvh;overflow:auto}
+.reviewed-guide .guide-scroll {overflow:auto;overscroll-behavior:contain;min-width:0;padding-inline:2px;scroll-padding:12px}
+.reviewed-guide .guide-scroll:focus-visible {outline:1px dotted var(--action);outline-offset:3px}
+.reviewed-guide .layout-pair :is(svg,img) {height:clamp(150px,39dvh,366px)}
+.processDialog.reviewed-guide .guide-comparison {margin-block:18px 6px}
+.processDialog.reviewed-guide .guide-comparison p {margin:0 0 6px}
+.processDialog.reviewed-guide .layout-note {margin:8px 0 12px;line-height:1.4}
+.processDialog.reviewed-guide .guide-inspection {margin:7px 0}
+.processDialog.reviewed-guide .actions {align-items:center;gap:.55rem 1.5rem;margin-top:14px}
+.processDialog.reviewed-guide .actions button {overflow-wrap:anywhere;max-width:100%;white-space:normal}
+@media(max-height:750px) and (min-width:621px){.reviewed-guide .layout-pair :is(svg,img){height:32dvh}}
+@media(max-width:620px){
+ .reviewed-guide .layout-pair :is(svg,img){height:min(29dvh,51vw)}
+ .processDialog.reviewed-guide .actions {margin-top:10px;gap:6px 16px}
+ .processDialog.reviewed-guide .actions button {flex:1 0 100%;padding:9px 10px}
+ .processDialog.reviewed-guide .guide-comparison {margin-block:10px 4px}
+ .reviewed-guide .layout-pair {gap:12px}
+}
+@media(max-height:460px){
+ .processDialog.reviewed-guide[open]{padding:10px 14px}
+ .processDialog.reviewed-guide .actions {margin-top:4px;gap:8px}
+ .processDialog.reviewed-guide .actions button {flex:1 1 46%;padding:6px}
+}

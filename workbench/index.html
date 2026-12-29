@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="same-origin"><meta http-equiv="Content-Security-Policy" content="default-src &apos;self&apos;; img-src &apos;self&apos; blob: data:; script-src &apos;self&apos;; style-src &apos;self&apos; &apos;unsafe-inline&apos;; connect-src &apos;self&apos; blob: https://generativelanguage.googleapis.com https://authorship-making-p3-sophia.tgnxnbmptj.chatgpt.site; object-src &apos;none&apos;; base-uri &apos;none&apos;; form-action &apos;none&apos;"><meta name="robots" content="noindex"><link rel="canonical" href="https://jimengyang.com/workbench/">
+<title>Authorship in the Making · Sophia Yang</title>
+<link rel="modulepreload" href="app.mjs?v=layout24">
+<link rel="preload" href="fonts/SourceSans3.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/SourceSerif4.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=study7">
+<link rel="stylesheet" href="editorial.css?v=grid17">
+<link rel="stylesheet" href="process.css?v=research5">
+<link rel="stylesheet" href="path-editor.css?v=entry2">
+<link rel="stylesheet" href="color-lab.css?v=palette4">
+<link rel="stylesheet" href="region.css?v=focus18">
+<link rel="stylesheet" href="workflow.css?v=layout22">
+</head>
+<body>
+<header>
+  <div class="bar">
+    <div id="credit" class="brand">Sophia Yang</div>
+    <button id="start-page" data-do="home" hidden>Back to start</button>
+    <nav aria-label="Stages" hidden>
+      <button data-stage="0">Study</button>
+      <button data-stage="1">Explore</button>
+      <button data-stage="2">Compose</button>
+      <button data-stage="3">Review</button>
+      <button data-stage="4">Process record</button>
+    </nav>
+    <div class="connections">
+      <button id="save-session" data-do="save" hidden>Save project</button>
+      <button id="connect" disabled>Loading…</button>
+    </div>
+  </div>
+</header>
+<main>
+  <div id="alert" role="alert" hidden></div>
+  <section id="welcome">
+    <div class="frontispiece">
+      <div class="illustration" aria-hidden="true">
+        <svg viewBox="0 0 690 690" fill="none" preserveAspectRatio="xMinYMid meet">
+          <path d="M129 155H-2V622H199 M268 622H633 M129 155C107 200 70 212 84 264C94 318 143 350 147 377 M329 462C371 478 410 487 448 471C484 454 515 464 559 389C587 379 606 360 612 324C657 307 669 262 629 221Q652 188 633 155"/>
+        </svg>
+        <img src="../assets/botanicals/bloom-peony.webp" alt="" fetchpriority="high">
+      </div>
+      <div class="intro">
+        <h1 tabindex="-1">Authorship <span>in the Making</span></h1>
+        <p>Start with a flat color study. Compare four proposals, edit the composition guide, render a draft and record your decisions.</p>
+        <div class="actions">
+          <button class="primary" data-do="upload" disabled>
+            <span>Start with your painting</span>
+            <small>Choose a JPG, PNG or WebP file.</small>
+          </button>
+          <button class="primary" data-do="samples" disabled>
+            <span>Try a sample painting</span>
+            <small>Choose from five paintings by Sophia Yang.</small>
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="byline">
+      <button id="open-session" data-do="restore" disabled><span>Open a saved project</span><small>Continue from a project file (.json).</small></button>
+      <div id="resume-actions" hidden>
+        <button id="resume-last" data-do="resume-last"><span>Continue where you left off</span><small></small></button>
+        <button id="resume-project" data-do="resume" hidden>Resume project</button>
+      </div>
+    </div>
+    <p class="fine save-reminder">At any stage, choose <strong>Save project</strong> before refreshing or closing this tab.</p>
+  </section>
+  <div id="work" aria-live="polite" hidden></div>
+  <div id="trail" hidden></div>
+  <noscript>Enable JavaScript to open Authorship in the Making.</noscript>
+</main>
+<input id="file" type="file" accept="image/jpeg,image/png,image/webp" hidden>
+<input id="restore" type="file" accept="application/json,.json" hidden>
+<dialog id="settings" aria-labelledby="settingsTitle">
+<div class="settings-heading">
+  <h2 id="settingsTitle" autofocus tabindex="-1">Settings</h2>
+  <button class="close" data-dismiss>Close</button>
+</div>
+<div class="settings-content" id="settings-options">
+<div class="current-method"><span>Current method</span><b id="comfy"></b></div>
+<p id="access" role="status"></p>
+<fieldset><legend>Processing method</legend>
+<label class="choice" id="studioMethod"><input name="method" value="studio" type="radio" checked><span><b>Gemini &amp; ComfyUI</b>Gemini prepares the color study and proposes four compositions. ComfyUI renders the drawing you select.</span></label>
+<label class="choice" id="guidedMethod"><input name="method" value="guided" type="radio"><span><b>ComfyUI with browser studies</b>Prepare the study and drawings in your browser. Send the selected drawing, reference image and instructions to ComfyUI.</span></label>
+<label class="choice"><input name="method" value="browser"  type="radio"><span><b>Browser only</b>Prepare a flat color study, compare contrast and edit four rule-based compositions on this device.</span></label>
+</fieldset>
+<details id="own"><summary>Use your own Gemini API key<span class="disclosure-label" aria-hidden="true"><span>Show</span><span>Hide</span></span></summary>
+<label class="choice"><input name="method" value="hybrid"  type="radio"><span><b>Gemini proposals</b>Gemini reads the painting and study, then proposes compositions and line drawings. Color studies and rendering run in your browser.</span></label>
+<label class="choice"><input name="method" value="gemini" type="radio"><span><b>Gemini image generation</b>Generate a flat color study and render drafts from your edited drawings. Requires a paid Gemini API project.</span></label>
+<div class="secret" id="authArea"><label for="key">API key for this session</label><div class="inline"><input id="key" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Paste a Gemini key"><button id="verify">Connect</button></div></div>
+<p class="hint">Your own key stays in this tab and goes directly to Google. It is never saved with your work. Google may use free-tier submissions to improve its models. Only share work you have permission to use.</p></details>
+</div>
+<div class="settings-footer"><button class="text" id="disconnect">Disconnect</button><button id="saveSetup" class="primary">Apply settings</button></div>
+</dialog>
+<dialog id="replace" aria-labelledby="replaceTitle"><h2 id="replaceTitle">Replace the current project</h2><p>Save a project file before replacing this work to keep an editable copy.</p><div class="inline"><button data-dismiss autofocus>Cancel</button><button id="backup">Save project</button><button class="primary" id="restart">Replace project</button></div></dialog>
+<dialog id="share" aria-labelledby="action" aria-describedby="explain disclosure"><h2 id="action" tabindex="-1" autofocus></h2><p id="explain"></p><p class="hint" id="disclosure"></p><div class="inline"><button id="consent" class="primary">Send to Gemini</button><button data-dismiss>Cancel</button></div></dialog>
+<dialog id="zoom"><button class="close" data-dismiss>Close</button><img alt="Enlarged artwork" id="zoomArt"></dialog>
+<script type="module" src="app.mjs?v=layout24"></script></body>
+</html>

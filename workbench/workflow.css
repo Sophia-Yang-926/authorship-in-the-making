@@ -1,0 +1,595 @@
+/* Version-specific artist instructions belong to the comparison. */
+.sheet .submitted-prompt {
+  font-size:clamp(1rem,1.25vw,1.125rem);
+  line-height:1.5; margin:1.15em 0 0; max-width:68ch;
+  white-space:pre-wrap; overflow-wrap:anywhere; color:var(--body);
+}
+.sheet .submitted-prompt strong {font-weight:650; margin-right:.35em; color:var(--ink)}
+.sheet .submitted-prompt em {font-family:var(--serif); font-style:italic; font-weight:400}
+.study .sheet .submitted-prompt {white-space:normal}
+.study .sheet .submitted-prompt strong {display:block;margin:0 0 .35em}
+.study .sheet .submitted-prompt em {display:block;white-space:pre-wrap}
+@media(min-width:981px) and (max-height:780px) {
+  .spread.study .sheet:has(.submitted-prompt) {position:static}
+}
+
+/* A fine frame identifies the active family. The filled row identifies the
+   single selected proposal within it. Choosing an option never shifts the grid. */
+.spread.explore .direction {
+  --inset:clamp(13px,1.12vw,21px);
+  position:relative;
+  padding:0 var(--inset) .58rem;
+  border:1px solid transparent;
+  margin-block-start:1.65rem;
+}
+.spread.explore .direction+.direction {margin-block-start:1.8rem}
+.spread.explore .direction[data-current="true"] {border-color:#a87870}
+.spread.explore .direction h3 {
+  display:table; position:relative; margin:-.72em 0 .15em -.38em; padding:0 .38em;
+  line-height:1.4; background:var(--paper); overflow-wrap:anywhere; max-width:100%;
+}
+.spread.explore .direction[data-current="true"] h3 {color:var(--strong)}
+.spread.explore .direction .plan {padding:8px 12px; line-height:1.27}
+.spread.explore .direction .plan[aria-pressed=true] {background:#f5eee9}
+.spread.explore .direction .plan[aria-pressed=true]::before {display:none}
+.spread.explore .direction .plan small {margin-top:.13em;line-height:1.35}
+.spread.explore .direction .plan+.plan {margin-top:4px}
+.spread.explore .guide-key .selected-proposal {
+  margin:.5em 0 .16em;color:var(--action);font-size:var(--small);font-weight:600;
+}
+.spread.explore .proposal-goal {row-gap:.48em;grid-template-columns:max-content minmax(0,1fr)}
+.spread.explore .proposal-goal>div {display:contents}
+.explore .proposal-goal dt {padding-right:.88em}
+.explore .proposal-goal dd {min-width:0;overflow-wrap:anywhere}
+.spread.explore .proposal-inputs {margin-top:1.3rem}
+.spread.explore .proposal-inputs .muted,.compose .proposal-feedback .muted {margin-left:.4em; color:var(--muted);font-size:var(--small)}
+.spread.explore .proposal-inputs :is(.fine,.guide-route) {margin-top:.45em}
+.spread.explore .proposal-actions {display:flex;flex-wrap:wrap;gap:.45em 1.15em;margin-top:.85em;align-items:center}
+.spread.explore .proposal-actions .primary {margin:0}
+.spread.explore #proposal-note {min-height:calc(2lh + 22px)}
+@media(max-width:580px){
+ .spread.explore .proposal-goal {display:block}
+ .spread.explore .proposal-goal>div {display:block;margin-top:.55em}
+ .spread.explore .direction h3 {margin-top:-.63em}
+ .spread.explore .proposal-actions {align-items:stretch;flex-direction:column}
+}
+
+/* A reference describes appearance. The composition guide describes placement. */
+.compose .guide-purpose,.compose .guide-status,.compose .guide-tools .text,.compose .guide-tools .hint {
+  font-size:var(--small); line-height:1.43;
+}
+.compose .guide-purpose b {font-weight:625}
+.compose .guide-tools .guide-status {margin:7px 0 0;color:var(--muted)}
+.compose .guide-tools [data-do="detail"] {font-weight:650;min-height:42px}
+.compose .guide-tools h3 {margin-top:1.1em}
+.compose .guide-tools .tools {gap:5px 18px;flex-wrap:wrap}
+.compose .guide-tools :is(h3,.tools,.hint) {overflow-wrap:anywhere}
+.compose .field,.compose aside .historyPicker {margin:1.15em 0 0}
+.compose .field .fine,.compose #reference-effect {line-height:1.39;margin-top:.28em}
+.compose .field #promptSource {font-weight:580;color:var(--action)}
+.compose .field .fine:empty {display:none}
+.compose .field textarea {margin-top:.47em}
+.compose .field #feedback {min-height:calc(2lh + 22px)}
+.spread.compose aside>.render-actions {margin-top:1.28em;gap:10px 1em;align-items:center}
+
+/* Reserve actual lines plus padding, including when placeholder text wraps. */
+.review .decision-notes .field,.review .revision-inputs {width:100%;min-width:0}
+.review aside .field :is(#reason,#retain,#next) {
+  width:100%; min-width:0; box-sizing:border-box; height:auto;
+  min-height:5.75em; min-height:calc(3lh + 24px); padding:10px 13px;
+  line-height:1.46; resize:vertical; white-space:pre-wrap;overflow-wrap:anywhere;
+}
+.review .revision-list {display:grid;grid-template-columns:minmax(0,1fr);justify-items:start;gap:.32em;margin:.62em 0 .15em}
+.review .revision-list:empty {display:none}
+.review .revision-list button,.review .review-more .actions button {width:fit-content;max-width:100%;min-height:38px;text-align:left;line-height:1.38;padding:.26em 0}
+.review .review-more .actions {gap:.65em 1.35em}
+.review .revision-options .primary {margin:.65em 0 .18em;background:var(--wash);padding:.45em .87em}
+.review .manual-revision {margin-top:1em}
+.review .manual-revision summary {font-size:var(--small)}
+.review .submitted-prompt {margin-top:.62em}
+.review .review-more .revision-options[open] {padding-block:0 .85em}
+.review .revision-options[open]>summary {margin-bottom:.5em}
+.revision-dialog .revision-columns .tool-override summary,.revision-dialog .gemini-review summary {
+  font-size:var(--feedback-type);font-weight:575;min-height:38px
+}
+.revision-dialog .gemini-review {margin-top:.45rem}
+.revision-dialog .revision-output .revision-response {margin-bottom:0}
+.revision-dialog .revision-columns .tool-override label {margin:.7em 0 .4em}
+.revision-dialog .revision-columns .tool-override select {width:100%;max-width:100%}
+.revision-dialog .revision-columns .revision-output {gap:.5em}
+.revision-dialog .revision-columns .revision-input button {text-align:left;line-height:1.4}
+.revision-dialog .revision-columns #feedbackRoles :is(.feedback-line,.feedback-observation){overflow-wrap:anywhere}
+.revision-dialog .actions button {white-space:normal;overflow-wrap:anywhere}
+.revision-dialog #revisionNote {min-height:calc(4lh + 26px)}
+#resume-last small {white-space:normal;overflow-wrap:anywhere}
+#resume-last small em,#resume-last small span {display:block;line-height:1.4}
+#resume-last small span {font-weight:400;font-size:var(--small);color:var(--muted)}
+@media(max-width:500px){
+ .revision-dialog .revision-columns #feedbackRoles .feedback-line{grid-template-columns:minmax(0,1fr);gap:0}
+ .review .revision-list button {min-height:44px}
+ .revision-dialog .actions {flex-wrap:wrap}
+ .spread.review aside .group, .spread.compose aside>.render-actions {flex-wrap:wrap}
+}
+/* Keep the choice to continue or cancel in view while longer guidance scrolls. */
+dialog.revision-dialog[open] {
+  display:flex; flex-direction:column;
+  max-height:92dvh;overflow:hidden;
+}
+dialog.revision-dialog>h2 {margin:0;flex:none}
+dialog.revision-dialog>.revision-columns {
+  margin:1rem -.42rem 0; padding:.25rem .42rem .45rem;
+  flex:1 1 auto; min-height:0;overflow:auto;overscroll-behavior:contain;
+}
+dialog.revision-dialog>.actions {margin-top:.9em;flex:none;flex-wrap:wrap}
+dialog.revision-dialog>[role=alert] {margin:.36rem 0;max-height:20dvh;overflow:auto}
+dialog.revision-dialog .revision-columns [id] {scroll-margin-block:10px}
+@media(max-width:760px){
+ dialog.revision-dialog[open] {padding:19px 21px;max-height:94dvh}
+ dialog.revision-dialog>.revision-columns {gap:1rem;margin-top:.65rem}
+ dialog.revision-dialog>.actions {gap:6px 16px;align-items:baseline;margin-top:.5em}
+ dialog.revision-dialog .actions button {font-size:var(--feedback-type)}
+ dialog.revision-dialog .actions [data-confirm] {max-width:calc(100% - 76px); padding:9px 12px}
+}
+@media(max-height:440px){
+ dialog.revision-dialog[open] {overflow:auto;padding:14px 18px}
+ dialog.revision-dialog>.revision-columns {overflow:visible;flex:none}
+}
+/* Dialog actions always have a visible edge. The focus ring is only for navigation. */
+#share,#replace {width:min(46rem,94vw);padding:clamp(22px,3vw,36px)}
+#share #action:focus {outline:none}
+#share #disclosure {color:var(--muted);font-size:var(--small);margin-top:16px}
+dialog:is(#share,#replace)>.inline,dialog.processDialog>.actions {
+ display:flex;flex-direction:row;align-items:stretch;justify-content:flex-start;
+ flex-wrap:wrap;gap:14px;margin:24px 0 0;
+}
+dialog:is(#share,#replace)>.inline:has(button:nth-child(3)) {
+ display:grid;grid-template-columns:auto auto auto;justify-content:stretch
+}
+dialog.processDialog.study-review>.actions {margin-top:16px}
+dialog.processDialog.revision-dialog>.actions {margin-top:14px}
+dialog:is(#share,#replace,.processDialog,#settings,.region-editor,.pathEditor,.color-lab)
+  :is(.inline,.actions,.settings-footer,.review-choices,.revision-question,.region-confirm,.pe-heading>.pe-row,.cl-tools:has(#cl-record))>button {
+ min-height:46px;min-width:0;max-width:100%;padding:10px 17px;
+ border:1px solid #a78c82;border-radius:5px;line-height:1.3;
+ font-weight:590;text-align:center;white-space:normal;text-wrap:balance;
+ color:var(--action);background:var(--paper);
+ transition:background .14s,color .14s,border-color .14s;
+}
+dialog:is(#share,#replace,.processDialog)>.actions button[data-confirm] {max-width:100%}
+dialog:is(#share,#replace,.processDialog) [data-dismiss],
+dialog .region-confirm button.region-close,dialog .pe-heading button[data-cmd=cancel] {
+ background:var(--wash);border-color:#b6a59b;color:#564a45
+}
+dialog:is(#share,#replace,.processDialog,#settings,.region-editor,.pathEditor,.color-lab)
+  :is(.inline,.actions,.settings-footer,.review-choices,.revision-question,.region-confirm,.pe-heading>.pe-row,.cl-tools:has(#cl-record))>button.primary {
+ background:var(--action);color:#fff;border-color:var(--action);font-weight:650
+}
+dialog .region-heading .region-confirm,dialog.pathEditor .pe-heading>.pe-row,dialog.color-lab .cl-tools:has(#cl-record){gap:12px;flex-wrap:wrap}
+dialog.processDialog.study-review .review-choices>button {min-height:42px;padding:8px 14px}
+@media(hover:hover){
+ dialog:is(#share,#replace,.processDialog,#settings,.region-editor,.pathEditor,.color-lab)
+  :is(.inline,.actions,.settings-footer,.review-choices,.revision-question,.region-confirm,.pe-heading>.pe-row,.cl-tools:has(#cl-record))>button:enabled:hover {
+  color:var(--strong);background:#f6eee9;border-color:#845e50
+ }
+ dialog:is(#share,#replace,.processDialog,#settings,.region-editor,.pathEditor,.color-lab)
+  :is(.inline,.actions,.settings-footer,.region-confirm,.pe-heading>.pe-row,.cl-tools:has(#cl-record))>button.primary:enabled:hover {
+  color:white;background:var(--strong);border-color:var(--strong)
+ }
+}
+dialog:is(#share,#replace,.processDialog,#settings,.region-editor,.pathEditor,.color-lab)
+ :is(.inline,.actions,.settings-footer,.review-choices,.revision-question,.region-confirm,.pe-heading>.pe-row,.cl-tools:has(#cl-record))>button:disabled {
+ background:#f5f2ef;color:#706963;border-color:#d6cdc7;cursor:default;font-weight:500
+}
+dialog button:focus-visible {outline:2px solid #875046;outline-offset:3px}
+@media(max-width:770px){
+ dialog:is(#share,#replace)>.inline:has(button:nth-child(3)) {grid-template-columns:1fr;gap:12px}
+}
+@media(max-width:540px){
+ dialog:is(#share,#replace)>.inline,dialog.processDialog>.actions {display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+ dialog.processDialog.revision-dialog>.actions {grid-template-columns:minmax(0,1fr) auto}
+ dialog:is(#settings,.region-editor,.pathEditor) :is(.settings-footer,.region-confirm,.pe-heading>.pe-row)>button {padding-inline:10px}
+ #settings .settings-footer {flex-wrap:wrap;gap:10px}
+}
+
+/* Compose. Keep the tool, its explanation and its selected state together. */
+.compose .tool-row {display:flex;align-items:center;gap:3px}
+.compose .tool-row>button[data-do] {min-width:0;min-height:44px;font-size:var(--small);line-height:1.28;white-space:normal}
+.compose .instruction-heading {display:flex;gap:0 3px;align-items:center;flex-wrap:wrap}
+.compose .instruction-heading label,.compose .instruction-heading h3 {margin:0}
+.compose .guide-tools .instruction-heading .muted {margin-left:6px}
+.compose .instruction-help {font-size:var(--small);line-height:1.47;padding:13px 16px;overflow-wrap:anywhere}
+.compose .instruction-help b {font-size:inherit}
+.compose .artTitle {align-items:center;gap:6px 14px}
+.compose .guide-tools {margin-top:22px}
+.compose .guide-tools p.guide-purpose {margin:4px 0}
+.compose .guide-tools .guide-status {margin:4px 0 0}
+/* Keep the controls in their own tracks. Help follows all controls in the
+   group, even when a selected shape adds a fifth command. */
+.compose #drawing-tools {container:drawing-tools / inline-size}
+.compose .guide-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;gap:10px 18px;margin:14px 0 0}
+.compose .guide-tools .guide-grid {grid-template-rows:repeat(2,1fr)}
+.compose .guide-grid .tool-entry:not([hidden]) {display:contents}
+.compose .guide-grid .tool-entry>.instruction-help {order:1;grid-column:1/-1;margin:0}
+.compose .guide-grid .tool-entry:only-child .tool-row,
+.compose .guide-grid #tool-remove-path .tool-row {grid-column:1/-1}
+.compose .guide-grid .tool-row {align-items:stretch}
+.compose .guide-grid .method-info {align-self:center}
+.compose .reference-verb {display:inline-block;min-width:2.4em}
+.compose .guide-grid .tool-row button[data-do],.compose .guide-redraw button[data-do] {
+ display:block;flex:1;text-align:left;text-wrap:balance;padding:10px 13px;min-height:46px;border:1px solid #d6c7be;border-radius:4px;background:var(--paper);
+}
+.compose .guide-grid .tool-row button[data-do] {
+ font-size:clamp(1.0625rem,2.9cqi,var(--small));padding-inline:10px
+}
+.compose .guide-grid .tool-row button[aria-pressed] {font-weight:620}
+.compose .guide-grid .tool-row button[aria-pressed=true] {background:#f4ebe6;color:var(--strong);border-color:#a68577}
+.compose .guide-grid button[data-do]:hover,.compose .guide-redraw button[data-do]:hover {background:#f7f0eb;border-color:#af9182}
+.compose .guidance-section {margin-top:21px}
+.compose .guidance-section .guide-grid {margin-top:7px}
+.compose .guidance-section output {font-size:var(--small);font-weight:535;color:var(--action);margin-left:auto}
+.compose .guide-redraw {margin-top:16px}
+.compose .guide-redraw .tool-row {max-width:19rem}
+.compose .guideHelp {margin:20px 0 0}
+.compose .guideHelp>summary,.compose #advanced>summary {font-weight:630;min-height:44px;gap:16px}
+.compose :is(.guideHelp,#advanced)>summary:after {content:"Show";font-size:var(--small);font-weight:500;color:var(--action)}
+.compose :is(.guideHelp,#advanced)[open]>summary:after {content:"Hide"}
+.compose .guideHelp p {margin:6px 0 0}
+.compose .saved-note-action {margin-top:10px}
+.compose .saved-note-action button[data-do] {font-size:var(--small);font-weight:590;min-height:42px;background:var(--wash);padding:8px 13px;border-radius:4px}
+.compose .field .prompt-source {margin-top:.2em}
+.compose #advanced {margin-top:24px}
+.compose #advanced[open]>summary {margin-bottom:4px}
+.compose #advanced>p.fine {margin-top:0}
+.compose .tune-row,.compose .seed-field {margin:18px 0 0}
+.compose .tune-row .instruction-heading label,.compose .seed-field label {font-size:var(--small)}
+.compose .tune-row output {margin-left:auto;color:var(--strong);font-size:var(--label);font-weight:615;min-width:3.2em;text-align:right}
+.compose .tune-row input[type=range] {display:block;margin-top:0;height:34px}
+.compose #advanced .historyPicker {margin:6px 0 16px}
+.compose #advanced .historyPicker label {font-size:var(--small)}
+.compose .historyPicker select,.compose #advanced select,.compose .seed-field input,.saved-instruction :is(select,textarea) {
+ display:block;max-width:100%;width:100%;min-height:46px;font-size:var(--small);font-weight:490;line-height:1.35;color:var(--ink);
+ border:1px solid #bda79b;border-radius:4px;background:#fffefa;padding:10px 13px;outline-offset:2px
+}
+.compose .historyPicker select,.compose #advanced select,.saved-instruction select {appearance:auto;text-align:start;text-align-last:start}
+.compose .seed-field input {width:min(100%,16rem);font-variant-numeric:tabular-nums;cursor:text;letter-spacing:.04em}
+.compose .seed-field p {margin-top:6px}
+.compose .artTitle .tool-row>button[data-do] {font-weight:525}
+.compose #advanced .tune-row+.historyPicker {margin-top:4px}
+.compose .tune-row input[type=range]:focus-visible {outline-offset:3px}
+.compose .historyPicker[hidden] {display:none}
+.compose .render-actions {gap:12px 18px}
+.compose .render-actions .primary:disabled {background:#f7f3ef;color:#6d625b}
+.compose #trial-status:not([hidden]),.spread #trial-status:not([hidden]) {
+ width:100%;margin:16px 0 0;padding:13px 16px;background:var(--wash);color:var(--ink);font-size:var(--small);line-height:1.45
+}
+.spread #trial-status button {display:block;margin:6px 0 0;color:var(--action);font-size:var(--small);min-height:42px;padding:8px 12px;background:var(--paper);border-radius:4px;border:1px solid #beaa9e}
+dialog.processDialog.saved-instruction {width:min(660px,94vw);padding:clamp(18px,3vw,34px);font-size:var(--small)}
+dialog.saved-instruction > h2 {margin:0 0 12px}
+dialog.saved-instruction p {margin:0;line-height:1.48}
+dialog.saved-instruction .rule-source,dialog.saved-instruction .rule-result {margin-top:24px}
+dialog.saved-instruction :is(.rule-source,.rule-result) label {display:block;margin:16px 0 8px}
+dialog.saved-instruction .rule-source>p.empty-note {background:var(--wash);padding:14px 16px;margin:0 0 22px}
+dialog.saved-instruction b {font-size:inherit}
+dialog.saved-instruction .rule-source input[type=file] {display:block;margin:12px 0 0}
+dialog.saved-instruction .rule-source input::file-selector-button {font:inherit;color:var(--action);background:var(--paper);border:1px solid #bca79b;border-radius:4px;padding:10px 13px;cursor:pointer;margin-right:10px}
+dialog.saved-instruction details {margin:12px 0 4px}
+dialog.saved-instruction .current-rule-prompt {white-space:pre-wrap;overflow-wrap:anywhere}
+dialog.saved-instruction #previewRule {margin:12px 0;background:var(--wash);padding:14px 16px;line-height:1.4}
+dialog.saved-instruction #previewRule dt {font-weight:640;color:var(--ink)}
+dialog.saved-instruction #previewRule dd {margin:3px 0 0;overflow-wrap:anywhere}
+dialog.saved-instruction #previewRule dd+dt {margin-top:12px}
+dialog.saved-instruction textarea {margin:10px 0 6px;min-height:8em;height:auto;resize:vertical}
+dialog.saved-instruction #rule-length {text-align:right}
+dialog.saved-instruction [role=alert]:not(:empty) {margin-top:14px}
+dialog.saved-instruction [role=alert]:empty {display:none}
+dialog.saved-instruction .actions button:disabled {color:#746861;background:#efe8e4}
+@container drawing-tools (max-width:27.5rem){
+ .compose .guide-grid {grid-template-columns:minmax(0,1fr)}
+ .compose .guide-grid:where(:has(>.tool-entry + .tool-entry)) {grid-template-rows:repeat(2,1fr)}
+ .compose .guide-tools .guide-grid {grid-template-rows:repeat(4,1fr)}
+}
+@media(max-width:540px){
+ .compose .guide-redraw .tool-row {max-width:none}
+ .compose .seed-field input {width:100%}
+}
+
+.compose .dependent-setting {padding-inline-start:16px}
+.compose .dependent-setting p.fine {margin:5px 0}
+.compose .dependent-setting select:disabled {color:#645e58;background:#f6f4f1;cursor:default;opacity:.84}
+.compose .edge-sources {display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0}
+.compose .edge-sources :is(img,svg) {display:block;width:100%;height:clamp(104px,16vh,164px);object-fit:contain;background:#fff}
+.compose .edge-sources figcaption {font-size:inherit;margin-top:5px;text-align:center}
+.compose .training-stages {padding:0;margin:14px 0 12px;list-style:none}
+.compose .training-stages li {position:relative;padding:0 0 14px 20px}
+.compose .training-stages li:last-child {padding-bottom:0}
+.compose .training-stages li:before {content:"";position:absolute;top:.45em;left:1px;height:8px;width:8px;background:#9c6f64;border-radius:50%}
+.compose .training-stages li:not(:last-child):after {content:"";position:absolute;top:calc(.45em + 8px);left:4px;bottom:-.45em;border-left:1px solid #cbb5ad}
+.compose .training-stages b {display:block;margin-bottom:4px}
+
+
+/* Reserve breathing room even when the final control expands. */
+@media screen {
+ html {scrollbar-gutter:stable}
+ main {--page-end:calc(clamp(72px,10svh,112px) + env(safe-area-inset-bottom,0px))}
+ #work>.spread,#work>.process-record,#work>.sample-gallery,#welcome {padding-bottom:var(--page-end)}
+}
+#welcome .save-reminder {margin:0 auto 14px;text-align:center;color:var(--muted);font-size:var(--small);line-height:1.45;max-width:52ch}
+.compose .artTitle {margin-bottom:18px;flex-wrap:wrap}
+.compose .artTitle [data-do=alternatives] {margin-left:auto;font-size:var(--small);line-height:1.32;min-height:42px;padding:7px 0}
+.compose .guide-master {margin:0 0 16px;min-width:0;overflow-anchor:none}
+.compose .guide-master .instruction-heading {flex-wrap:nowrap}
+.compose .guide-master .guide-switch {margin-left:auto;min-width:6.2rem;padding:9px 14px;min-height:42px;text-align:center;font-size:var(--small);line-height:1.3;white-space:nowrap;font-weight:660;color:var(--strong);border:1px solid #b69a8c;border-radius:4px;background:var(--paper)}
+.compose .guide-switch[aria-checked=false] {background:#f3eae3}
+.compose .guide-switch:hover {background:#eee2da}
+.compose .guide-master .strength-control {display:grid;align-items:center;grid-template-columns:auto auto minmax(56px,1fr) 4.5ch;gap:0 4px;min-height:48px}
+.compose .strength-control label {margin:0;font-size:var(--small);font-weight:560}
+.compose .strength-control output {justify-self:end;font-size:var(--small);font-weight:625;color:var(--action);font-variant-numeric:tabular-nums}
+.compose .strength-control input {width:100%;margin:0;min-width:0}
+.compose .guide-master #guide-off {margin:7px 0;min-height:41px;color:var(--muted);font-size:var(--small);line-height:1.45}
+.compose .drawing.inactive {opacity:.62}
+.compose .drawing.inactive #drawing {touch-action:auto;pointer-events:none}
+.compose .guide-tools p.guide-purpose {display:grid;min-height:2lh}
+.compose .guide-purpose::after {content:attr(data-fit);visibility:hidden}
+.compose .guide-purpose::after,.compose .guide-purpose span {grid-area:1/1;min-width:0}
+.compose .sheet,.compose .guide-grid,.compose .guide-tools {overflow-anchor:none}
+.compose #drawing-tools .guide-presets {margin:13px 0 0}
+.compose #drawing-tools .guide-presets [data-do=detail] {font-weight:640;background:#f6efe9}
+.compose #drawing-tools .guide-presets [data-do=detail]:hover {background:#eee2da}
+.explore .sketch-choices {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;gap:10px 15px}
+.explore .sketch-option .sketch-action {padding:10px 9px;white-space:normal;align-self:stretch;width:100%;border:1px solid #b99b8c;background:var(--paper);box-shadow:none;font-weight:640;text-align:center;color:var(--strong)}
+.explore .sketch-option .sketch-action:hover {background:#f4ebe6}
+@media (max-width:850px) {
+ .spread.explore .sketch-actions {order:0;margin:12px auto 4px}
+ .spread.explore .guide-key {order:0}
+ .spread.compose .guide-master {width:100%}
+}
+@media (min-width:851px) and (max-width:1040px),(max-width:480px){
+ .explore .sketch-choices {grid-template-columns:minmax(0,1fr)}
+ .compose .guide-master .guide-switch {min-width:5rem;padding-inline:10px}
+}
+@media (max-width:385px){
+ .compose .strength-control {font-size:1rem}
+ .compose .guide-master h3 {font-size:1.13rem}
+}
+
+/* Keep the review and the contrast view on the same page grid. */
+.spread:is(.review,.analysis) .artTitle {margin-bottom:clamp(18px,2vw,30px);min-height:44px}
+.spread:is(.review,.analysis) aside>.lead {margin:10px 0 0;font-size:var(--small);line-height:1.45}
+.spread:is(.review,.analysis) aside {min-width:0}
+.spread.review .reviewActions {margin-top:22px;display:flex;flex-wrap:wrap;gap:8px 22px;align-items:baseline}
+.review .review-image-actions {display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 22px;max-width:100%}
+.review .review-image-actions button,.review .reviewActions summary {font-size:var(--small);line-height:1.4;min-height:42px;text-align:left;font-weight:600;padding:8px 0}
+@media screen and (max-width:850px) {
+ .spread:is(.review,.analysis) aside {margin:30px auto 0}
+ .spread.review .reviewActions {gap:0 20px;margin-top:14px}
+ .spread.review .review-image-actions {column-gap:20px}
+}
+
+/* Put the two decisions within reach of the artwork. */
+.spread.review .review-more {margin:22px 0 30px}
+.review .review-tool-row,.guide-preview-head,.guide-preview-head>div {display:flex;align-items:center;gap:4px}
+.review .review-tool-row button:not(.method-info) {font-size:var(--small);line-height:1.32;text-align:left;min-height:42px}
+.review .review-tool-row button.method-info,.reviewed-guide .method-info {margin:0;flex:0 0 40px;padding:0}
+.review .review-quick,.review .review-utility {display:grid;gap:10px 20px;grid-template-columns:repeat(auto-fit,minmax(min(209px,100%),1fr))}
+.review .review-quick .review-tool-row [data-do],.review .revision-inputs .review-tool-row [data-do] {display:block;flex:1;font-size:var(--label);font-weight:620;color:var(--strong);background:var(--paper);padding:11px 13px;margin:0;border:1px solid #c8b6ad;border-radius:4px}
+.review .review-quick .review-tool-row [data-do=region] {background:#f3eae4;border-color:transparent}
+.review .review-tool-row .review-command:hover {color:#8b3345}
+.review .review-quick .review-tool-row button[data-do]:hover {background:#eee2db}
+.review .review-utility {margin:8px 0 24px}
+.review .review-utility .review-tool-row {justify-content:center}
+.review .review-utility button[data-do] {font-weight:515}
+.review .review-section {margin-top:10px}
+.review .review-section>.review-tool-row button.section-name {display:flex;justify-content:space-between;gap:18px;align-items:center;font-weight:650;color:var(--ink);font-size:var(--label);flex:1;padding:6px 0}
+.review .review-section .section-name::after {content:"Show";font-weight:505;font-size:var(--small);color:var(--action)}
+.review .review-section .section-name[aria-expanded=true]::after {content:"Hide"}
+.review .review-section .section-name:hover::after {color:#903c4b}
+.review .review-section>.review-panel {display:grid;gap:6px;padding:7px 0 17px clamp(9px,1.3vw,24px)}
+.review .review-panel .review-tool-row button[data-do] {border-radius:4px;min-height:40px;font-weight:550;padding:7px 12px;background:#f9f5f2;max-width:calc(100% - 44px)}
+.review .review-panel .review-tool-row button[data-do]:hover {background:#f2e9e4}
+.review .instruction-help,.reviewed-guide .guide-inspection {font-size:var(--small);line-height:1.45;padding:12px 16px;margin:6px 0 8px;background:#faf6f3;color:#453e39;overflow-wrap:anywhere}
+:is(.review,.process-record) .review-receipt {font-size:var(--small);line-height:1.45;min-width:0;overflow-wrap:anywhere}
+.review .review-tool {min-width:0}
+:is(.review,.process-record) .draft-facts {margin:0;display:grid;gap:5px}
+:is(.review,.process-record) .draft-fact {display:grid;grid-template-columns:minmax(12em,40%) minmax(0,1fr);align-items:baseline;gap:0 18px}
+:is(.review,.process-record) .draft-fact dt,:is(.review,.process-record) .draft-colors-title {display:flex;align-items:baseline;gap:3px;font-size:var(--small);color:#605751;font-weight:550}
+:is(.review,.process-record) .draft-fact dt {justify-content:space-between;align-items:center}
+:is(.review,.process-record) .draft-fact dd {margin:0;font-size:var(--label);font-weight:650;line-height:1.4;color:var(--ink);white-space:pre-line}
+:is(.review,.process-record) .draft-fact .draft-explanation {grid-column:1/-1;font-weight:430;white-space:normal}
+:is(.review,.process-record) .draft-fact .draft-explanation:has(>[hidden]) {display:none}
+:is(.review,.process-record) .draft-fact dt .method-info,:is(.review,.process-record) .draft-colors-title .method-info {flex:0 0 40px}
+:is(.review,.process-record) .draft-colors {margin:19px 0 20px}
+:is(.review,.process-record) .draft-colors-title {align-items:center}
+:is(.review,.process-record) .draft-colors-title h3 {font-size:var(--label);color:var(--ink);font-weight:640;margin:0}
+:is(.review,.process-record) .draft-colors .palette {margin:5px 0 10px;height:32px}
+:is(.review,.process-record) .review-receipt .fine {font-size:var(--small);font-weight:420;color:var(--muted);margin:5px 0 14px}
+@media(max-width:600px){
+ :is(.review,.process-record) .draft-fact {grid-template-columns:minmax(0,1fr);gap:0;margin-bottom:10px}
+ :is(.review,.process-record) .draft-fact dt {justify-content:flex-start;line-height:1.25}
+ :is(.review,.process-record) .draft-facts {gap:2px}
+ .review .review-section>.review-panel {padding-left:0}
+}
+.review .revision-inputs .review-tool-row {margin:12px 0 6px}
+.reviewed-guide .guide-preview-head {flex-wrap:wrap;justify-content:space-between;gap:6px 12px;margin-top:10px}
+.reviewed-guide .guide-preview-head .method-info {font:600 18px/1 var(--serif)}
+.reviewed-guide .guide-versions {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}
+.reviewed-guide :is([data-compare],[data-version-pick]) {border:1px solid #c8b6ad;border-radius:4px;font-weight:560;line-height:1.3;font-size:var(--small);padding:8px 13px;text-align:center;min-height:42px}
+.reviewed-guide [data-version-pick][aria-pressed=true] {color:var(--strong);background:var(--wash);font-weight:680;border-color:#a18172}
+.reviewed-guide .layout-pair .chosen :is(svg,img) {outline:1.5px solid var(--action);outline-offset:-1px}
+.reviewed-guide .guide-inspection h3 {margin-bottom:8px}
+.reviewed-guide .guide-inspection .submitted-prompt :is(em,strong) {display:block;font-size:inherit}
+.reviewed-guide .guide-comparison p {font-size:var(--small);line-height:1.45}
+@media screen and (max-width:540px){
+ .review .review-utility {display:flex;flex-wrap:wrap;gap:2px 12px;justify-content:space-between}
+ .review .review-utility .review-tool-row {justify-content:start}
+ .review .review-utility .review-tool {flex:1 1 132px}
+ .reviewed-guide :is([data-compare],[data-version-pick]) {padding-inline:7px}
+}
+
+:is(.review,.process-record) .draft-metrics {margin-bottom:12px;display:grid;gap:9px;grid-template-columns:repeat(auto-fit,minmax(min(238px,100%),1fr))}
+:is(.review,.process-record) .draft-metric {min-width:0}
+:is(.review,.process-record) .draft-metric output {font-size:var(--small);color:var(--muted)}
+:is(.review,.process-record) .draft-metric output b {display:block;font-weight:640;font-variant-numeric:tabular-nums;font-size:1.42rem;color:var(--strong)}
+.region-editor .region-options {gap:12px}
+.region-editor .region-advice {padding:12px 16px}
+.region-editor .region-section-head {display:flex;align-items:center;gap:.35rem}
+.region-editor .region-section-head h3 {font-weight:650;font-size:var(--group-size);margin:0}
+.region-editor .region-section-head .method-info {flex:0 0 40px;padding:0;margin:0}
+.region-editor .region-help {margin:4px 0 12px;padding:10px 14px;background:#faf6f3}
+.region-editor .region-help p,.region-editor .region-mode-hint,.region-editor .region-tool-hint {font-size:var(--ui-size);line-height:1.4;margin:5px 0 0}
+.region-editor .region-options :is(.region-tools,.region-modes) {margin:4px 0 0;gap:5px}
+.region-editor .region-options :is(.region-tools,.region-modes) button {background:#faf7f4;font-weight:550;border-radius:4px}
+.region-editor .region-options :is(.region-tools,.region-modes) button[aria-pressed=true] {background:var(--action);color:var(--paper);font-weight:620}
+.region-editor .region-options :is(.region-tools,.region-modes) button[aria-pressed=false]:hover {background:var(--wash)}
+.region-editor .region-options :is(.region-tools,.region-modes) button {overflow-wrap:anywhere}
+.region-editor :is(.region-extras,.region-assign,.region-refine,.region-prior)>summary {display:flex;align-items:center;justify-content:space-between;color:var(--action);gap:1em;cursor:pointer;font-weight:560;line-height:1.3;list-style:none}
+.region-editor :is(.region-extras,.region-assign,.region-refine,.region-prior)>summary::-webkit-details-marker {display:none}
+.region-editor :is(.region-extras,.region-assign,.region-refine,.region-prior)>summary::after {content:"Show";font-weight:450;font-size:.95em}
+.region-editor :is(.region-extras,.region-assign,.region-refine,.region-prior)[open]>summary::after {content:"Hide"}
+.region-editor .region-tint {display:grid;gap:9px}
+.region-editor .region-swatches:empty {display:none}
+.region-editor .region-assign small {display:block;line-height:1.4}
+.region-editor .region-target {padding:7px 14px;margin-top:8px;background:var(--wash)}
+.region-editor .region-options .region-adjust {margin-top:2px}
+.region-editor .region-options .region-submit {gap:4px;margin-top:0}
+.region-editor .region-options .region-submit button {text-align:left;line-height:1.35}
+.region-editor .region-plate .region-count {font-variant-numeric:tabular-nums;color:var(--ink);font-weight:550}
+.region-editor .region-options>* {min-width:0;overflow-wrap:anywhere}
+@media(max-width:375px){
+ .region-editor .region-options .region-modes {grid-template-columns:1fr}
+}
+
+/* One decision area, aligned with the draft. */
+.review .decision-notes h3,.log-instruction h3 {display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 13px}
+.review .decision-notes .muted,.log-instruction .muted {font-size:.87rem;font-weight:440;color:#75665f;line-height:1.4}
+.review .decision-notes h3 {font-size:var(--label);font-weight:650}
+.review .revision-inputs .review-tool-row .review-command {padding:8px 12px;font-weight:565;font-size:var(--small);border:0;background:#f8f5f2}
+.review .revision-inputs .review-tool-row [data-do=region] {font-size:var(--label);font-weight:640;background:#efe3da;padding:11px 14px}
+.review .revision-inputs .review-tool-row .review-command:hover {background:#efdfd7}
+.review .revision-inputs label[for=next] {display:block;margin-top:20px}
+.review .revision-paths {margin-top:15px}
+.review .revision-paths .review-tool-row {margin:5px 0}
+.review .review-save {margin:24px 0 12px}
+.review .review-save .primary,.process-record button.primary {background:var(--action);color:var(--paper);padding:11px 22px;border-radius:4px;font-weight:620;font-size:var(--label)}
+.review .review-save .primary:disabled {background:#f1ebe7;color:#726862}
+.review .review-save .fine {margin-top:7px}
+.review figcaption :is(#compare,#review-version) {appearance:auto;width:min(100%,11em);max-width:100%;min-height:38px;padding:5px 10px;line-height:1.3;font-size:inherit;border:1px solid #cbbcb4;border-radius:4px;background:var(--paper,#fff);color:var(--ink);cursor:pointer;text-align:start;text-align-last:start}
+.review .group[role="group"] {display:flex;flex-wrap:wrap;justify-content:flex-start;gap:8px}
+.review .group[role="group"] button {padding:7px clamp(7px,.7vw,14px);border-radius:4px;border:1px solid #d1c4bd;font-weight:520;font-size:clamp(1rem,1.31vw,1.125rem)}
+.review .group[role="group"] button[aria-pressed="true"] {color:#fff;background:#5d4037;border-color:#5d4037;font-weight:640}
+@media screen and (max-width:440px) {.review .group[role="group"] {gap:6px}.review .group[role="group"] button {padding-inline:6px}}
+.review .revision-inputs .review-tool-row,.review .revision-inputs .review-tool {min-width:0}
+.review .revision-inputs .review-tool-row button {white-space:normal;overflow-wrap:anywhere}
+@media screen and (max-width:1200px){header nav {gap:clamp(8px,2.5vw,30px)}}
+@media screen and (max-width:600px){header nav {width:100%;gap:5px;justify-content:space-between;align-items:center} header nav button {padding-inline:1px;line-height:1.2;font-size:clamp(.935rem,3.9vw,1.125rem)} header nav [data-stage="4"] {max-width:5em;white-space:normal}}
+@media screen and (max-width:380px) {
+ header nav {gap:3px}
+ header nav button {overflow-wrap:normal;white-space:nowrap}
+ header nav [data-stage="4"] {max-width:3.8em}
+}
+/* Process record. The same sequence is used for the print view. */
+.process-record {max-width:1200px;margin-inline:auto;color:var(--ink);overflow-wrap:anywhere;min-width:0}
+.process-record .artTitle {display:flex;align-items:start;flex-wrap:nowrap;justify-content:space-between;gap:12px;margin-bottom:20px}
+.process-record .artTitle .fine {margin:0 0 4px;font-weight:560;letter-spacing:.005em;color:var(--action)}
+.process-record .artTitle .painting {font-size:clamp(2rem,4.1vw,3.65rem);margin:0;line-height:1.09}
+.process-record .log-total {font-size:var(--label);margin:8px 0 0;color:var(--muted);font-variant-numeric:tabular-nums}
+.process-record .log-confirmation {font-size:var(--small);background:#f5f0ea;padding:10px 16px;color:#534034;font-weight:600;margin:0 0 20px;outline:none}
+.process-record .log-hero {margin:1.3rem auto 2.8rem;width:100%;text-align:center}
+.process-record .log-print-copy {display:none}
+.process-record .log-hero .printArt {aspect-ratio:auto;height:auto;line-height:0;display:block;width:fit-content;max-width:100%;padding:0;margin:0 auto;background:transparent;cursor:zoom-in}
+.process-record .log-hero img {display:block;width:auto;height:auto;max-width:100%;max-height:min(62vh,695px);object-fit:contain;margin:auto}
+.process-record .log-hero figcaption {display:block;text-align:center;font-size:var(--label);font-weight:600;margin-top:10px}
+.process-record .log-reason {margin:6px auto 0;max-width:55ch;font-size:var(--small);line-height:1.45;color:var(--muted)}
+.process-record .log-entry {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.07fr);column-gap:clamp(34px,5vw,84px);align-items:start;margin:0 0 clamp(44px,6vw,94px);scroll-margin:20px}
+.process-record .log-entry>* {min-width:0}
+.process-record .log-entry h2,.process-record .log-sketch h2,.process-record #log-session h2 {font:600 clamp(1.45rem,2.25vw,2.1rem)/1.19 var(--serif);margin:4px 0 18px}
+.process-record .log-number {font-weight:600;color:var(--action);font-size:var(--small)}
+.process-record .log-pair {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start}
+.process-record .log-pair figure {margin:0;min-width:0}
+.process-record .log-pair .printArt,.process-record .log-pair>div>svg {width:100%;height:clamp(185px,23vw,300px);padding:0;display:block;background:#f9f7f4}
+.process-record .log-pair .printArt img {display:block;width:100%;height:100%;object-fit:contain}
+.process-record .log-pair figcaption {font-size:var(--small);line-height:1.3;margin:8px 0 0;font-weight:540}
+.process-record .log-results {font-size:var(--small);line-height:1.44;margin-top:0}
+.process-record .log-results>h3,.process-record .log-instruction h3 {font-size:var(--label);font-weight:665;line-height:1.3;margin:24px 0 9px}
+.process-record .log-results>h3:first-child {margin-top:3px}
+.process-record .log-results p {font-size:inherit;margin:4px 0 13px;line-height:1.48;color:#4c423f}
+.process-record .log-results .note {margin:0 0 17px;white-space:normal}
+.process-record .log-results .note b,.process-record .log-regions b {font-weight:600;color:var(--action);font-size:1em}
+.process-record .log-choice {color:#37322f;font-weight:510}
+.process-record .log-results .draft-facts {gap:3px}
+.process-record .log-results .draft-fact {grid-template-columns:minmax(10em,45%) minmax(0,1fr);align-items:center}
+.process-record .log-results .draft-fact dd {font-size:var(--small);font-weight:620}
+.process-record .log-results .draft-fact dd.draft-explanation {grid-column:1/-1;font-weight:430}
+.process-record .log-results .draft-fact dd.draft-explanation .instruction-help {margin:3px 0 10px;padding:12px 14px;background:#f8f3ee}
+.process-record .draft-fact .method-info,.process-record .draft-colors-title .method-info {padding:0;margin:0}
+.process-record .log-results .study-trace {grid-template-columns:1fr;margin:14px 0 0;padding:0}
+.process-record .log-results .study-trace dt {font-weight:630;color:var(--action)}
+.process-record .log-results .study-trace dd {margin:3px 0 15px;line-height:1.45;font-size:var(--small)}
+.process-record .log-instruction .field {display:block;margin:11px 0 0;font-size:var(--small);font-weight:560}
+.process-record .log-instruction textarea {width:100%;max-width:100%;line-height:1.4;resize:vertical;margin-top:5px;padding:9px 11px;font-size:var(--small);font-weight:400}
+.process-record .log-instruction .primary {font-size:var(--small);margin-top:8px;padding:9px 16px}
+.process-record .log-results .log-regions p {margin-top:12px}
+.process-record .log-results .log-regions p>b {display:block}
+.process-record #log-session {margin:2rem 0 4rem;max-width:80ch}
+.process-record #log-session p {margin:1.15em 0}
+.process-record #log-session p b {display:block;margin-bottom:.25em}
+@media screen and (min-width:901px) and (min-height:640px){.process-record .log-pictures {position:sticky;top:1.5rem}}
+@media screen and (max-width:900px){
+ .process-record .log-entry {grid-template-columns:minmax(0,1fr);gap:22px}
+ .process-record .log-pair .printArt {height:clamp(160px,47vw,325px)}
+}
+@media screen and (max-width:540px){
+ .process-record .log-actions button.primary {padding:9px 14px;font-size:1rem}
+ .process-record .log-results .draft-fact {grid-template-columns:1fr}
+ .process-record .log-entry {margin-bottom:46px}
+ .process-record .log-entry h2 {margin-bottom:14px}
+}
+dialog.record-export {max-width:min(94vw,530px);padding:clamp(18px,3vw,34px);color:var(--ink)}
+.record-export>div {display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
+.record-export h2 {font-size:1.75rem;margin:0;outline:none}
+.record-export [data-dismiss] {
+ display:grid;place-items:center;flex:0 0 44px;width:44px;height:44px;min-height:44px;
+ padding:0;border:0;border-radius:50%;background:transparent;color:var(--action)
+}
+.record-export [data-dismiss]::before,.record-export [data-dismiss]::after {
+ content:"";grid-area:1/1;width:24px;height:2px;border-radius:1px;background:currentColor;transform:rotate(45deg)
+}
+.record-export [data-dismiss]::after {transform:rotate(-45deg)}
+.record-export [data-dismiss]:hover {background:var(--wash)}
+.record-export [data-dismiss]:focus-visible {outline:2px solid var(--action);outline-offset:1px}
+.record-export [data-format] {display:grid;gap:5px;padding:12px 14px;width:100%;text-align:left;color:var(--action);background:#f8f4f1;font-size:var(--label);line-height:1.31;border-radius:4px}
+.record-export [data-format]:hover {background:#efe6e0}
+.record-export [data-format] + [data-format] {margin-top:10px}
+.record-export [data-format] span {color:var(--muted);font-size:var(--small);font-weight:410}
+.record-export [data-format] b {font-size:inherit;font-weight:620}
+@media print {
+ .process-record{max-width:100%;width:100%;display:block!important;overflow:visible}
+ .process-record .artTitle {display:flex;break-after:avoid}
+ .process-record .log-hero {break-inside:avoid;margin:12pt auto}
+ .process-record .log-hero img {max-height:60vh}
+ .process-record .log-print-copy {display:block}
+ .process-record .log-pending {display:none}
+ .process-record .log-entry {display:block;break-before:page;margin:0}
+ .process-record .log-pictures {position:static;break-inside:avoid}
+ .process-record .log-pair {width:75%;margin:0 0 15pt}
+ .process-record .log-pair .printArt {height:118pt}
+ .process-record .log-study .log-pair {width:100%}
+ .process-record .log-study .printArt {height:292pt}
+ .process-record .log-entry h2 {margin:2pt 0 8pt;font-size:17pt}
+ .process-record .log-results .draft-facts {gap:1pt}
+ .process-record .draft-colors-title h3 {font-size:11pt}
+ .process-record .draft-colors .palette {height:16pt;margin:4pt 0}
+ .process-record .log-results>h3 {margin:7pt 0 4pt;font-size:12pt}
+ .process-record #log-session h2 {break-after:avoid}
+ .process-record #log-session p {break-inside:avoid}
+ .process-record #log-session {margin:12pt 0 0}
+ .process-record .log-results :is(.log-print-copy,.saved-instruction-text) {break-inside:avoid;font-size:10pt}
+ .process-record .log-results .log-print-copy p {white-space:pre-line}
+ .process-record :is(.log-actions,.log-instruction,.log-confirmation,.instruction-help,.log-mask,.draft-explanation) {display:none!important}
+ .process-record .log-results .draft-fact {grid-template-columns:40% 58%;gap:2%;break-inside:avoid}
+ .process-record .log-results :is(p,dt,dd,.draft-fact dd,.note,.log-choice),.process-record p {font-size:10pt;line-height:1.35}
+ .process-record .log-results h3 {font-size:12pt;margin:9pt 0 5pt;break-after:avoid}
+ .process-record .log-results p {margin:2pt 0 6pt;white-space:pre-line}
+ .process-record .log-results .note {margin:6pt 0}
+ .process-record .draft-colors {break-inside:avoid}
+ .process-record .palette {print-color-adjust:exact;-webkit-print-color-adjust:exact}
+}
