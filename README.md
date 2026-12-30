@@ -7,6 +7,7 @@ I built an interactive painting workbench to study **how artists exercise author
 
 [Open the workbench](https://jimengyang.com/workbench/)<br>
 [Watch the walkthrough](https://jimengyang.com/#project/authorship/film)<br>
+[Explore the interactive system diagram](https://jimengyang.com/#project/authorship/technology)<br>
 [Explore the illustrated portfolio](https://jimengyang.com/#project/authorship)
 
 ## How a drawing changes a render
@@ -21,7 +22,7 @@ With guidance enabled, the diagonals linked the two planes. The [edge alignment 
 
 ## Inside the workbench
 
-I wrote the image analysis and editing tools in JavaScript. The browser sends the selected inputs to a separate service for Gemini and ComfyUI. The [implementation guide](technical/README.md) traces the data from a painting to a saved draft.
+I built the browser tools in JavaScript and trained the optional style adapter in Python. The browser analyzes the painting, checks proposals and stores editable paths. A separate service connects Gemini and ComfyUI. The [implementation guide](technical/README.md) pairs each component with a working demonstration and its source code.
 
 | Stage | Design decision | Source code |
 | --- | --- | --- |
