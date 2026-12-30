@@ -1,8 +1,11 @@
-# 03 · Defining a visual language
+# Defining a visual language
 
-[Project overview](../README.md) · [Annotated portfolio comparisons](https://jimengyang.com/#project/authorship/reading)
+[Project overview](../README.md)<br>
+[Annotated portfolio comparisons](https://jimengyang.com/#project/authorship/reading)
 
 I translate the photographed painting into a flat color study before asking for a new composition. I want to vary the organization of the picture without requiring the generator to imitate incidental ridges of pigment or lighting. A line that crosses separate washes can be structurally important even when it is faint. I test it against the photograph before accepting the translation. A failed translation can remove the relationship under investigation, so the source stays available throughout the process.
+
+The [instruction sets](../technical/skills/) below document the original experiments. The browser application uses a [composition brief](../workbench/brief.mjs) and [image analysis](../workbench/guide-analysis.mjs) to connect these criteria to a particular painting.
 
 ## Instruction development
 
@@ -42,4 +45,4 @@ Both renders used seed 461204, the same prompt, guide and reference strength. I 
 
 The midtone calculation uses the entire image. For teal, I sampled the center pixel of each cell on a 512 × 512 grid and counted CIELAB hue from 155° inclusive to 230° exclusive with chroma at least 12. The [measurement record](../evidence/readings.json) separates the two methods. These thresholds describe digital colors in these files. They do not recover pigment composition or layer order.
 
-[Next section · From observation to prompt](04-composition.md)
+[From observation to prompt](04-composition.md)

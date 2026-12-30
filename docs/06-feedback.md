@@ -1,14 +1,20 @@
-# 06 · Judgment and revision
+# Judgment and revision
 
-[Project overview](../README.md) · [Interactive comparisons](https://jimengyang.com/#project/authorship/workbench) · [Blank offline review tool](../technical/workbench/review.html)
+[Project overview](../README.md)<br>
+[Interactive comparisons](https://jimengyang.com/#project/authorship/workbench)<br>
+[Blank offline review tool](../technical/workbench/review.html)
 
 I can prefer the background of one version and the contours of another. A single rating would conflate those judgments. I compare unlabeled images, identify what drew my attention and record my own words before examining measurements.
+
+In the browser workbench, an artist can [edit a mask](../workbench/region.mjs), save a [conditional instruction](../workbench/decisions.mjs) in the process record and review it in Compose before applying it to another proposal.
+
+## Early review prototype
 
 The [review ledger](../technical/workbench/ledger.mjs) stores the file identity, first response, selected region and later readings. The [measurement module](../technical/workbench/lens.mjs) describes color, contrast and spatial distribution. These values help me formulate an interpretation that I can reject. A confirmed observation can be used in a [subsequent brief](../technical/workbench/revision-brief.mjs). The artist decides whether it applies. Automatic preference learning across artists has not been tested.
 
 ## Trying one judgment on a new work
 
-The workbench uses a file fingerprint (SHA-256) to link each note and selected region to the exact image I reviewed. Even if I reject both drafts, I can restate my reasoning as a **three-part instruction** for a new painting. Saving the note does not retrain the model.
+In the early prototype, I used a file fingerprint (SHA-256) to link each note and selected region to the exact image I reviewed. Even if I reject both drafts, I can restate my reasoning as a **three-part instruction** for a new painting. Saving the note does not retrain the model.
 
 | Condition | Intended relationship | Exception |
 | --- | --- | --- |
@@ -104,4 +110,4 @@ Each value links to its render. I measured the root mean square distance from th
 
 In *Cliff Face*, I preferred the fuller [R32](../evidence/plates/trials/stones-a.png). [R34](../evidence/plates/trials/stones-b.png) felt fragmented. The share of adjacent pairs differing by at least 12 lightness units was 3.94% and 5.82%. A [technical revision](../evidence/plates/trials/stones-test.png) reached 3.79%. I did not rate that revision. A lower number cannot stand in for approval.
 
-[Next section · Selective translation to clay](07-ceramics.md)
+[Selective translation to clay](07-ceramics.md)

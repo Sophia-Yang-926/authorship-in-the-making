@@ -1,34 +1,67 @@
-# 08 · Artist feedback
+# Artist feedback
 
-[Project overview](../README.md) · [Artist feedback in the portfolio](https://jimengyang.com/#project/authorship/study)
+[Project overview](../README.md)
+
+I invited four artists to try the workbench with their own paintings. As we compared drafts, they identified decisions about subject, brushwork and scale that the generated images had overlooked. Their feedback led me to revise how artists can direct a single proposal and control where an edit applies.
 
 ## Four individual sessions
 
-I wanted to see which parts of my method for tracing authorship would carry across practices. Four artists each brought three of their own paintings. We met individually from October through late November 2026. I explained the study, obtained signed consent and gave a short demonstration.
+Each artist brought three paintings to an individual session between October and late November 2026. I explained the study, obtained written consent and demonstrated the software. Three artists reviewed new compositions. One session ended during generation in mid-October.
 
 ### Observation and discussion
 
-| Typical sequence | My role | What I could trace |
+| Typical sequence | Approximate time | What happened |
 | --- | --- | --- |
-| First trial, about 60 minutes | I operated the software and took handwritten notes as the artist directed the work. | What the artist attended to before hearing my interpretation. |
-| Image-based discussion, about 30 minutes | I asked which elements the artist would keep, change or reject and why. I then shared my own reading. | A reason for a decision, including disagreements between us. |
-| Second trial, about 60 minutes, followed by feedback | We revisited the issues raised in discussion and reviewed what the artist wanted to carry forward. | How an idea developed after a conversation that I took part in. |
+| First trial | 60 minutes | The artist directed the edits. I operated the software and recorded their reasons before offering my own interpretation. |
+| Discussion | 30 minutes | We compared drafts and discussed which changes to keep, revise or set aside. I noted where our readings differed. |
+| Second trial | 60 minutes | I adjusted the settings and we assessed the new drafts against the artist’s goals. The artist then gave feedback on the process. |
 
-The times describe the usual sequence. One trial ended in mid-October during generation of a new composition. The number of proposals varied with each artist’s pace and the time the model took to respond. I compared decisions within each case. A single draft could contribute an idea even when the artist set the whole image aside.
+The number of proposals varied with the artist’s pace and the model’s response time. I compared decisions within each session. The accounts below paraphrase my handwritten notes and decision records with the artists’ consent. Their photographs and signed forms remain private.
 
 ### Four accounts
 
-I reconstructed the artists’ responses from handwritten notes and decision records. They consented to anonymous summaries. Their photographs and signed forms remain private. The first column summarizes the sessions. The middle column records my subsequent studies and observations. The last column describes changes I would like to test.
+I made the [visual comparisons in the portfolio](https://jimengyang.com/#project/authorship/study) after the sessions using anonymized versions of the artists’ work. The artists did not evaluate those later comparisons.
 
-| Artist feedback | My response | Direction for the workbench |
-| --- | --- | --- |
-| **Subject and theme.** The artist recognized the colors and the interplay of organic and geometric forms. Even an invented scene needed to feel rooted in everyday life to belong to the series. | I specified a bed beside a window in the second prompt. Naming objects gave the proposal a setting, but the artist would still need to judge its connection to the series. | Ask which ideas or feelings connect the works and which subjects convey them. Invite the artist to assess continuity and originality separately. |
-| **Selective brushwork.** Explaining a rejected draft helped the artist identify when a form called for a sharp edge and when a stroke could swirl. | I masked the window frame to keep its edges straight while retaining the swirling strokes in the curtain and hills. | Compare the treatment of different regions in the artist’s paintings. Let the artist refine the suggested approach to each region. |
-| **Canvas size.** The artist liked the overlapping washes but found the level of detail better suited to a smaller painting than the large canvases they usually work on. | I introduced smaller shapes where two washes meet and compared the same area at equal magnification. | Ask about intended dimensions and desired detail before proposing a layout. Consider the density, precision and finish of the marks in the artist’s own work. |
-| **Interrupted generation.** The artist refined the colors of a flat study. Requests for nude imagery then triggered restrictions. Other attempts failed without explanation, even after changes to the prompt. | The color decisions remained visible in my notes. There was no new composition for the artist to judge. | Preserve earlier decisions and record system messages separately from an artist’s rejection. Ask what may be processed, stored and shared. |
+#### Artist 01
+
+**Sculptor and painter**
+
+The artist recognized the palette and the balance of geometric and organic forms. The draft lost the connection to everyday life that held the series together. The artist set the image aside and kept an idea from it for later work.
+
+**Design implication.** Subject choice is part of an artist’s visual language. I added [prompt editing and instructions for individual proposals](../workbench/app.mjs) so artists can try different scenes within the same theme.
+
+In a follow-up study I specified a bed beside a window, holding the reference and seed fixed. Neither object was distinct in the second image. Naming the objects alone gave little control over how the scene read.
+
+#### Artist 02
+
+**Painter**
+
+The model reproduced the painter’s swirling marks but carried them across edges the artist would have kept sharp. Explaining a rejection helped the painter recognize how the subject guided an intuitive choice of stroke. The artist used that insight deliberately in later paintings.
+
+**Design implication.** A technique can apply to one part of a painting and have an exception in another. I added [editable masks](../workbench/region.mjs) and [reusable instructions](../workbench/decisions.mjs) so artists can specify both the area and the conditions for an edit.
+
+In my follow-up comparison I protected the window frame with a mask. Its edges stayed straight while the strokes in the curtain and hills curled.
+
+#### Artist 03
+
+**Printmaker and painter**
+
+The artist recognized the translucent quality of overlapping washes. The draft contained too little detail to sustain a painting at the large scale the artist normally works at.
+
+**Design implication.** The intended size and medium should inform the first sketch. I plan to test how the density and spacing of marks read at different viewing distances.
+
+In a later study I introduced smaller shapes where two washes meet and compared the same passage at equal magnification. The canvas sizes shown in the portfolio are illustrative.
+
+#### Artist 04
+
+**Mixed media artist**
+
+The artist adjusted color in the flat study to explore how it could suggest volume. Some requests for nude imagery triggered content warnings. Other attempts failed without explanation, even after changes to the prompt. The artist never received a new composition to review.
+
+**Design implication.** I plan to distinguish explicit content restrictions from unexplained failures and test ways to resume work from the last completed study. A system interruption needs its own record so it cannot be mistaken for an artist’s rejection.
 
 ### What transfers
 
-The same questions worked across these sessions. What did the artist want to preserve? Where did the proposal diverge, and why did that matter? The answers depended on the series, subject and scale. In the interrupted session, a record of finished images alone would have missed the artist’s work on color.
+A draft can prompt a new idea even when the artist sets the image aside. An interrupted session can still reveal a considered choice about color. Capturing the reason for each edit made both contributions visible. The sessions also raised separate questions about what artists consent to process, store and share.
 
-[Next section · Reflection](09-reflection.md)
+[Continue to the reflection](09-reflection.md)

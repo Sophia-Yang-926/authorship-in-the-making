@@ -1,8 +1,11 @@
-# 05 · Controlling image generation
+# Controlling image generation
 
-[Project overview](../README.md) · [Portfolio experiments](https://jimengyang.com/#project/authorship/models)
+[Project overview](../README.md)<br>
+[Portfolio experiments](https://jimengyang.com/#project/authorship/models)
 
 A reference image, a drawing and a trained adapter can each influence the result. I tested them separately because a recognizable surface can coexist with the loss of a compositional relationship.
+
+The [implementation guide](../technical/README.md#five-stages-of-training) links each stage of the personal LoRA study to its source code, training data and checkpoints.
 
 ## Separating the controls
 
@@ -82,4 +85,4 @@ In [twelve trials](../evidence/stones-screen.tsv) I singled out [image 09](../ev
 
 At seed 806423 I also compared [edges alone](../evidence/plates/studies/stones-control.png), [reference alone](../evidence/plates/studies/stones-ip.png), and LoRA strengths [0.65](../evidence/plates/trials/stones-weight-low.png) and [1.85](../evidence/plates/trials/stones-weight-high.png). Stronger adaptation softened the diagonals I wanted to preserve. The result motivated a feedback record that identifies the specific region at issue.
 
-[Next section · Judgment and revision](06-feedback.md)
+[Judgment and revision](06-feedback.md)

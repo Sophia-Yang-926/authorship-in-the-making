@@ -1,6 +1,7 @@
-# 04 · From observation to prompt
+# From observation to prompt
 
-[Project overview](../README.md) · [Landscape-oriented portfolio plates](https://jimengyang.com/#project/authorship/tools)
+[Project overview](../README.md)<br>
+[Landscape-oriented portfolio plates](https://jimengyang.com/#project/authorship/tools)
 
 A **vertical** exploration keeps the subject or identity of the forms and changes a spatial relationship. A **horizontal** exploration gives an existing relationship a different compositional role. The labels describe development of an idea. They are independent of the aspect ratio and display rotation.
 
@@ -31,7 +32,7 @@ I observed one continuation per branch at each step. The web interface exposed n
 
 ### Revising the direction during review
 
-My readings of the seven works were **1 · 0 · 0 · 0 · 1 · 0 · 1**. I used 0 for vertical development and 1 for a horizontal change in the role of a form. These labels describe my reading of each result. The table also preserves the original requests and the intermediate flat study, which I excluded from the count.
+My readings of the seven works were **1, 0, 0, 0, 1, 0, 1**. I used 0 for vertical development and 1 for a horizontal change in the role of a form. These labels describe my reading of each result. The table also preserves the original requests and the intermediate flat study, which I excluded from the count.
 
 Some later works felt closer to the source painting than earlier ones. The sequence records local choices, so counting changes of direction tells me little about the resemblance of the final image to the first. Over a longer sequence, which relationships might recur even after the forms that first carried them have disappeared?
 
@@ -85,10 +86,12 @@ I first described my reaction to the images. The loop in the draft I rejected ke
 
 **Interpretation.** Both studies I kept distributed contrast away from the center even though each contained less teal than the rejected draft. In one I could still follow the stems. In the other I saw a field of water. I assigned the two directions from the role of the forms. I used the maps to check my initial assessment of visual weight across the composition. The original is a photograph and the three generated images have different layouts and prompts. This is a retrospective comparison in one artist’s practice.
 
-[Four image records](../evidence/lotus-comparison.json) · [Other regional data](../evidence/contrast.json) · [Recompute the measurements](../verify.py)
+- [Four image records](../evidence/lotus-comparison.json)
+- [Other regional data](../evidence/contrast.json)
+- [Recompute the measurements](../verify.py)
 
 ## An unsuccessful change of rule
 
 In an earlier flower study I asked for lines to determine the boundaries of the color fields. In [one proposal](../evidence/plates/decisions/fragments.png) the stem broke up. In [another](../evidence/plates/decisions/intervals.png) the flowers moved. The lines still connected the flowers. A new arrangement alone did not satisfy my criterion.
 
-[Next section · Controlling image generation](05-models.md)
+[Controlling image generation](05-models.md)

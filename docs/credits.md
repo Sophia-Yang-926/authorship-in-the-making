@@ -1,6 +1,8 @@
 # Research sources and image credits
 
-[Project overview](../README.md) · [Evidence index](../evidence/README.md) · [Portfolio](https://jimengyang.com/#project/authorship)
+[Project overview](../README.md)<br>
+[Evidence index](../evidence/README.md)<br>
+[Portfolio](https://jimengyang.com/#project/authorship)
 
 ## Authorship and artistic judgment
 

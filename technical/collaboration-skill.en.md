@@ -1,4 +1,4 @@
-# Painting collaboration protocol · archived English excerpt
+# Painting collaboration protocol (archived English excerpt)
 
 This excerpt covers selected rules from version 0.30, dated 16 November 2026. For the flat color studies, see [version 0.33](skills/painting-cocreation-0.33.md). The [portfolio](https://jimengyang.com/#project/authorship/directions) presents the four instruction sets alongside their English readings.
 

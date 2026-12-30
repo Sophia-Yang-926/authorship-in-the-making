@@ -1,8 +1,11 @@
-# 01 · Authorship in AI-assisted painting
+# Authorship in AI-assisted painting
 
-[Project overview](../README.md) · [Portfolio chapter](https://jimengyang.com/#project/authorship/language)
+[Project overview](../README.md)<br>
+[Portfolio chapter](https://jimengyang.com/#project/authorship/language)
 
-I investigate how artists might use AI to develop unfamiliar compositions while recognizing their own visual language. My unit of analysis is a **revision**. A model can introduce an idea I did not anticipate. I may reject it, develop one part, or adopt the relationship it suggests while changing the subject. I document both the source of the proposal and the consequences of my response.
+While developing a series, I used generative AI to rearrange forms, colors and spaces from earlier paintings. My intentions shaped the proposals, yet an unexpected proposal could also redirect the series. That two-way influence led me to ask how artists exercise authorship in collaboration with AI.
+
+I built the [workbench](https://jimengyang.com/workbench/) to trace that influence through **individual revisions**. I can keep a spatial relationship from a proposal, replace its subject and record what led me to make that change.
 
 I distinguish three claims. **Authorship** concerns a contribution to the expression of the work. **Creative agency** concerns my ability to challenge a suggestion and act on that challenge. **Copyright** is a separate legal determination. The U.S. Copyright Office’s [report on copyrightability](https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf) (2025) discusses the degree of human control over expressive elements. A workbench log cannot settle the legal status of an image.
 
@@ -31,4 +34,4 @@ I asked to retain the curves and pink against blue-gray. The fragmented petals s
 
 The [decision index](../evidence/decisions.tsv) contains editorial summaries of artist judgments and engineering tests. A technical pass does not imply that I selected the image. A translation accepted for further study does not become a finished work by default.
 
-[Next section · The co-creation workflow](02-workflow.md)
+[The co-creation workflow](02-workflow.md)
